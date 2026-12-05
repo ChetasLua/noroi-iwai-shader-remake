@@ -1,0 +1,76 @@
+{
+ "image": "ref/gen/f4b.png",
+ "frames": 18,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 10,
+   "eps": 0.6,
+   "min_area": 3,
+   "merge": 5,
+   "inpaint": true
+  },
+  {
+   "name": "base",
+   "mask": "masks/base.png",
+   "k": 24,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 5,
+   "palette": "hand",
+   "under": {
+    "fa": 110,
+    "fb": 110,
+    "fc": 110,
+    "fd": 110,
+    "fe": 110
+   },
+   "dist": true
+  },
+  {
+   "name": "fe",
+   "mask": "masks/fe.png",
+   "k": 24,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 5,
+   "palette": "hand"
+  },
+  {
+   "name": "fd",
+   "mask": "masks/fd.png",
+   "k": 24,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 5,
+   "palette": "hand"
+  },
+  {
+   "name": "fc",
+   "mask": "masks/fc.png",
+   "k": 24,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 5,
+   "palette": "hand"
+  },
+  {
+   "name": "fb",
+   "mask": "masks/fb.png",
+   "k": 24,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 5,
+   "palette": "hand"
+  },
+  {
+   "name": "fa",
+   "mask": "masks/fa.png",
+   "k": 24,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 5,
+   "palette": "hand"
+  }
+ ]
+}

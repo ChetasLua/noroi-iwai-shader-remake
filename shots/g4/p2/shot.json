@@ -1,0 +1,8 @@
+{"image": "ref/gen/g4.png", "frames": 81,
+ "layers": [
+  {"name": "bg", "k": 6, "eps": 0.8, "min_area": 8, "merge": 2, "soft": 3, "inpaint": true},
+  {"name": "inkr", "mask": "masks/inkr.png", "k": 3, "eps": 0.35, "min_area": 1.0, "merge": 6},
+  {"name": "inkl", "mask": "masks/inkl.png", "k": 3, "eps": 0.35, "min_area": 1.0, "merge": 6},
+  {"name": "seal", "mask": "masks/seal.png", "k": 6, "eps": 0.4, "min_area": 1.5, "merge": 6},
+  {"name": "petals", "mask": "masks/petals.png", "k": 14, "eps": 0.5, "min_area": 2, "merge": 3, "soft": 1.5}
+ ]}

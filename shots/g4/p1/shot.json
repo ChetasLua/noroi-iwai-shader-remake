@@ -1,0 +1,6 @@
+{"image": "ref/gen/a3.png", "frames": 27,
+ "layers": [
+  {"name": "bg", "k": 6, "eps": 0.8, "min_area": 8, "merge": 2, "soft": 3, "inpaint": true},
+  {"name": "ani", "mask": "masks/ani.png", "k": 3, "eps": 0.35, "min_area": 1.0, "merge": 6, "dist": true},
+  {"name": "kuchi", "mask": "masks/kuchi.png", "k": 3, "eps": 0.35, "min_area": 1.0, "merge": 6, "dist": true}
+ ]}

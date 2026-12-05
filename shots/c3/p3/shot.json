@@ -1,0 +1,6 @@
+{"image": "ref/gen/c3c.png", "frames": 18,
+ "layers": [
+  {"name": "bg", "k": 20, "eps": 0.5, "min_area": 2, "merge": 6, "inpaint": true},
+  {"name": "aura", "mask": "masks/aura.png", "k": 2, "eps": 1.0, "min_area": 8},
+  {"name": "fist", "mask": "masks/fist.png", "k": 24, "eps": 0.4, "min_area": 1.5, "merge": 5}
+ ]}

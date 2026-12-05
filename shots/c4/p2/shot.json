@@ -1,0 +1,32 @@
+{
+ "image": "shots/c4/p2/src.png",
+ "frames": 9,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 18,
+   "eps": 0.3,
+   "min_area": 0.8,
+   "merge": 4,
+   "inpaint": true
+  },
+  {
+   "name": "eye",
+   "mask": "masks/eye.png",
+   "k": 6,
+   "eps": 0.4,
+   "min_area": 2,
+   "merge": 4,
+   "dist": true
+  },
+  {
+   "name": "iris",
+   "mask": "masks/iris.png",
+   "k": 16,
+   "eps": 0.3,
+   "min_area": 0.8,
+   "merge": 3,
+   "dist": true
+  }
+ ]
+}

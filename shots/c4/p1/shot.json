@@ -1,0 +1,33 @@
+{
+ "image": "shots/c4/p1/src.png",
+ "frames": 9,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 36,
+   "eps": 0.35,
+   "min_area": 1.0,
+   "merge": 3,
+   "inpaint": true
+  },
+  {
+   "name": "arc",
+   "mask": "masks/arc.png",
+   "k": 8,
+   "eps": 0.5,
+   "min_area": 2,
+   "merge": 4,
+   "soft": 2,
+   "dist": true
+  },
+  {
+   "name": "fist",
+   "mask": "masks/fist.png",
+   "k": 36,
+   "eps": 0.35,
+   "min_area": 1.0,
+   "merge": 3,
+   "dist": true
+  }
+ ]
+}

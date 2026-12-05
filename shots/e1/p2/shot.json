@@ -1,0 +1,7 @@
+{"image": "ref/gen/e1b.png", "frames": 27,
+ "layers": [
+  {"name": "bg", "k": 38, "eps": 0.5, "min_area": 2, "merge": 4, "soft": 1.0, "inpaint": true},
+  {"name": "lines", "mask": "masks/lines.png", "k": 5, "eps": 0.35, "min_area": 0.8, "merge": 6},
+  {"name": "cube", "mask": "masks/cube.png", "k": 18, "eps": 0.45, "min_area": 1.5, "merge": 5},
+  {"name": "shadow", "mask": "masks/shadow.png", "k": 4, "eps": 0.6, "min_area": 3, "merge": 6}
+ ]}

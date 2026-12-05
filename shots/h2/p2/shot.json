@@ -1,0 +1,12 @@
+{"image": "shots/h2/p2/key.png", "frames": 36,
+ "layers": [
+  {"name": "bg", "k": 14, "eps": 0.5, "min_area": 2, "merge": 6, "inpaint": true},
+  {"name": "sarm", "mask": "masks/sarm.png", "k": 14, "eps": 0.3, "min_area": 1.0, "merge": 3, "under": {"sbody": 50}, "palette": "sskin"},
+  {"name": "shead", "mask": "masks/shead.png", "k": 22, "eps": 0.3, "min_area": 1.0, "merge": 3, "under": {"sbody": 30}},
+  {"name": "sbody", "mask": "masks/sbody.png", "k": 20, "eps": 0.4, "min_area": 1.5, "merge": 5, "under": {"sclaw": 30}, "dist": true},
+  {"name": "sclaw", "mask": "masks/sclaw.png", "k": 14, "eps": 0.3, "min_area": 1.0, "merge": 3, "palette": "sskin"},
+  {"name": "yhead", "mask": "masks/yhead.png", "k": 22, "eps": 0.3, "min_area": 1.0, "merge": 3, "under": {"ybody": 30}},
+  {"name": "ybody", "mask": "masks/ybody.png", "k": 22, "eps": 0.4, "min_area": 1.5, "merge": 5, "under": {"yarm": 16, "yfist": 24}, "palette": "ycloth", "dist": true},
+  {"name": "yfist", "mask": "masks/yfist.png", "k": 22, "eps": 0.35, "min_area": 1.2, "merge": 5, "palette": "ycloth"},
+  {"name": "yarm", "mask": "masks/yarm.png", "k": 22, "eps": 0.35, "min_area": 1.2, "merge": 5, "palette": "ycloth"}
+ ]}

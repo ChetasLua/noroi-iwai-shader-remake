@@ -1,0 +1,76 @@
+{
+ "image": "shots/h4/p1/key.png",
+ "frames": 36,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 30,
+   "eps": 0.6,
+   "min_area": 2,
+   "merge": 3,
+   "soft": 2.5,
+   "inpaint": true
+  },
+  {
+   "name": "yhead",
+   "mask": "masks/y_head.png",
+   "k": 42,
+   "eps": 0.25,
+   "min_area": 0.5,
+   "merge": 2.2,
+   "under": {
+    "ybody": 44
+   },
+   "dist": true
+  },
+  {
+   "name": "ybody",
+   "mask": "masks/y_body.png",
+   "k": 24,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 4,
+   "dist": true
+  },
+  {
+   "name": "yarm",
+   "mask": "masks/y_arm.png",
+   "k": 20,
+   "eps": 0.3,
+   "min_area": 0.8,
+   "merge": 3
+  },
+  {
+   "name": "sarm",
+   "mask": "masks/s_arm.png",
+   "k": 12,
+   "eps": 0.3,
+   "min_area": 0.8,
+   "merge": 3,
+   "under": {
+    "sbody": 40
+   }
+  },
+  {
+   "name": "shead",
+   "mask": "masks/s_head.png",
+   "k": 42,
+   "eps": 0.25,
+   "min_area": 0.5,
+   "merge": 2.2,
+   "under": {
+    "sbody": 44
+   },
+   "dist": true
+  },
+  {
+   "name": "sbody",
+   "mask": "masks/s_body.png",
+   "k": 24,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 4,
+   "dist": true
+  }
+ ]
+}

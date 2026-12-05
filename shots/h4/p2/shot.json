@@ -1,0 +1,6 @@
+{"image": "shots/h4/p2/clean.png", "frames": 36,
+ "layers": [
+  {"name": "bg", "k": 34, "eps": 0.7, "min_area": 3, "merge": 2.5, "soft": 4, "inpaint": false},
+  {"name": "larm", "mask": "masks/larm2.png", "k": 26, "eps": 0.35, "min_area": 1.0, "merge": 3.5, "outline": 0},
+  {"name": "rarm", "mask": "masks/rarm2.png", "k": 26, "eps": 0.35, "min_area": 1.0, "merge": 3.5, "outline": 0}
+ ]}

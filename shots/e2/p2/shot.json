@@ -1,0 +1,7 @@
+{"image": "ref/gen/e2b.png", "frames": 36,
+ "layers": [
+  {"name": "bg", "k": 28, "eps": 0.5, "min_area": 2, "merge": 5, "inpaint": true},
+  {"name": "head", "mask": "masks/head.png", "k": 24, "eps": 0.4, "min_area": 1.0, "merge": 5, "palette": "nan", "under": {"body": 26}, "dist": true},
+  {"name": "body", "mask": "masks/body.png", "k": 24, "eps": 0.4, "min_area": 1.0, "merge": 5, "palette": "nan", "dist": true},
+  {"name": "ink", "mask": "masks/ink.png", "k": 10, "eps": 0.3, "min_area": 0.5, "merge": 6}
+ ]}

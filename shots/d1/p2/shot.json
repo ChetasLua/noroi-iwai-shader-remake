@@ -1,0 +1,9 @@
+{"image": "ref/gen/d1b.png", "frames": 45,
+ "layers": [
+  {"name": "bg", "k": 10, "eps": 0.5, "min_area": 2, "merge": 6, "inpaint": true},
+  {"name": "body", "mask": "masks/w_body.png", "k": 24, "eps": 0.45, "min_area": 2, "merge": 5, "palette": "wolf", "under": {"head": 36, "jaw": 30, "rpaw": 36}},
+  {"name": "jaw", "mask": "masks/w_jaw.png", "k": 24, "eps": 0.45, "min_area": 2, "merge": 5, "palette": "wolf"},
+  {"name": "head", "mask": "masks/w_head.png", "k": 24, "eps": 0.45, "min_area": 2, "merge": 5, "palette": "wolf", "dist": true},
+  {"name": "lpaw", "mask": "masks/lpaw.png", "k": 24, "eps": 0.45, "min_area": 2, "merge": 5, "palette": "wolf", "dist": true},
+  {"name": "rpaw", "mask": "masks/w_rpaw.png", "k": 24, "eps": 0.45, "min_area": 2, "merge": 5, "palette": "wolf", "dist": true}
+ ]}

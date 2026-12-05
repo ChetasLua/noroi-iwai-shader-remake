@@ -1,0 +1,20 @@
+// Written by engine/trace.py for shots/e4. Geometry lives in uData (RGBA32F, 1024 x 515).
+const vec2 REF_SIZE = vec2(1920.0, 1080.0);
+const float CELL = 32.0;
+const ivec2 GRID = ivec2(60, 34);
+const int POLY0 = 16320;
+const int EDGE0 = 95726;
+const int SIL_BASE = 525376;
+const int NLAYER = 4;
+const int NCOL = 35;
+const int LAYER_CELL0[NLAYER] = int[NLAYER](0,4080,8160,12240);
+const int LAYER_SIL0[NLAYER] = int[NLAYER](0,0,475,952);
+const int LAYER_NSIL[NLAYER] = int[NLAYER](0,475,477,688);
+const float LAYER_SOFT[NLAYER] = float[NLAYER](0.00,0.00,0.00,0.00);
+const float LAYER_OUTLINE[NLAYER] = float[NLAYER](0.00,0.00,0.00,0.00);
+const vec3 LAYER_INK[NLAYER] = vec3[NLAYER](vec3(0.045,0.040,0.085),vec3(0.045,0.040,0.085),vec3(0.045,0.040,0.085),vec3(0.045,0.040,0.085));
+const vec3 COL[NCOL] = vec3[NCOL](vec3(0.8118,0.6118,0.4196),vec3(0.6157,0.6353,0.7059),vec3(0.7843,0.5882,0.4118),vec3(0.7490,0.5686,0.4039),vec3(0.7176,0.5451,0.3961),vec3(0.5412,0.5686,0.6549),vec3(0.6784,0.5216,0.3804),vec3(0.6471,0.5020,0.3765),vec3(0.6118,0.4824,0.3725),vec3(0.5843,0.4588,0.3647),vec3(0.5176,0.4706,0.4549),vec3(0.5529,0.4431,0.3647),vec3(0.5216,0.4275,0.3608),vec3(0.4902,0.4118,0.3569),vec3(0.4667,0.3922,0.3490),vec3(0.4353,0.3725,0.3412),vec3(0.4000,0.3529,0.3373),vec3(0.3647,0.3373,0.3373),vec3(0.3608,0.3176,0.3020),vec3(0.3216,0.3137,0.3373),vec3(0.2902,0.2863,0.3137),vec3(0.2549,0.2627,0.3059),vec3(0.2196,0.2353,0.2902),vec3(0.1804,0.2314,0.3255),vec3(0.1608,0.2000,0.2784),vec3(0.1216,0.1843,0.2863),vec3(0.0902,0.1569,0.2549),vec3(0.0824,0.1451,0.2314),vec3(0.0549,0.0784,0.1255),vec3(0.6941,0.5294,0.3843),vec3(0.4745,0.3961,0.3451),vec3(0.7608,0.5804,0.4078),vec3(0.5451,0.4353,0.3569),vec3(0.7059,0.5451,0.3961),vec3(0.4588,0.3843,0.3412));
+const int L_BG = 0;
+const int L_LEFT = 1;
+const int L_MID = 2;
+const int L_RIGHT = 3;

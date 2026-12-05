@@ -1,0 +1,5 @@
+{"image": "ref/gen/d6.png", "frames": 54,
+ "layers": [
+  {"name": "bg", "k": 28, "eps": 0.5, "min_area": 2, "merge": 5, "inpaint": true},
+  {"name": "fig", "mask": "masks/fig.png", "k": 4, "eps": 0.35, "min_area": 1, "merge": 5}
+ ]}

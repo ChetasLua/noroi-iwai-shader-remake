@@ -1,0 +1,38 @@
+{
+ "image": "shots/e4/src.png",
+ "frames": 72,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 30,
+   "eps": 0.5,
+   "min_area": 1.6,
+   "merge": 5,
+   "inpaint": false
+  },
+  {
+   "name": "left",
+   "mask": "masks/left.png",
+   "k": 2,
+   "eps": 0.4,
+   "min_area": 400,
+   "merge": 30
+  },
+  {
+   "name": "mid",
+   "mask": "masks/mid.png",
+   "k": 2,
+   "eps": 0.4,
+   "min_area": 400,
+   "merge": 30
+  },
+  {
+   "name": "right",
+   "mask": "masks/right.png",
+   "k": 2,
+   "eps": 0.4,
+   "min_area": 400,
+   "merge": 30
+  }
+ ]
+}

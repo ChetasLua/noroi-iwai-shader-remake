@@ -1,0 +1,9 @@
+{"image": "ref/gen/e1a.png", "frames": 45,
+ "layers": [
+  {"name": "bg", "k": 6, "eps": 0.6, "min_area": 4, "merge": 6, "inpaint": true},
+  {"name": "head", "mask": "masks/head.png", "k": 26, "eps": 0.45, "min_area": 1.5, "merge": 5, "light_split": 185, "under": {"torso": 40}, "dist": true},
+  {"name": "face", "mask": "masks/face_h.png", "k": 18, "eps": 0.4, "min_area": 1.5, "merge": 6.5, "under": {"torso": 40}},
+  {"name": "ink", "mask": "masks/ink_h.png", "k": 4, "eps": 0.3, "min_area": 0.5, "merge": 6},
+  {"name": "torso", "mask": "masks/torso.png", "k": 12, "eps": 0.45, "min_area": 2, "merge": 7, "under": {"rib": 30}},
+  {"name": "rib", "mask": "masks/rib.png", "k": 6, "eps": 0.45, "min_area": 2, "merge": 6}
+ ]}

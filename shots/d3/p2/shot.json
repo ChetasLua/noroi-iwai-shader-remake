@@ -1,0 +1,11 @@
+{"image": "shots/d3/p2/canvas.png", "frames": 9,
+ "layers": [
+  {"name": "bg", "k": 4, "eps": 2.0, "min_area": 40, "merge": 10, "inpaint": true},
+  {"name": "ybody", "mask": "masks/ybody2.png", "k": 22, "eps": 0.6, "min_area": 3, "merge": 5, "palette": "yuji", "under": {"yarm": 80, "yhead": 60}, "dist": true},
+  {"name": "yarm", "mask": "masks/yarm2.png", "k": 22, "eps": 0.6, "min_area": 3, "merge": 5, "palette": "yuji", "dist": true},
+  {"name": "yhead", "mask": "masks/yhead2.png", "k": 22, "eps": 0.5, "min_area": 2, "merge": 5, "palette": "yuji"},
+  {"name": "tbody", "mask": "masks/tbody2.png", "k": 20, "eps": 0.6, "min_area": 3, "merge": 5, "palette": "todo", "under": {"tarm": 80, "thead": 60}, "dist": true},
+  {"name": "tarm", "mask": "masks/tarm2.png", "k": 20, "eps": 0.6, "min_area": 3, "merge": 5, "palette": "todo", "dist": true},
+  {"name": "thead", "mask": "masks/thead2.png", "k": 20, "eps": 0.5, "min_area": 2, "merge": 5, "palette": "todo"},
+  {"name": "leaves", "mask": "masks/leaves2.png", "k": 6, "eps": 0.8, "min_area": 4, "merge": 6}
+ ]}

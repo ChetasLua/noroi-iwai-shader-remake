@@ -1,0 +1,11 @@
+{"image": "ref/gen/d2b.png", "frames": 36,
+ "layers": [
+  {"name": "bg", "k": 6, "eps": 0.6, "min_area": 4, "merge": 6, "inpaint": true},
+  {"name": "spikes", "mask": "masks/spikes.png", "k": 8, "eps": 0.5, "min_area": 2, "merge": 6, "dist": true},
+  {"name": "cbody", "mask": "masks/cbody.png", "k": 8, "eps": 0.5, "min_area": 2, "merge": 6, "under": {"carml": 30, "carmr": 30}, "palette": "curse", "dist": true},
+  {"name": "carml", "mask": "masks/carml.png", "k": 8, "eps": 0.5, "min_area": 2, "merge": 6, "palette": "curse", "dist": true},
+  {"name": "carmr", "mask": "masks/carmr.png", "k": 8, "eps": 0.5, "min_area": 2, "merge": 6, "palette": "curse", "dist": true},
+  {"name": "nbody", "mask": "masks/nbody.png", "k": 28, "eps": 0.3, "min_area": 0.6, "merge": 8, "under": {"ham": 40, "head": 26}, "palette": "nobara"},
+  {"name": "ham", "mask": "masks/ham.png", "k": 28, "eps": 0.3, "min_area": 0.6, "merge": 8, "palette": "nobara"},
+  {"name": "head", "mask": "masks/head.png", "k": 24, "eps": 0.15, "min_area": 0.15, "merge": 6}
+ ]}

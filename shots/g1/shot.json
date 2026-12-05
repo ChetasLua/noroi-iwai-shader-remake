@@ -1,0 +1,99 @@
+{
+ "image": "ref/gen/g1.png",
+ "frames": 72,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 44,
+   "eps": 0.5,
+   "min_area": 2,
+   "merge": 4,
+   "soft": 0.6,
+   "inpaint": true
+  },
+  {
+   "name": "flakes",
+   "mask": "masks/flakes.png",
+   "k": 2,
+   "eps": 1.5,
+   "min_area": 30
+  },
+  {
+   "name": "rebar",
+   "mask": "masks/rebar.png",
+   "k": 8,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 4,
+   "outline": 0
+  },
+  {
+   "name": "legl",
+   "mask": "masks/legl.png",
+   "k": 12,
+   "eps": 0.25,
+   "min_area": 0.8,
+   "merge": 8,
+   "dist": true,
+   "under": {
+    "body": 10
+   },
+   "palette": "yuji"
+  },
+  {
+   "name": "legr",
+   "mask": "masks/legr.png",
+   "k": 12,
+   "eps": 0.25,
+   "min_area": 0.8,
+   "merge": 8,
+   "under": {
+    "body": 10
+   },
+   "palette": "yuji"
+  },
+  {
+   "name": "body",
+   "mask": "masks/body.png",
+   "k": 12,
+   "eps": 0.25,
+   "min_area": 0.8,
+   "merge": 8,
+   "dist": true,
+   "under": {
+    "head": 6,
+    "arml": 5,
+    "armr": 7
+   },
+   "palette": "yuji"
+  },
+  {
+   "name": "arml",
+   "mask": "masks/arml.png",
+   "k": 12,
+   "eps": 0.25,
+   "min_area": 0.8,
+   "merge": 8,
+   "palette": "yuji",
+   "dist": true
+  },
+  {
+   "name": "armr",
+   "mask": "masks/armr.png",
+   "k": 12,
+   "eps": 0.25,
+   "min_area": 0.8,
+   "merge": 8,
+   "palette": "yuji"
+  },
+  {
+   "name": "head",
+   "mask": "masks/head.png",
+   "k": 12,
+   "eps": 0.2,
+   "min_area": 0.5,
+   "merge": 6,
+   "dist": true
+  }
+ ]
+}

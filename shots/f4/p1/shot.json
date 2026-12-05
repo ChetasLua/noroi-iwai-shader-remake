@@ -1,0 +1,134 @@
+{
+ "image": "shots/f4/p1/f4a_2x.png",
+ "frames": 18,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 16,
+   "eps": 1.0,
+   "min_area": 6,
+   "merge": 6,
+   "inpaint": true
+  },
+  {
+   "name": "m_wheel",
+   "mask": "masks/m_wheel.png",
+   "k": 20,
+   "eps": 0.7,
+   "min_area": 2.5,
+   "merge": 5,
+   "palette": "ma",
+   "under": {
+    "m_head": 90
+   }
+  },
+  {
+   "name": "m_torso",
+   "mask": "masks/m_torso.png",
+   "k": 20,
+   "eps": 0.7,
+   "min_area": 2.5,
+   "merge": 5,
+   "palette": "ma",
+   "under": {
+    "m_low": 90,
+    "m_arml": 100,
+    "m_armr": 110,
+    "m_head": 80,
+    "arc": 40
+   }
+  },
+  {
+   "name": "m_low",
+   "mask": "masks/m_low.png",
+   "k": 20,
+   "eps": 0.7,
+   "min_area": 2.5,
+   "merge": 5,
+   "palette": "ma",
+   "under": {
+    "arc": 40
+   }
+  },
+  {
+   "name": "m_arml",
+   "mask": "masks/m_arml.png",
+   "k": 20,
+   "eps": 0.7,
+   "min_area": 2.5,
+   "merge": 5,
+   "palette": "ma"
+  },
+  {
+   "name": "m_head",
+   "mask": "masks/m_head.png",
+   "k": 20,
+   "eps": 0.7,
+   "min_area": 2.5,
+   "merge": 5,
+   "palette": "ma"
+  },
+  {
+   "name": "m_armr",
+   "mask": "masks/m_armr.png",
+   "k": 20,
+   "eps": 0.7,
+   "min_area": 2.5,
+   "merge": 5,
+   "palette": "ma"
+  },
+  {
+   "name": "s_hand",
+   "mask": "masks/s_hand.png",
+   "k": 20,
+   "eps": 0.7,
+   "min_area": 2.5,
+   "merge": 5,
+   "palette": "su",
+   "under": {
+    "s_body": 110
+   }
+  },
+  {
+   "name": "s_body",
+   "mask": "masks/s_body.png",
+   "k": 20,
+   "eps": 0.7,
+   "min_area": 2.5,
+   "merge": 5,
+   "palette": "su",
+   "under": {
+    "s_armb": 110,
+    "s_head": 50
+   }
+  },
+  {
+   "name": "s_armb",
+   "mask": "masks/s_armb.png",
+   "k": 20,
+   "eps": 0.7,
+   "min_area": 2.5,
+   "merge": 5,
+   "palette": "su"
+  },
+  {
+   "name": "s_head",
+   "mask": "masks/s_head.png",
+   "k": 20,
+   "eps": 0.7,
+   "min_area": 2.5,
+   "merge": 5,
+   "palette": "su"
+  },
+  {
+   "name": "arc",
+   "mask": "masks/arc.png",
+   "k": 3,
+   "eps": 0.8,
+   "min_area": 4,
+   "merge": 6,
+   "soft": 2.0,
+   "dist": true
+  }
+ ]
+}

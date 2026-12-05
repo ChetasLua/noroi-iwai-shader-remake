@@ -1,0 +1,9 @@
+{"image": "ref/gen/e2a.png", "frames": 36,
+ "layers": [
+  {"name": "bg", "k": 28, "eps": 0.7, "min_area": 4, "merge": 4, "soft": 3, "inpaint": true},
+  {"name": "embers", "mask": "masks/embers.png", "k": 14, "eps": 0.5, "min_area": 2, "merge": 6, "soft": 1.5, "dist": true},
+  {"name": "lega", "mask": "masks/legA.png", "k": 14, "eps": 0.4, "min_area": 2, "merge": 5, "palette": "sil", "dist": true},
+  {"name": "legb", "mask": "masks/legB.png", "k": 14, "eps": 0.4, "min_area": 2, "merge": 5, "palette": "sil", "dist": true},
+  {"name": "body", "mask": "masks/body.png", "k": 14, "eps": 0.4, "min_area": 2, "merge": 5, "palette": "sil", "dist": true},
+  {"name": "arm", "mask": "masks/arm.png", "k": 14, "eps": 0.4, "min_area": 2, "merge": 5, "palette": "sil"}
+ ]}

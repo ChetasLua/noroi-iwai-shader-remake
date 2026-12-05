@@ -1,0 +1,9 @@
+{"image": "ref/gen/b3a.png", "frames": 9,
+ "layers": [
+  {"name": "bg", "k": 20, "eps": 0.5, "min_area": 2, "merge": 6, "inpaint": true},
+  {"name": "body", "mask": "masks/body.png", "k": 20, "eps": 0.5, "min_area": 2, "merge": 6, "under": {"head": 40}},
+  {"name": "head", "mask": "masks/head.png", "k": 28, "eps": 0.25, "min_area": 0.5, "merge": 3, "dist": true},
+  {"name": "cover", "mask": "masks/cover.png", "k": 4, "eps": 1.0, "min_area": 8, "dist": true},
+  {"name": "mouth", "mask": "masks/mouth2.png", "k": 14, "eps": 0.4, "min_area": 1.5, "merge": 5},
+  {"name": "tongue", "mask": "masks/tongue.png", "k": 8, "eps": 0.4, "min_area": 1.5, "merge": 5, "dist": true}
+ ]}

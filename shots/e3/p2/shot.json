@@ -1,0 +1,1 @@
+{"image": "ref/gen/e3b.png", "frames": 36, "layers": [{"name": "bg", "k": 20, "eps": 0.8, "min_area": 4, "merge": 5, "soft": 3, "inpaint": true}, {"name": "glasses", "mask": "masks/glasses.png", "k": 16, "eps": 0.3, "min_area": 1.5, "merge": 8.5, "outline": 0}, {"name": "bubbles", "mask": "masks/bubbles.png", "k": 10, "eps": 0.45, "min_area": 1.5, "merge": 5, "outline": 0}]}

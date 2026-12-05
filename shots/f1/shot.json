@@ -1,0 +1,9 @@
+{"image": "shots/f1/src_clean.png", "frames": 72,
+ "layers": [
+  {"name": "bg", "k": 16, "eps": 0.8, "min_area": 3, "merge": 3, "soft": 1.2, "inpaint": true},
+  {"name": "whole", "mask": "masks/sukuna.png", "k": 2, "eps": 3.0, "min_area": 400, "merge": 3, "dist": true},
+  {"name": "body", "mask": "masks/body.png", "k": 16, "eps": 0.45, "min_area": 0.8, "merge": 3, "palette": "suk", "under": {"head": 36, "arml": 34, "armr": 34}},
+  {"name": "head", "mask": "masks/head.png", "k": 16, "eps": 0.45, "min_area": 0.8, "merge": 3, "palette": "suk", "under": {"arml": 34, "armr": 34}},
+  {"name": "arml", "mask": "masks/arml.png", "k": 16, "eps": 0.45, "min_area": 0.8, "merge": 3, "palette": "suk", "under": {"armr": 2}, "dist": true},
+  {"name": "armr", "mask": "masks/armr.png", "k": 16, "eps": 0.45, "min_area": 0.8, "merge": 3, "palette": "suk", "dist": true}
+ ]}

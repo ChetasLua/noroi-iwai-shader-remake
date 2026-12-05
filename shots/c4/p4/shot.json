@@ -1,0 +1,14 @@
+{
+ "image": "ref/gen/c4c.png",
+ "frames": 9,
+ "layers": [
+  {
+   "name": "bg",
+   "inpaint": false,
+   "k": 14,
+   "eps": 0.45,
+   "min_area": 1.5,
+   "merge": 5
+  }
+ ]
+}

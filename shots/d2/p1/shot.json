@@ -1,0 +1,116 @@
+{
+ "image": "shots/d2/p1/plate.png",
+ "frames": 36,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 16,
+   "eps": 0.6,
+   "min_area": 3,
+   "merge": 6,
+   "inpaint": true
+  },
+  {
+   "name": "farm",
+   "mask": "masks/farm.png",
+   "k": 28,
+   "eps": 0.3,
+   "min_area": 0.6,
+   "merge": 8,
+   "under": {
+    "uarm": 16
+   },
+   "palette": "nobara",
+   "dist": true
+  },
+  {
+   "name": "uarm",
+   "mask": "masks/uarm.png",
+   "k": 28,
+   "eps": 0.3,
+   "min_area": 0.6,
+   "merge": 8,
+   "under": {
+    "torso": 40,
+    "head": 30
+   },
+   "palette": "nobara"
+  },
+  {
+   "name": "legb",
+   "mask": "masks/legb.png",
+   "k": 28,
+   "eps": 0.3,
+   "min_area": 0.6,
+   "merge": 8,
+   "under": {
+    "pelvis": 46
+   },
+   "palette": "nobara"
+  },
+  {
+   "name": "legf",
+   "mask": "masks/legf.png",
+   "k": 28,
+   "eps": 0.3,
+   "min_area": 0.6,
+   "merge": 8,
+   "under": {
+    "pelvis": 46
+   },
+   "palette": "nobara"
+  },
+  {
+   "name": "torso",
+   "mask": "masks/torso.png",
+   "k": 28,
+   "eps": 0.3,
+   "min_area": 0.6,
+   "merge": 8,
+   "under": {
+    "pelvis": 22,
+    "armf": 26,
+    "head": 22
+   },
+   "palette": "nobara",
+   "dist": true
+  },
+  {
+   "name": "pelvis",
+   "mask": "masks/pelvis.png",
+   "k": 28,
+   "eps": 0.3,
+   "min_area": 0.6,
+   "merge": 8,
+   "palette": "nobara"
+  },
+  {
+   "name": "armf",
+   "mask": "masks/armf.png",
+   "k": 28,
+   "eps": 0.3,
+   "min_area": 0.6,
+   "merge": 8,
+   "palette": "nobara",
+   "dist": true
+  },
+  {
+   "name": "head",
+   "mask": "masks/head.png",
+   "k": 22,
+   "eps": 0.15,
+   "min_area": 0.15,
+   "merge": 6
+  },
+  {
+   "name": "nails",
+   "mask": "masks/nails.png",
+   "k": 14,
+   "eps": 0.5,
+   "min_area": 2,
+   "merge": 5,
+   "soft": 1.2,
+   "dist": true
+  }
+ ]
+}

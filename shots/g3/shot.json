@@ -1,0 +1,14 @@
+{"image": "shots/g3/src.png", "frames": 72,
+ "layers": [
+  {"name": "bg", "k": 36, "eps": 0.7, "min_area": 4, "merge": 5, "soft": 0.8, "inpaint": true},
+  {"name": "todo", "mask": "masks/todo.png", "k": 22, "eps": 0.3, "min_area": 0.6, "merge": 5, "palette": "todo", "under": {"itadori": 16, "megumi": 18, "tfist": 30}},
+  {"name": "itadori", "mask": "masks/itadori.png", "k": 22, "eps": 0.3, "min_area": 0.6, "merge": 5, "palette": "itadori", "under": {"tfist": 30, "megumi": 16, "gojo": 14, "ihand": 22}},
+  {"name": "tfist", "mask": "masks/tfist.png", "k": 22, "eps": 0.3, "min_area": 0.6, "merge": 5, "palette": "todo"},
+  {"name": "megumi", "mask": "masks/megumi.png", "k": 20, "eps": 0.3, "min_area": 0.6, "merge": 5, "under": {"nobara": 18}},
+  {"name": "gojo", "mask": "masks/gojo.png", "k": 22, "eps": 0.3, "min_area": 0.6, "merge": 5, "under": {"ihand": 22, "nobara": 22}},
+  {"name": "ihand", "mask": "masks/ihand.png", "k": 22, "eps": 0.3, "min_area": 0.6, "merge": 5, "palette": "itadori", "under": {"nobara": 14}},
+  {"name": "nobara", "mask": "masks/nobara.png", "k": 24, "eps": 0.3, "min_area": 0.6, "merge": 5},
+  {"name": "nbody", "mask": "masks/nbody.png", "k": 24, "eps": 0.3, "min_area": 0.6, "merge": 4, "under": {"nhead": 18}},
+  {"name": "nhead", "mask": "masks/nhead.png", "k": 20, "eps": 0.3, "min_area": 0.6, "merge": 4},
+  {"name": "butterfly", "mask": "masks/butterfly.png", "k": 6, "eps": 0.3, "min_area": 1, "merge": 5}
+ ]}

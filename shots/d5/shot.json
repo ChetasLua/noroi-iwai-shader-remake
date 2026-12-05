@@ -1,0 +1,10 @@
+{"image": "ref/gen/d5.png", "frames": 72,
+ "layers": [
+  {"name": "bg", "k": 20, "eps": 0.5, "min_area": 2, "merge": 5, "inpaint": true},
+  {"name": "red", "mask": "masks/red.png", "k": 10, "eps": 0.5, "min_area": 2, "merge": 5},
+  {"name": "blue", "mask": "masks/blue.png", "k": 10, "eps": 0.5, "min_area": 2, "merge": 5},
+  {"name": "head", "mask": "masks/head.png", "k": 24, "eps": 0.4, "min_area": 1.5, "merge": 6, "light_split": 185, "palette": "gojo", "under": {"body": 30}, "dist": true},
+  {"name": "body", "mask": "masks/body.png", "k": 24, "eps": 0.4, "min_area": 1.5, "merge": 6, "light_split": 185, "palette": "gojo", "under": {"arml": 44, "armr": 44}, "dist": true},
+  {"name": "arml", "mask": "masks/arml.png", "k": 24, "eps": 0.4, "min_area": 1.5, "merge": 6, "light_split": 185, "palette": "gojo", "dist": true},
+  {"name": "armr", "mask": "masks/armr.png", "k": 24, "eps": 0.4, "min_area": 1.5, "merge": 6, "light_split": 185, "palette": "gojo", "dist": true}
+ ]}

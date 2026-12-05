@@ -1,0 +1,14 @@
+{"image": "ref/gen/c1.png", "frames": 72,
+ "layers": [
+  {"name": "bg", "k": 3, "eps": 2.0, "min_area": 60, "merge": 10, "inpaint": false},
+  {"name": "back", "mask": "masks/back.png", "hidden": "masks/back_hidden.png", "k": 14, "eps": 1.0, "min_area": 8, "merge": 8},
+  {"name": "plate", "mask": "masks/plate.png", "k": 40, "eps": 0.5, "min_area": 2, "merge": 5},
+  {"name": "ink", "mask": "masks/ink.png", "k": 2, "eps": 0.5, "min_area": 6, "merge": 8},
+  {"name": "lights", "mask": "masks/lights.png", "k": 8, "eps": 0.5, "min_area": 2, "merge": 6},
+  {"name": "crowd0", "mask": "masks/crowd0.png", "k": 20, "eps": 0.4, "min_area": 1.5, "merge": 6, "palette": "crowd", "dist": true},
+  {"name": "crowd1", "mask": "masks/crowd1.png", "k": 20, "eps": 0.4, "min_area": 1.5, "merge": 6, "palette": "crowd", "dist": true},
+  {"name": "crowd2", "mask": "masks/crowd2.png", "k": 20, "eps": 0.4, "min_area": 1.5, "merge": 6, "palette": "crowd", "dist": true},
+  {"name": "crowd3", "mask": "masks/crowd3.png", "k": 20, "eps": 0.4, "min_area": 1.5, "merge": 6, "palette": "crowd", "dist": true},
+  {"name": "trees", "mask": "masks/trees.png", "k": 8, "eps": 0.5, "min_area": 2, "merge": 6},
+  {"name": "signal", "mask": "masks/signal.png", "k": 12, "eps": 0.5, "min_area": 2, "merge": 6}
+ ]}

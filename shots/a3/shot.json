@@ -1,0 +1,6 @@
+{"image": "ref/gen/a3.png", "frames": 36,
+ "layers": [
+  {"name": "bg", "k": 6, "eps": 0.8, "min_area": 8, "merge": 2, "soft": 3, "inpaint": true},
+  {"name": "ink", "mask": "masks/kanji.png", "k": 2, "eps": 0.35, "min_area": 1.0, "merge": 6, "dist": true},
+  {"name": "blot", "mask": "masks/blot.png", "k": 2, "eps": 0.35, "min_area": 1.0, "merge": 6, "dist": true}
+ ]}

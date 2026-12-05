@@ -1,0 +1,1 @@
+{"image": "ref/gen/c3d.png", "frames": 18, "layers": [{"name": "bg", "k": 36, "eps": 0.6, "min_area": 3, "merge": 4, "soft": 3, "inpaint": true}, {"name": "hand", "mask": "masks/hand.png", "k": 24, "eps": 0.4, "min_area": 1.5, "merge": 5}]}

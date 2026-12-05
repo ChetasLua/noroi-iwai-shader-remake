@@ -1,0 +1,10 @@
+{"image": "shots/h2/p1/key.png", "frames": 36,
+ "layers": [
+  {"name": "bg", "k": 14, "eps": 0.5, "min_area": 2, "merge": 6, "inpaint": false},
+  {"name": "farm", "mask": "masks/farm.png", "k": 20, "eps": 0.35, "min_area": 1.2, "merge": 4, "under": {"body": 50}, "palette": "arm"},
+  {"name": "fleg", "mask": "masks/fleg.png", "k": 24, "eps": 0.4, "min_area": 1.5, "merge": 5, "under": {"nleg": 70, "body": 60}, "palette": "cloth"},
+  {"name": "nleg", "mask": "masks/nleg.png", "k": 24, "eps": 0.4, "min_area": 1.5, "merge": 5, "under": {"body": 60}, "palette": "cloth"},
+  {"name": "head", "mask": "masks/head.png", "k": 22, "eps": 0.3, "min_area": 1.0, "merge": 3, "under": {"body": 26}},
+  {"name": "body", "mask": "masks/body.png", "k": 24, "eps": 0.4, "min_area": 1.5, "merge": 5, "under": {"narm": 80}, "palette": "cloth", "dist": true},
+  {"name": "narm", "mask": "masks/narm.png", "k": 20, "eps": 0.35, "min_area": 1.2, "merge": 4, "palette": "arm"}
+ ]}

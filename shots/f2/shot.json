@@ -1,0 +1,11 @@
+{"image": "ref/gen/f2.png", "frames": 72, "layers": [
+ {"name": "bg", "k": 14, "eps": 1.0, "min_area": 9, "merge": 6, "inpaint": true},
+ {"name": "hull", "mask": "masks/shrine.png", "k": 2, "eps": 3.0, "min_area": 4000, "merge": 40, "dist": true},
+ {"name": "refl", "mask": "masks/refl.png", "k": 2, "eps": 3.0, "min_area": 4000, "merge": 40, "dist": true},
+ {"name": "back", "mask": "masks/back.png", "k": 11, "eps": 0.55, "min_area": 0.9, "merge": 8.0, "palette": "shrine", "under": {"pilLL": 16, "pilL": 40, "pilR": 40, "pilRR": 16, "cskull": 18}},
+ {"name": "pilLL", "mask": "masks/pilLL.png", "k": 11, "eps": 0.55, "min_area": 0.9, "merge": 8.0, "palette": "shrine"},
+ {"name": "pilL", "dist": true, "mask": "masks/pilL.png", "k": 11, "eps": 0.55, "min_area": 0.9, "merge": 8.0, "palette": "shrine"},
+ {"name": "pilR", "dist": true, "mask": "masks/pilR.png", "k": 11, "eps": 0.55, "min_area": 0.9, "merge": 8.0, "palette": "shrine"},
+ {"name": "pilRR", "mask": "masks/pilRR.png", "k": 11, "eps": 0.55, "min_area": 0.9, "merge": 8.0, "palette": "shrine"},
+ {"name": "cskull", "mask": "masks/cskull.png", "k": 11, "eps": 0.55, "min_area": 0.9, "merge": 8.0, "palette": "shrine"}
+]}

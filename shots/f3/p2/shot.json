@@ -1,0 +1,12 @@
+{"image": "ref/gen/f3b.png", "frames": 27,
+ "layers": [
+  {"name": "bg", "k": 20, "eps": 0.5, "min_area": 2, "merge": 6, "inpaint": true},
+  {"name": "dust", "mask": "masks/dust.png", "k": 6, "eps": 0.5, "min_area": 2, "merge": 5},
+  {"name": "legb", "mask": "masks/legb.png", "k": 20, "eps": 0.3, "min_area": 0.8, "merge": 6, "under": {"cloth": 16, "legf": 8}, "palette": "maho"},
+  {"name": "legf", "mask": "masks/legf.png", "k": 10, "eps": 0.25, "min_area": 0.4, "merge": 4, "under": {"cloth": 46}, "dist": true},
+  {"name": "torso", "mask": "masks/torso.png", "k": 20, "eps": 0.3, "min_area": 0.8, "merge": 6, "under": {"cloth": 40, "arml": 30}, "palette": "maho", "dist": true},
+  {"name": "cloth", "mask": "masks/cloth.png", "k": 12, "eps": 0.35, "min_area": 1.0, "merge": 6, "dist": true},
+  {"name": "arml", "mask": "masks/arml.png", "k": 20, "eps": 0.3, "min_area": 0.8, "merge": 6, "palette": "maho"},
+  {"name": "armr", "mask": "masks/arm.png", "k": 20, "eps": 0.3, "min_area": 0.8, "merge": 6, "palette": "maho", "dist": true},
+  {"name": "wheel", "mask": "masks/wheel.png", "k": 12, "eps": 0.4, "min_area": 1.5, "merge": 4, "soft": 1.0}
+ ]}

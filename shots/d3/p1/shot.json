@@ -1,0 +1,10 @@
+{"image": "shots/d3/p1/canvas.png", "frames": 63,
+ "layers": [
+  {"name": "bg", "k": 28, "eps": 0.5, "min_area": 2, "merge": 5, "inpaint": false},
+  {"name": "torso", "mask": "masks/torso.png", "k": 22, "eps": 0.4, "min_area": 1.5, "merge": 5, "outline": 2.4, "outline_color": [0.07, 0.05, 0.06], "palette": "todo"},
+  {"name": "uarml", "mask": "masks/uarml.png", "k": 22, "eps": 0.4, "min_area": 1.5, "merge": 5, "palette": "todo"},
+  {"name": "uarmr", "mask": "masks/uarmr.png", "k": 22, "eps": 0.4, "min_area": 1.5, "merge": 5, "palette": "todo"},
+  {"name": "head", "mask": "masks/head.png", "k": 22, "eps": 0.35, "min_area": 1.0, "merge": 5, "palette": "todo"},
+  {"name": "farml", "mask": "masks/farml.png", "k": 22, "eps": 0.4, "min_area": 1.5, "merge": 5, "palette": "todo", "dist": true},
+  {"name": "farmr", "mask": "masks/farmr.png", "k": 22, "eps": 0.4, "min_area": 1.5, "merge": 5, "palette": "todo", "dist": true}
+ ]}

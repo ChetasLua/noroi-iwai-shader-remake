@@ -1,0 +1,114 @@
+{
+ "image": "ref/1.jpg",
+ "frames": 72,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 40,
+   "eps": 0.8,
+   "min_area": 4,
+   "merge": 5,
+   "soft": 3.5,
+   "inpaint": true
+  },
+  {
+   "name": "string",
+   "mask": "masks/string.png",
+   "k": 2,
+   "eps": 2.0,
+   "min_area": 30,
+   "soft": 0
+  },
+  {
+   "name": "arrow",
+   "mask": "masks/arrow.png",
+   "k": 36,
+   "eps": 0.6,
+   "min_area": 3,
+   "merge": 5,
+   "soft": 2.0,
+   "dist": true
+  },
+  {
+   "name": "arm",
+   "mask": "masks/arm.png",
+   "k": 32,
+   "eps": 0.35,
+   "min_area": 0.8,
+   "merge": 8,
+   "soft": 0,
+   "outline": 1.2,
+   "outline_color": [
+    0.1,
+    0.05,
+    0.03
+   ],
+   "under": {
+    "body": 44
+   },
+   "palette": "fig",
+   "dist": true
+  },
+  {
+   "name": "body",
+   "mask": "masks/body.png",
+   "k": 32,
+   "eps": 0.35,
+   "min_area": 0.8,
+   "merge": 7,
+   "soft": 0,
+   "outline": 1.2,
+   "outline_color": [
+    0.1,
+    0.05,
+    0.03
+   ],
+   "under": {
+    "head": 26
+   },
+   "palette": "fig",
+   "dist": true
+  },
+  {
+   "name": "head",
+   "mask": "masks/head.png",
+   "k": 32,
+   "eps": 0.35,
+   "min_area": 0.8,
+   "merge": 4,
+   "soft": 0,
+   "outline": 1.2,
+   "outline_color": [
+    0.1,
+    0.05,
+    0.03
+   ],
+   "palette": "fig",
+   "dist": true
+  },
+  {
+   "name": "hand2",
+   "mask": "masks/hand2.png",
+   "k": 32,
+   "eps": 0.35,
+   "min_area": 0.8,
+   "merge": 4,
+   "soft": 0,
+   "outline": 1.2,
+   "outline_color": [
+    0.1,
+    0.05,
+    0.03
+   ],
+   "palette": "fig"
+  },
+  {
+   "name": "ink",
+   "mask": "masks/ink.png",
+   "k": 2,
+   "eps": 0.3,
+   "min_area": 0.5,
+   "soft": 0
+  }
+ ]
+}

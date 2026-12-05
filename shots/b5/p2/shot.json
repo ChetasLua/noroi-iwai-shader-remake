@@ -1,0 +1,6 @@
+{"image": "shots/b5/p2/plate.png", "frames": 18,
+ "layers": [
+  {"name": "bg", "k": 14, "eps": 0.8, "min_area": 3, "merge": 3, "inpaint": true},
+  {"name": "torso", "mask": "masks/r_torso.png", "under": {"arm": 120}, "k": 24, "eps": 0.5, "min_area": 2, "merge": 3, "palette": "n"},
+  {"name": "arm", "mask": "masks/r_arm.png", "k": 24, "eps": 0.5, "min_area": 2, "merge": 3, "palette": "n"}
+ ]}

@@ -1,0 +1,108 @@
+{
+ "image": "shots/d4/p2/d4a_clean.png",
+ "frames": 18,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 26,
+   "eps": 0.5,
+   "min_area": 2,
+   "merge": 6,
+   "inpaint": true
+  },
+  {
+   "name": "slabs",
+   "mask": "masks/slabs.png",
+   "k": 10,
+   "eps": 0.5,
+   "min_area": 2,
+   "merge": 6
+  },
+  {
+   "name": "legb",
+   "mask": "masks/legb.png",
+   "k": 32,
+   "eps": 0.3,
+   "min_area": 1.0,
+   "merge": 5,
+   "palette": "yuji",
+   "under": {
+    "torso": 30,
+    "legf": 16
+   }
+  },
+  {
+   "name": "arml",
+   "mask": "masks/arml.png",
+   "k": 32,
+   "eps": 0.3,
+   "min_area": 1.0,
+   "merge": 5,
+   "palette": "yuji",
+   "under": {
+    "torso": 40
+   },
+   "dist": true,
+   "outline": 2.2,
+   "outline_color": [
+    0.05,
+    0.04,
+    0.06
+   ]
+  },
+  {
+   "name": "armr",
+   "mask": "masks/armr.png",
+   "k": 32,
+   "eps": 0.3,
+   "min_area": 1.0,
+   "merge": 5,
+   "palette": "yuji",
+   "under": {
+    "torso": 40
+   }
+  },
+  {
+   "name": "torso",
+   "mask": "masks/torso.png",
+   "k": 32,
+   "eps": 0.3,
+   "min_area": 1.0,
+   "merge": 5,
+   "palette": "yuji",
+   "under": {
+    "head": 26,
+    "legf": 50
+   },
+   "dist": true
+  },
+  {
+   "name": "legf",
+   "mask": "masks/legf.png",
+   "k": 32,
+   "eps": 0.3,
+   "min_area": 1.0,
+   "merge": 5,
+   "palette": "yuji",
+   "dist": true
+  },
+  {
+   "name": "head",
+   "mask": "masks/head.png",
+   "k": 32,
+   "eps": 0.3,
+   "min_area": 1.0,
+   "merge": 5,
+   "palette": "yuji"
+  },
+  {
+   "name": "aura",
+   "mask": "masks/aura2.png",
+   "k": 8,
+   "eps": 0.5,
+   "min_area": 2,
+   "merge": 6,
+   "dist": true
+  }
+ ]
+}

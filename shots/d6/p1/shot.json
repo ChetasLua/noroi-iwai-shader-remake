@@ -1,0 +1,9 @@
+{"image": "ref/gen/c3d.png", "frames": 18,
+ "layers": [
+  {"name": "bg", "k": 48, "eps": 0.7, "min_area": 4, "merge": 3, "soft": 14, "inpaint": true},
+  {"name": "arm", "mask": "masks/arm.png", "k": 3, "eps": 2.0, "min_area": 60, "merge": 20, "dist": true},
+  {"name": "thumb", "mask": "masks/thumb.png", "k": 24, "eps": 0.4, "min_area": 1.5, "merge": 5, "palette": "hand", "under": {"hand": 70}},
+  {"name": "hand", "mask": "masks/palm.png", "k": 24, "eps": 0.4, "min_area": 1.5, "merge": 5, "palette": "hand", "under": {"fing": 45, "sleeve": 70}},
+  {"name": "fing", "mask": "masks/fing.png", "k": 24, "eps": 0.4, "min_area": 1.5, "merge": 5, "palette": "hand"},
+  {"name": "sleeve", "mask": "masks/sleeve.png", "k": 14, "eps": 0.4, "min_area": 2, "merge": 6}
+ ]}

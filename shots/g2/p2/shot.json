@@ -1,0 +1,61 @@
+{
+ "image": "shots/g2/p2/src.png",
+ "frames": 54,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 22,
+   "eps": 0.6,
+   "min_area": 3,
+   "merge": 5,
+   "soft": 1.5,
+   "inpaint": true
+  },
+  {
+   "name": "halo",
+   "mask": "masks/halo.png",
+   "k": 2,
+   "eps": 2.0,
+   "min_area": 60
+  },
+  {
+   "name": "yuji",
+   "mask": "masks/yuji.png",
+   "k": 22,
+   "eps": 0.45,
+   "min_area": 2.5,
+   "merge": 8,
+   "under": {
+    "megumi": 44,
+    "nobara": 44
+   },
+   "dist": true
+  },
+  {
+   "name": "megumi",
+   "mask": "masks/megumi.png",
+   "k": 20,
+   "eps": 0.45,
+   "min_area": 2.5,
+   "merge": 8,
+   "dist": true
+  },
+  {
+   "name": "nobara",
+   "mask": "masks/nobara.png",
+   "k": 22,
+   "eps": 0.45,
+   "min_area": 2.5,
+   "merge": 8,
+   "dist": true
+  },
+  {
+   "name": "faces",
+   "mask": "masks/faces.png",
+   "k": 34,
+   "eps": 0.3,
+   "min_area": 0.7,
+   "merge": 3.2
+  }
+ ]
+}

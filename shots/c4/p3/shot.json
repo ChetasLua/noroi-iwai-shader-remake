@@ -1,0 +1,58 @@
+{
+ "image": "ref/gen/c4b.png",
+ "frames": 9,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 12,
+   "eps": 0.3,
+   "min_area": 0.8,
+   "merge": 4,
+   "inpaint": false
+  },
+  {
+   "name": "burst",
+   "mask": "masks/burst.png",
+   "k": 4,
+   "eps": 0.3,
+   "min_area": 0.8,
+   "merge": 4,
+   "dist": true
+  },
+  {
+   "name": "spark",
+   "mask": "masks/spark.png",
+   "k": 4,
+   "eps": 0.3,
+   "min_area": 0.8,
+   "merge": 4,
+   "dist": true
+  },
+  {
+   "name": "flame",
+   "mask": "masks/flame.png",
+   "k": 6,
+   "eps": 0.4,
+   "min_area": 1.0,
+   "merge": 4,
+   "dist": true
+  },
+  {
+   "name": "nail",
+   "mask": "masks/nail.png",
+   "k": 8,
+   "eps": 0.3,
+   "min_area": 0.8,
+   "merge": 4
+  },
+  {
+   "name": "hammer",
+   "mask": "masks/hammer.png",
+   "k": 12,
+   "eps": 0.3,
+   "min_area": 0.8,
+   "merge": 4,
+   "dist": true
+  }
+ ]
+}

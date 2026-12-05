@@ -1,0 +1,8 @@
+{"image": "shots/e5/p1/src.png", "frames": 72,
+ "layers": [
+  {"name": "bg", "k": 26, "eps": 0.55, "min_area": 3, "merge": 5, "inpaint": true},
+  {"name": "body", "mask": "masks/body.png", "k": 16, "eps": 0.4, "min_area": 1.5, "merge": 5, "palette": "yuji", "under": {"arml": 10, "armr": 10, "head": 8}},
+  {"name": "arml", "mask": "masks/arml.png", "k": 16, "eps": 0.4, "min_area": 1.5, "merge": 5, "palette": "yuji"},
+  {"name": "armr", "mask": "masks/armr.png", "k": 16, "eps": 0.4, "min_area": 1.5, "merge": 5, "palette": "yuji"},
+  {"name": "head", "mask": "masks/head.png", "k": 16, "eps": 0.4, "min_area": 1.5, "merge": 5, "palette": "yuji"}
+ ]}

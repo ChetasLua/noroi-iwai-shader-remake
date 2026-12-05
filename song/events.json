@@ -1,0 +1,8609 @@
+{
+"fps": 24,
+"frames": 2736,
+"shots": {
+"a1": {
+"start": 0,
+"n": 72,
+"module": true,
+"events": 18
+},
+"a2": {
+"start": 72,
+"n": 36,
+"module": true,
+"events": 30
+},
+"a3": {
+"start": 108,
+"n": 36,
+"module": true,
+"events": 23
+},
+"b1": {
+"start": 144,
+"n": 72,
+"module": true,
+"events": 28
+},
+"b2": {
+"start": 216,
+"n": 72,
+"module": true,
+"events": 21
+},
+"b3": {
+"start": 288,
+"n": 72,
+"module": true,
+"events": 9
+},
+"b4": {
+"start": 360,
+"n": 72,
+"module": true,
+"events": 16
+},
+"b5": {
+"start": 432,
+"n": 72,
+"module": true,
+"events": 12
+},
+"b6": {
+"start": 504,
+"n": 72,
+"module": true,
+"events": 13
+},
+"c1": {
+"start": 576,
+"n": 72,
+"module": true,
+"events": 12
+},
+"c2": {
+"start": 648,
+"n": 72,
+"module": true,
+"events": 14
+},
+"c3": {
+"start": 720,
+"n": 72,
+"module": true,
+"events": 22
+},
+"c4": {
+"start": 792,
+"n": 72,
+"module": true,
+"events": 15
+},
+"d1": {
+"start": 864,
+"n": 72,
+"module": true,
+"events": 18
+},
+"d2": {
+"start": 936,
+"n": 72,
+"module": true,
+"events": 19
+},
+"d3": {
+"start": 1008,
+"n": 72,
+"module": true,
+"events": 19
+},
+"d4": {
+"start": 1080,
+"n": 72,
+"module": true,
+"events": 28
+},
+"d5": {
+"start": 1152,
+"n": 72,
+"module": true,
+"events": 22
+},
+"d6": {
+"start": 1224,
+"n": 72,
+"module": true,
+"events": 9
+},
+"e1": {
+"start": 1296,
+"n": 72,
+"module": true,
+"events": 16
+},
+"e2": {
+"start": 1368,
+"n": 72,
+"module": true,
+"events": 8
+},
+"e3": {
+"start": 1440,
+"n": 72,
+"module": true,
+"events": 11
+},
+"e4": {
+"start": 1512,
+"n": 72,
+"module": true,
+"events": 17
+},
+"e5": {
+"start": 1584,
+"n": 144,
+"module": true,
+"events": 12
+},
+"f1": {
+"start": 1728,
+"n": 72,
+"module": true,
+"events": 32
+},
+"f2": {
+"start": 1800,
+"n": 72,
+"module": true,
+"events": 13
+},
+"f3": {
+"start": 1872,
+"n": 72,
+"module": true,
+"events": 18
+},
+"f4": {
+"start": 1944,
+"n": 72,
+"module": true,
+"events": 21
+},
+"f5": {
+"start": 2016,
+"n": 72,
+"module": true,
+"events": 25
+},
+"h1": {
+"start": 2088,
+"n": 72,
+"module": true,
+"events": 9
+},
+"h2": {
+"start": 2160,
+"n": 72,
+"module": true,
+"events": 30
+},
+"h3": {
+"start": 2232,
+"n": 72,
+"module": true,
+"events": 23
+},
+"h4": {
+"start": 2304,
+"n": 72,
+"module": true,
+"events": 30
+},
+"g1": {
+"start": 2376,
+"n": 72,
+"module": true,
+"events": 10
+},
+"g2": {
+"start": 2448,
+"n": 108,
+"module": true,
+"events": 23
+},
+"g3": {
+"start": 2556,
+"n": 72,
+"module": true,
+"events": 35
+},
+"g4": {
+"start": 2628,
+"n": 108,
+"module": true,
+"events": 13
+}
+},
+"events": [
+{
+"shot": "a1",
+"lf": 0.0,
+"f": 0.0,
+"t": 0.0,
+"kind": "breath",
+"source": "shot",
+"opts": {
+"note": "one slow exhale out of the black, 0-8"
+}
+},
+{
+"shot": "a1",
+"lf": 4.0,
+"f": 4.0,
+"t": 0.16667,
+"kind": "scratch",
+"source": "shot",
+"opts": {
+"note": "first light: it scribbles out along the first spoke, 4-9"
+}
+},
+{
+"shot": "a1",
+"lf": 9.0,
+"f": 9.0,
+"t": 0.375,
+"kind": "ignite",
+"source": "shot",
+"opts": {
+"n": 0,
+"size": 0.5,
+"note": "orb 1 catches: white-hot hiss and struck bell, each higher"
+}
+},
+{
+"shot": "a1",
+"lf": 18.0,
+"f": 18.0,
+"t": 0.75,
+"kind": "ignite",
+"source": "shot",
+"opts": {
+"n": 1,
+"size": 0.56,
+"note": "orb 2 catches: white-hot hiss and struck bell, each higher"
+}
+},
+{
+"shot": "a1",
+"lf": 23.0,
+"f": 23.0,
+"t": 0.95833,
+"kind": "ignite",
+"source": "shot",
+"opts": {
+"n": 2,
+"size": 0.62,
+"note": "orb 3 catches: white-hot hiss and struck bell, each higher"
+}
+},
+{
+"shot": "a1",
+"lf": 27.0,
+"f": 27.0,
+"t": 1.125,
+"kind": "ignite",
+"source": "shot",
+"opts": {
+"n": 3,
+"size": 0.6799999999999999,
+"note": "orb 4 catches: white-hot hiss and struck bell, each higher"
+}
+},
+{
+"shot": "a1",
+"lf": 30.0,
+"f": 30.0,
+"t": 1.25,
+"kind": "ignite",
+"source": "shot",
+"opts": {
+"n": 4,
+"size": 0.74,
+"note": "orb 5 catches: white-hot hiss and struck bell, each higher"
+}
+},
+{
+"shot": "a1",
+"lf": 33.0,
+"f": 33.0,
+"t": 1.375,
+"kind": "ignite",
+"source": "shot",
+"opts": {
+"n": 5,
+"size": 0.8,
+"note": "orb 6 catches: white-hot hiss and struck bell, each higher"
+}
+},
+{
+"shot": "a1",
+"lf": 36.0,
+"f": 36.0,
+"t": 1.5,
+"kind": "ignite",
+"source": "shot",
+"opts": {
+"n": 6,
+"size": 0.86,
+"note": "orb 7 catches: white-hot hiss and struck bell, each higher"
+}
+},
+{
+"shot": "a1",
+"lf": 39.0,
+"f": 39.0,
+"t": 1.625,
+"kind": "ignite",
+"source": "shot",
+"opts": {
+"n": 7,
+"size": 0.9199999999999999,
+"note": "orb 8 catches: white-hot hiss and struck bell, each higher"
+}
+},
+{
+"shot": "a1",
+"lf": 45.0,
+"f": 45.0,
+"t": 1.875,
+"kind": "blaze",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "wheel at full burn, the thing under it is grinning"
+}
+},
+{
+"shot": "a1",
+"lf": 50.0,
+"f": 50.0,
+"t": 2.08333,
+"kind": "creak",
+"source": "shot",
+"opts": {
+"note": "wheel leans back 50-53: wood and iron strain"
+}
+},
+{
+"shot": "a1",
+"lf": 54.0,
+"f": 54.0,
+"t": 2.25,
+"kind": "gakon",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "one notch (8 back, 45, 12 over), 3 frames, the heaviest hit of the opening; beams sweep the horn and wings"
+}
+},
+{
+"shot": "a1",
+"lf": 56.0,
+"f": 56.0,
+"t": 2.33333,
+"kind": "dust",
+"source": "shot",
+"opts": {
+"size": 0.5
+}
+},
+{
+"shot": "a1",
+"lf": 57.0,
+"f": 57.0,
+"t": 2.375,
+"kind": "bounce",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "overshoot settles"
+}
+},
+{
+"shot": "a1",
+"lf": 60.0,
+"f": 60.0,
+"t": 2.5,
+"kind": "push",
+"source": "shot",
+"opts": {
+"note": "accelerating rush 60-72"
+}
+},
+{
+"shot": "a1",
+"lf": 60.0,
+"f": 60.0,
+"t": 2.5,
+"kind": "jaw",
+"source": "shot",
+"opts": {
+"note": "jaw creaks open"
+}
+},
+{
+"shot": "a1",
+"lf": 71.0,
+"f": 71.0,
+"t": 2.95833,
+"kind": "cut_black",
+"source": "shot",
+"opts": {}
+},
+{
+"shot": "a2",
+"lf": 0.0,
+"f": 72.0,
+"t": 3.0,
+"kind": "brush_slash",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"pan": -0.35,
+"note": "dry brush slit, 2 frames"
+}
+},
+{
+"shot": "a2",
+"lf": 0.0,
+"f": 72.0,
+"t": 3.0,
+"kind": "drone",
+"source": "shot",
+"opts": {
+"dur": 34,
+"note": "charcoal room breathing, low"
+}
+},
+{
+"shot": "a2",
+"lf": 2.0,
+"f": 74.0,
+"t": 3.08333,
+"kind": "tear",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"pan": -0.35,
+"note": "paper-like wet tear, sinews snap, ink thrown"
+}
+},
+{
+"shot": "a2",
+"lf": 3.0,
+"f": 75.0,
+"t": 3.125,
+"kind": "ink_splatter",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"pan": -0.35,
+"dur": 4
+}
+},
+{
+"shot": "a2",
+"lf": 4.0,
+"f": 76.0,
+"t": 3.16667,
+"kind": "lid_settle",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"pan": -0.35
+}
+},
+{
+"shot": "a2",
+"lf": 7.0,
+"f": 79.0,
+"t": 3.29167,
+"kind": "eye_dart",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"pan": -0.35
+}
+},
+{
+"shot": "a2",
+"lf": 9.0,
+"f": 81.0,
+"t": 3.375,
+"kind": "brush_slash",
+"source": "shot",
+"opts": {
+"size": 0.75,
+"pan": 0.55,
+"note": "dry brush slit, 2 frames"
+}
+},
+{
+"shot": "a2",
+"lf": 11.0,
+"f": 83.0,
+"t": 3.45833,
+"kind": "tear",
+"source": "shot",
+"opts": {
+"size": 0.75,
+"pan": 0.55,
+"note": "paper-like wet tear, sinews snap, ink thrown"
+}
+},
+{
+"shot": "a2",
+"lf": 12.0,
+"f": 84.0,
+"t": 3.5,
+"kind": "ink_splatter",
+"source": "shot",
+"opts": {
+"size": 0.5249999999999999,
+"pan": 0.55,
+"dur": 4
+}
+},
+{
+"shot": "a2",
+"lf": 13.0,
+"f": 85.0,
+"t": 3.54167,
+"kind": "lid_settle",
+"source": "shot",
+"opts": {
+"size": 0.44999999999999996,
+"pan": 0.55
+}
+},
+{
+"shot": "a2",
+"lf": 13.0,
+"f": 85.0,
+"t": 3.54167,
+"kind": "eye_dart",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"pan": -0.3
+}
+},
+{
+"shot": "a2",
+"lf": 16.0,
+"f": 88.0,
+"t": 3.66667,
+"kind": "eye_dart",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"pan": 0.55
+}
+},
+{
+"shot": "a2",
+"lf": 18.0,
+"f": 90.0,
+"t": 3.75,
+"kind": "brush_slash",
+"source": "shot",
+"opts": {
+"size": 0.55,
+"pan": -0.7,
+"note": "dry brush slit, 2 frames"
+}
+},
+{
+"shot": "a2",
+"lf": 19.0,
+"f": 91.0,
+"t": 3.79167,
+"kind": "eye_dart",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"pan": -0.35
+}
+},
+{
+"shot": "a2",
+"lf": 20.0,
+"f": 92.0,
+"t": 3.83333,
+"kind": "tear",
+"source": "shot",
+"opts": {
+"size": 0.55,
+"pan": -0.7,
+"note": "paper-like wet tear, sinews snap, ink thrown"
+}
+},
+{
+"shot": "a2",
+"lf": 21.0,
+"f": 93.0,
+"t": 3.875,
+"kind": "ink_splatter",
+"source": "shot",
+"opts": {
+"size": 0.385,
+"pan": -0.7,
+"dur": 4
+}
+},
+{
+"shot": "a2",
+"lf": 22.0,
+"f": 94.0,
+"t": 3.91667,
+"kind": "lid_settle",
+"source": "shot",
+"opts": {
+"size": 0.33,
+"pan": -0.7
+}
+},
+{
+"shot": "a2",
+"lf": 22.0,
+"f": 94.0,
+"t": 3.91667,
+"kind": "eye_dart",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"pan": 0.5
+}
+},
+{
+"shot": "a2",
+"lf": 24.0,
+"f": 96.0,
+"t": 4.0,
+"kind": "eye_dart",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": -0.7
+}
+},
+{
+"shot": "a2",
+"lf": 25.0,
+"f": 97.0,
+"t": 4.04167,
+"kind": "eye_dart",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"pan": -0.35
+}
+},
+{
+"shot": "a2",
+"lf": 27.0,
+"f": 99.0,
+"t": 4.125,
+"kind": "brush_slash",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"pan": 0.6,
+"note": "dry brush slit, 2 frames"
+}
+},
+{
+"shot": "a2",
+"lf": 27.0,
+"f": 99.0,
+"t": 4.125,
+"kind": "eye_dart",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": 0.55
+}
+},
+{
+"shot": "a2",
+"lf": 28.0,
+"f": 100.0,
+"t": 4.16667,
+"kind": "eye_dart",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": -0.7
+}
+},
+{
+"shot": "a2",
+"lf": 29.0,
+"f": 101.0,
+"t": 4.20833,
+"kind": "tear",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"pan": 0.6,
+"note": "paper-like wet tear, sinews snap, ink thrown"
+}
+},
+{
+"shot": "a2",
+"lf": 30.0,
+"f": 102.0,
+"t": 4.25,
+"kind": "ink_splatter",
+"source": "shot",
+"opts": {
+"size": 0.63,
+"pan": 0.6,
+"dur": 4
+}
+},
+{
+"shot": "a2",
+"lf": 30.0,
+"f": 102.0,
+"t": 4.25,
+"kind": "snap",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "all four irises lock on the lens in 2 frames"
+}
+},
+{
+"shot": "a2",
+"lf": 31.0,
+"f": 103.0,
+"t": 4.29167,
+"kind": "lid_settle",
+"source": "shot",
+"opts": {
+"size": 0.54,
+"pan": 0.6
+}
+},
+{
+"shot": "a2",
+"lf": 32.0,
+"f": 104.0,
+"t": 4.33333,
+"kind": "impact_low",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "they arrive"
+}
+},
+{
+"shot": "a2",
+"lf": 33.0,
+"f": 105.0,
+"t": 4.375,
+"kind": "clamp",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "pupils clamp to needles, lids press"
+}
+},
+{
+"shot": "a2",
+"lf": 34.0,
+"f": 106.0,
+"t": 4.41667,
+"kind": "brush_wipe",
+"source": "shot",
+"opts": {
+"dur": 2,
+"size": 1.0,
+"pan": 0.0,
+"note": "giant black brush crosses left to right, white paper behind it"
+}
+},
+{
+"shot": "a3",
+"lf": 0.0,
+"f": 108.0,
+"t": 4.5,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"note": "hard cut to white paper, silence of a room"
+}
+},
+{
+"shot": "a3",
+"lf": 0.0,
+"f": 108.0,
+"t": 4.5,
+"kind": "paper_room",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "room tone: a big sheet on a board"
+}
+},
+{
+"shot": "a3",
+"lf": 0.0,
+"f": 108.0,
+"t": 4.5,
+"kind": "brush_slap",
+"source": "shot",
+"opts": {
+"size": 0.75,
+"stroke": 1,
+"pan": -0.6,
+"note": "first stroke, short vertical"
+}
+},
+{
+"shot": "a3",
+"lf": 2.0,
+"f": 110.0,
+"t": 4.58333,
+"kind": "brush_slap",
+"source": "shot",
+"opts": {
+"size": 0.85,
+"stroke": 2,
+"pan": -0.4,
+"note": "corner stroke"
+}
+},
+{
+"shot": "a3",
+"lf": 2.0,
+"f": 110.0,
+"t": 4.58333,
+"kind": "brush_drag",
+"source": "shot",
+"opts": {
+"dur": 2,
+"pan": -0.3
+}
+},
+{
+"shot": "a3",
+"lf": 5.0,
+"f": 113.0,
+"t": 4.70833,
+"kind": "brush_slap",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"stroke": 3,
+"pan": -0.45,
+"note": "closing stroke, then a hold"
+}
+},
+{
+"shot": "a3",
+"lf": 7.0,
+"f": 115.0,
+"t": 4.79167,
+"kind": "brush_slap",
+"source": "shot",
+"opts": {
+"size": 0.75,
+"stroke": 4,
+"pan": 0.1,
+"note": "short vertical"
+}
+},
+{
+"shot": "a3",
+"lf": 9.0,
+"f": 117.0,
+"t": 4.875,
+"kind": "brush_slap",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"stroke": 5,
+"pan": 0.4,
+"note": "corner stroke"
+}
+},
+{
+"shot": "a3",
+"lf": 9.0,
+"f": 117.0,
+"t": 4.875,
+"kind": "brush_drag",
+"source": "shot",
+"opts": {
+"dur": 2,
+"pan": 0.4
+}
+},
+{
+"shot": "a3",
+"lf": 12.0,
+"f": 120.0,
+"t": 5.0,
+"kind": "brush_slap",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"stroke": 6,
+"pan": 0.2,
+"note": "closing stroke, then a hold"
+}
+},
+{
+"shot": "a3",
+"lf": 13.0,
+"f": 121.0,
+"t": 5.04167,
+"kind": "brush_slap",
+"source": "shot",
+"opts": {
+"size": 0.95,
+"stroke": 7,
+"pan": -0.05,
+"note": "left sweep"
+}
+},
+{
+"shot": "a3",
+"lf": 13.0,
+"f": 121.0,
+"t": 5.04167,
+"kind": "brush_drag",
+"source": "shot",
+"opts": {
+"dur": 2,
+"pan": -0.2,
+"note": "left sweep leaves the paper"
+}
+},
+{
+"shot": "a3",
+"lf": 15.0,
+"f": 123.0,
+"t": 5.125,
+"kind": "brush_slap",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"stroke": 8,
+"pan": 0.35,
+"note": "last stroke, the long hook"
+}
+},
+{
+"shot": "a3",
+"lf": 15.0,
+"f": 123.0,
+"t": 5.125,
+"kind": "brush_drag",
+"source": "shot",
+"opts": {
+"dur": 3,
+"pan": 0.5,
+"note": "long pull, pressed, flicked upward"
+}
+},
+{
+"shot": "a3",
+"lf": 17.0,
+"f": 125.0,
+"t": 5.20833,
+"kind": "ink_splash",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"pan": 0.6,
+"note": "thrown drops past the lens"
+}
+},
+{
+"shot": "a3",
+"lf": 18.0,
+"f": 126.0,
+"t": 5.25,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "inversion: black and blood, the kanji burns white; held 4 frames"
+}
+},
+{
+"shot": "a3",
+"lf": 18.0,
+"f": 126.0,
+"t": 5.25,
+"kind": "paper_impact",
+"source": "shot",
+"opts": {
+"size": 1.0
+}
+},
+{
+"shot": "a3",
+"lf": 20.0,
+"f": 128.0,
+"t": 5.33333,
+"kind": "impact_cut",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "second crop of the inversion, full word"
+}
+},
+{
+"shot": "a3",
+"lf": 22.0,
+"f": 130.0,
+"t": 5.41667,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"note": "back on white, wet ink"
+}
+},
+{
+"shot": "a3",
+"lf": 23.0,
+"f": 131.0,
+"t": 5.45833,
+"kind": "ink_run",
+"source": "shot",
+"opts": {
+"dur": 12,
+"note": "seven runs of ink"
+}
+},
+{
+"shot": "a3",
+"lf": 25.0,
+"f": 133.0,
+"t": 5.54167,
+"kind": "ink_drip",
+"source": "shot",
+"opts": {
+"pan": -0.5
+}
+},
+{
+"shot": "a3",
+"lf": 28.0,
+"f": 136.0,
+"t": 5.66667,
+"kind": "ink_drip",
+"source": "shot",
+"opts": {
+"pan": 0.3
+}
+},
+{
+"shot": "a3",
+"lf": 30.0,
+"f": 138.0,
+"t": 5.75,
+"kind": "overexpose",
+"source": "shot",
+"opts": {
+"dur": 6,
+"note": "paper burns out to white, full at 35"
+}
+},
+{
+"shot": "b1",
+"lf": 0.0,
+"f": 144.0,
+"t": 6.0,
+"kind": "whiteout_settle",
+"source": "shot",
+"opts": {
+"dur": 12,
+"note": "arrives out of a white-out, settles by 12"
+}
+},
+{
+"shot": "b1",
+"lf": 0.0,
+"f": 144.0,
+"t": 6.0,
+"kind": "wind_bed",
+"source": "shot",
+"opts": {
+"dur": 72,
+"size": 0.35,
+"note": "summer hill air, grass, far cicada"
+}
+},
+{
+"shot": "b1",
+"lf": 0.0,
+"f": 144.0,
+"t": 6.0,
+"kind": "gust",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"dur": 28,
+"pan": [
+-1,
+1
+],
+"note": "big grass wave enters left on the downbeat, mid frame 14, lays over Gojo at 18, leaves right at 28"
+}
+},
+{
+"shot": "b1",
+"lf": 0.0,
+"f": 144.0,
+"t": 6.0,
+"kind": "bubble_swell",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"pan": 0.3,
+"note": "sleep bubble swells on the beat, pitch rises with size"
+}
+},
+{
+"shot": "b1",
+"lf": 0.0,
+"f": 144.0,
+"t": 6.0,
+"kind": "snore",
+"source": "shot",
+"opts": {
+"dur": 18,
+"pan": 0.3,
+"note": "tiny breath in"
+}
+},
+{
+"shot": "b1",
+"lf": 4.0,
+"f": 148.0,
+"t": 6.16667,
+"kind": "butterfly_flutter",
+"source": "shot",
+"opts": {
+"dur": 40,
+"size": 0.2,
+"pan": [
+-0.8,
+0.25
+],
+"note": "white butterfly crosses from the left, very soft"
+}
+},
+{
+"shot": "b1",
+"lf": 9.0,
+"f": 153.0,
+"t": 6.375,
+"kind": "bubble_swell",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"pan": 0.3,
+"note": "sleep bubble swells on the beat, pitch rises with size"
+}
+},
+{
+"shot": "b1",
+"lf": 18.0,
+"f": 162.0,
+"t": 6.75,
+"kind": "gust",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"dur": 28,
+"pan": [
+-1,
+1
+],
+"note": "small wave, passes Gojo at 36"
+}
+},
+{
+"shot": "b1",
+"lf": 18.0,
+"f": 162.0,
+"t": 6.75,
+"kind": "bubble_swell",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"pan": 0.3,
+"note": "sleep bubble swells on the beat, pitch rises with size"
+}
+},
+{
+"shot": "b1",
+"lf": 18.0,
+"f": 162.0,
+"t": 6.75,
+"kind": "snore",
+"source": "shot",
+"opts": {
+"dur": 18,
+"pan": 0.3,
+"note": "breath out"
+}
+},
+{
+"shot": "b1",
+"lf": 27.0,
+"f": 171.0,
+"t": 7.125,
+"kind": "bubble_swell",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"pan": 0.3,
+"note": "sleep bubble swells on the beat, pitch rises with size"
+}
+},
+{
+"shot": "b1",
+"lf": 36.0,
+"f": 180.0,
+"t": 7.5,
+"kind": "gust",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"dur": 28,
+"pan": [
+-1,
+1
+],
+"note": "big wave on the second downbeat, mid frame 50, over Gojo at 54 with the pop, leaves 64"
+}
+},
+{
+"shot": "b1",
+"lf": 36.0,
+"f": 180.0,
+"t": 7.5,
+"kind": "bubble_swell",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"pan": 0.3,
+"note": "sleep bubble swells on the beat, pitch rises with size"
+}
+},
+{
+"shot": "b1",
+"lf": 36.0,
+"f": 180.0,
+"t": 7.5,
+"kind": "snore",
+"source": "shot",
+"opts": {
+"dur": 9,
+"pan": 0.3,
+"note": "breath in"
+}
+},
+{
+"shot": "b1",
+"lf": 45.0,
+"f": 189.0,
+"t": 7.875,
+"kind": "butterfly_land",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": 0.25,
+"note": "lands on the bubble: rubbery creak"
+}
+},
+{
+"shot": "b1",
+"lf": 49.0,
+"f": 193.0,
+"t": 8.04167,
+"kind": "bubble_creak",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": 0.25,
+"note": "bubble sags under it"
+}
+},
+{
+"shot": "b1",
+"lf": 54.0,
+"f": 198.0,
+"t": 8.25,
+"kind": "gust",
+"source": "shot",
+"opts": {
+"size": 0.45,
+"dur": 18,
+"pan": [
+-1,
+0.3
+],
+"note": "small wave"
+}
+},
+{
+"shot": "b1",
+"lf": 54.0,
+"f": 198.0,
+"t": 8.25,
+"kind": "bubble_pop",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"pan": 0.28,
+"note": "pop"
+}
+},
+{
+"shot": "b1",
+"lf": 54.0,
+"f": 198.0,
+"t": 8.25,
+"kind": "butterfly_startle",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"dur": 16,
+"pan": [
+0.25,
+-0.3
+],
+"note": "flies up and away"
+}
+},
+{
+"shot": "b1",
+"lf": 55.0,
+"f": 199.0,
+"t": 8.29167,
+"kind": "twitch",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"pan": 0.35,
+"note": "body jolt, cloth and grass"
+}
+},
+{
+"shot": "b1",
+"lf": 57.0,
+"f": 201.0,
+"t": 8.375,
+"kind": "lip_smack",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"pan": 0.35
+}
+},
+{
+"shot": "b1",
+"lf": 59.0,
+"f": 203.0,
+"t": 8.45833,
+"kind": "arm_lift",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": 0.4,
+"note": "sleeve, grass springs back"
+}
+},
+{
+"shot": "b1",
+"lf": 61.0,
+"f": 205.0,
+"t": 8.54167,
+"kind": "scratch",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"pan": 0.38,
+"note": "belly scratch stroke 1"
+}
+},
+{
+"shot": "b1",
+"lf": 62.0,
+"f": 206.0,
+"t": 8.58333,
+"kind": "lip_smack",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": 0.35
+}
+},
+{
+"shot": "b1",
+"lf": 63.0,
+"f": 207.0,
+"t": 8.625,
+"kind": "scratch",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"pan": 0.38
+}
+},
+{
+"shot": "b1",
+"lf": 65.0,
+"f": 209.0,
+"t": 8.70833,
+"kind": "scratch",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"pan": 0.38,
+"note": "stroke 3"
+}
+},
+{
+"shot": "b1",
+"lf": 66.0,
+"f": 210.0,
+"t": 8.75,
+"kind": "lip_smack",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": 0.35
+}
+},
+{
+"shot": "b1",
+"lf": 68.0,
+"f": 212.0,
+"t": 8.83333,
+"kind": "sigh",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"dur": 4,
+"pan": 0.35,
+"note": "sinks back, still asleep"
+}
+},
+{
+"shot": "b2",
+"lf": 0.0,
+"f": 216.0,
+"t": 9.0,
+"kind": "footsteps3",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "three pairs of shoes on asphalt, slightly apart"
+}
+},
+{
+"shot": "b2",
+"lf": 0.0,
+"f": 216.0,
+"t": 9.0,
+"kind": "cicada_bed",
+"source": "shot",
+"opts": {
+"len": 72,
+"size": 0.25,
+"note": "late afternoon, far crossing, wind in leaves"
+}
+},
+{
+"shot": "b2",
+"lf": 3.0,
+"f": 219.0,
+"t": 9.125,
+"kind": "bag_rustle",
+"source": "shot",
+"opts": {
+"size": 0.25
+}
+},
+{
+"shot": "b2",
+"lf": 9.0,
+"f": 225.0,
+"t": 9.375,
+"kind": "footsteps3",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "three pairs of shoes on asphalt, slightly apart"
+}
+},
+{
+"shot": "b2",
+"lf": 12.0,
+"f": 228.0,
+"t": 9.5,
+"kind": "bag_rustle",
+"source": "shot",
+"opts": {
+"size": 0.25
+}
+},
+{
+"shot": "b2",
+"lf": 16.0,
+"f": 232.0,
+"t": 9.66667,
+"kind": "sleeve_snap",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "Nobara throws her arm out"
+}
+},
+{
+"shot": "b2",
+"lf": 18.0,
+"f": 234.0,
+"t": 9.75,
+"kind": "footsteps3",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "three pairs of shoes on asphalt, slightly apart"
+}
+},
+{
+"shot": "b2",
+"lf": 18.0,
+"f": 234.0,
+"t": 9.75,
+"kind": "nobara_call",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "short bright shout, no words needed"
+}
+},
+{
+"shot": "b2",
+"lf": 21.0,
+"f": 237.0,
+"t": 9.875,
+"kind": "bag_rustle",
+"source": "shot",
+"opts": {
+"size": 0.25
+}
+},
+{
+"shot": "b2",
+"lf": 27.0,
+"f": 243.0,
+"t": 10.125,
+"kind": "footsteps3",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "three pairs of shoes on asphalt, slightly apart"
+}
+},
+{
+"shot": "b2",
+"lf": 30.0,
+"f": 246.0,
+"t": 10.25,
+"kind": "bag_rustle",
+"source": "shot",
+"opts": {
+"size": 0.25
+}
+},
+{
+"shot": "b2",
+"lf": 36.0,
+"f": 252.0,
+"t": 10.5,
+"kind": "footsteps3",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "three pairs of shoes on asphalt, slightly apart"
+}
+},
+{
+"shot": "b2",
+"lf": 36.0,
+"f": 252.0,
+"t": 10.5,
+"kind": "yuji_laugh",
+"source": "shot",
+"opts": {
+"len": 14,
+"size": 0.6
+}
+},
+{
+"shot": "b2",
+"lf": 39.0,
+"f": 255.0,
+"t": 10.625,
+"kind": "bag_rustle",
+"source": "shot",
+"opts": {
+"size": 0.25
+}
+},
+{
+"shot": "b2",
+"lf": 45.0,
+"f": 261.0,
+"t": 10.875,
+"kind": "footsteps3",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "three pairs of shoes on asphalt, slightly apart"
+}
+},
+{
+"shot": "b2",
+"lf": 48.0,
+"f": 264.0,
+"t": 11.0,
+"kind": "bag_rustle",
+"source": "shot",
+"opts": {
+"size": 0.25
+}
+},
+{
+"shot": "b2",
+"lf": 54.0,
+"f": 270.0,
+"t": 11.25,
+"kind": "footsteps3",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "three pairs of shoes on asphalt, slightly apart"
+}
+},
+{
+"shot": "b2",
+"lf": 54.0,
+"f": 270.0,
+"t": 11.25,
+"kind": "megumi_sigh",
+"source": "shot",
+"opts": {
+"len": 8,
+"size": 0.4,
+"note": "small puff of breath"
+}
+},
+{
+"shot": "b2",
+"lf": 57.0,
+"f": 273.0,
+"t": 11.375,
+"kind": "bag_rustle",
+"source": "shot",
+"opts": {
+"size": 0.25
+}
+},
+{
+"shot": "b2",
+"lf": 63.0,
+"f": 279.0,
+"t": 11.625,
+"kind": "footsteps3",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "three pairs of shoes on asphalt, slightly apart"
+}
+},
+{
+"shot": "b2",
+"lf": 66.0,
+"f": 282.0,
+"t": 11.75,
+"kind": "bag_rustle",
+"source": "shot",
+"opts": {
+"size": 0.25
+}
+},
+{
+"shot": "b3",
+"lf": 0.0,
+"f": 288.0,
+"t": 12.0,
+"kind": "birds",
+"source": "shot",
+"opts": {
+"note": "warm afternoon, hair in the wind, hold"
+}
+},
+{
+"shot": "b3",
+"lf": 18.0,
+"f": 306.0,
+"t": 12.75,
+"kind": "mouth_pop",
+"source": "shot",
+"opts": {
+"note": "toothy mouth opens on his cheek"
+}
+},
+{
+"shot": "b3",
+"lf": 27.0,
+"f": 315.0,
+"t": 13.125,
+"kind": "tongue_lick",
+"source": "shot",
+"opts": {
+"note": "tongue rolls out"
+}
+},
+{
+"shot": "b3",
+"lf": 36.0,
+"f": 324.0,
+"t": 13.5,
+"kind": "freeze_crack",
+"source": "shot",
+"opts": {
+"note": "he goes white-eyed"
+}
+},
+{
+"shot": "b3",
+"lf": 40.0,
+"f": 328.0,
+"t": 13.66667,
+"kind": "cloth_bags",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "arm wind-up whoosh, off screen right"
+}
+},
+{
+"shot": "b3",
+"lf": 45.0,
+"f": 333.0,
+"t": 13.875,
+"kind": "slap_wobble",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "SLAP: contact on 45, cheek wobbles to 52"
+}
+},
+{
+"shot": "b3",
+"lf": 45.0,
+"f": 333.0,
+"t": 13.875,
+"kind": "star_burst",
+"source": "shot",
+"opts": {
+"note": "burst and little stars"
+}
+},
+{
+"shot": "b3",
+"lf": 54.0,
+"f": 342.0,
+"t": 14.25,
+"kind": "blink_pips",
+"source": "shot",
+"opts": {
+"note": "Nobara and Megumi stare; blink 57-60"
+}
+},
+{
+"shot": "b3",
+"lf": 63.0,
+"f": 351.0,
+"t": 14.625,
+"kind": "cackle",
+"source": "shot",
+"opts": {
+"note": "mouth on the back of his hand, cackling 63-71"
+}
+},
+{
+"shot": "b4",
+"lf": 0.0,
+"f": 360.0,
+"t": 15.0,
+"kind": "panel_slam",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"word": "DON",
+"note": "manga panel slams, paper thud, ink dust"
+}
+},
+{
+"shot": "b4",
+"lf": 9.0,
+"f": 369.0,
+"t": 15.375,
+"kind": "panel_slam",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"word": "GOGOGO",
+"note": "second panel, low rumble lettering"
+}
+},
+{
+"shot": "b4",
+"lf": 18.0,
+"f": 378.0,
+"t": 15.75,
+"kind": "panel_slam",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"word": "GA",
+"note": "two panels"
+}
+},
+{
+"shot": "b4",
+"lf": 20.0,
+"f": 380.0,
+"t": 15.83333,
+"kind": "panel_slam",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "small panel"
+}
+},
+{
+"shot": "b4",
+"lf": 22.0,
+"f": 382.0,
+"t": 15.91667,
+"kind": "panel_slam",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "small panel"
+}
+},
+{
+"shot": "b4",
+"lf": 25.0,
+"f": 385.0,
+"t": 16.04167,
+"kind": "paper_strain",
+"source": "shot",
+"opts": {
+"note": "page bulges"
+}
+},
+{
+"shot": "b4",
+"lf": 27.0,
+"f": 387.0,
+"t": 16.125,
+"kind": "paper_rip",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "page tears open, aura whoosh, he rises"
+}
+},
+{
+"shot": "b4",
+"lf": 27.0,
+"f": 387.0,
+"t": 16.125,
+"kind": "aura",
+"source": "shot",
+"opts": {
+"end": 53,
+"note": "cursed energy loop, licking flames"
+}
+},
+{
+"shot": "b4",
+"lf": 33.0,
+"f": 393.0,
+"t": 16.375,
+"kind": "cloth_settle",
+"source": "shot",
+"opts": {
+"size": 0.4
+}
+},
+{
+"shot": "b4",
+"lf": 45.0,
+"f": 405.0,
+"t": 16.875,
+"kind": "smile",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "half smile, tiny tick"
+}
+},
+{
+"shot": "b4",
+"lf": 52.0,
+"f": 412.0,
+"t": 17.16667,
+"kind": "anticipation",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "he dips, aura sucks in"
+}
+},
+{
+"shot": "b4",
+"lf": 52.0,
+"f": 412.0,
+"t": 17.16667,
+"kind": "paper_bag",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"end": 56,
+"note": "bag of mochi rises from behind his back, rustle"
+}
+},
+{
+"shot": "b4",
+"lf": 54.0,
+"f": 414.0,
+"t": 17.25,
+"kind": "pop",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "aura pops into sparkles, comedy"
+}
+},
+{
+"shot": "b4",
+"lf": 58.0,
+"f": 418.0,
+"t": 17.41667,
+"kind": "sparkle",
+"source": "shot",
+"opts": {
+"size": 0.5
+}
+},
+{
+"shot": "b4",
+"lf": 60.0,
+"f": 420.0,
+"t": 17.5,
+"kind": "boing",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "bag settles, one mochi wobbles"
+}
+},
+{
+"shot": "b4",
+"lf": 63.0,
+"f": 423.0,
+"t": 17.625,
+"kind": "sparkle",
+"source": "shot",
+"opts": {
+"size": 0.3
+}
+},
+{
+"shot": "b5",
+"lf": 0.0,
+"f": 432.0,
+"t": 18.0,
+"kind": "street_bed",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"until": 72,
+"note": "blue-hour shopping street, far traffic, shop bell somewhere, oven fan"
+}
+},
+{
+"shot": "b5",
+"lf": 3.0,
+"f": 435.0,
+"t": 18.125,
+"kind": "cloth",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "sleeve as he raises the watch"
+}
+},
+{
+"shot": "b5",
+"lf": 4.0,
+"f": 436.0,
+"t": 18.16667,
+"kind": "bike",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"until": 17,
+"note": "bicycle passes behind, freewheel ticking, dynamo light"
+}
+},
+{
+"shot": "b5",
+"lf": 18.0,
+"f": 450.0,
+"t": 18.75,
+"kind": "tick",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "watch, very close: second hand jumps"
+}
+},
+{
+"shot": "b5",
+"lf": 27.0,
+"f": 459.0,
+"t": 19.125,
+"kind": "tick",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "second jump, under the cut"
+}
+},
+{
+"shot": "b5",
+"lf": 29.0,
+"f": 461.0,
+"t": 19.20833,
+"kind": "cloth",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "tie knot tugged"
+}
+},
+{
+"shot": "b5",
+"lf": 33.0,
+"f": 465.0,
+"t": 19.375,
+"kind": "cloth",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "knot slides, silk"
+}
+},
+{
+"shot": "b5",
+"lf": 36.0,
+"f": 468.0,
+"t": 19.5,
+"kind": "exhale",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "he breathes out"
+}
+},
+{
+"shot": "b5",
+"lf": 40.0,
+"f": 472.0,
+"t": 19.66667,
+"kind": "paper",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "paper bag opens"
+}
+},
+{
+"shot": "b5",
+"lf": 42.0,
+"f": 474.0,
+"t": 19.75,
+"kind": "paper",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "crusty roll drawn out, crackle"
+}
+},
+{
+"shot": "b5",
+"lf": 45.0,
+"f": 477.0,
+"t": 19.875,
+"kind": "kids_pass",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"until": 62,
+"note": "three kids laughing behind him, heard through glass, left to right, walking off"
+}
+},
+{
+"shot": "b5",
+"lf": 54.0,
+"f": 486.0,
+"t": 20.25,
+"kind": "mouth",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "the glint slides off his lenses (54-58), his eyes soften, the corner of his mouth gives in: small warm note"
+}
+},
+{
+"shot": "b6",
+"lf": 0.0,
+"f": 504.0,
+"t": 21.0,
+"kind": "ambience",
+"source": "shot",
+"opts": {
+"note": "evening hill: warm wind in grass and wires, far town, one crow, distant train"
+}
+},
+{
+"shot": "b6",
+"lf": 0.0,
+"f": 504.0,
+"t": 21.0,
+"kind": "cloth",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "coats and hair in the wind, soft, through f54"
+}
+},
+{
+"shot": "b6",
+"lf": 4.0,
+"f": 508.0,
+"t": 21.16667,
+"kind": "creak",
+"source": "shot",
+"opts": {
+"size": 0.25,
+"note": "guard rail ticks under swinging feet, again 13, 22, 31"
+}
+},
+{
+"shot": "b6",
+"lf": 14.0,
+"f": 518.0,
+"t": 21.58333,
+"kind": "laugh",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "Yuji, small breath of a laugh as he leans back"
+}
+},
+{
+"shot": "b6",
+"lf": 18.0,
+"f": 522.0,
+"t": 21.75,
+"kind": "step",
+"source": "shot",
+"opts": {
+"size": 0.25,
+"note": "Gojo steps in beside Megumi, 18-30"
+}
+},
+{
+"shot": "b6",
+"lf": 27.0,
+"f": 531.0,
+"t": 22.125,
+"kind": "birds",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "flock crosses right to left until 50, wings"
+}
+},
+{
+"shot": "b6",
+"lf": 38.0,
+"f": 542.0,
+"t": 22.58333,
+"kind": "cloth",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "Gojo ruffles hair 38-50, rub rub"
+}
+},
+{
+"shot": "b6",
+"lf": 50.0,
+"f": 554.0,
+"t": 23.08333,
+"kind": "sub",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "everything warm is sucked away, wind stops"
+}
+},
+{
+"shot": "b6",
+"lf": 51.0,
+"f": 555.0,
+"t": 23.125,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "one drop falling, tiny"
+}
+},
+{
+"shot": "b6",
+"lf": 54.0,
+"f": 558.0,
+"t": 23.25,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "ONE ink drop hits the sky like water: deep wet plink, long low tail"
+}
+},
+{
+"shot": "b6",
+"lf": 56.0,
+"f": 560.0,
+"t": 23.33333,
+"kind": "ripple",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "rings travel outward until 68, pitch bending down"
+}
+},
+{
+"shot": "b6",
+"lf": 60.0,
+"f": 564.0,
+"t": 23.5,
+"kind": "ink",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "curtains start to run down the sky"
+}
+},
+{
+"shot": "b6",
+"lf": 62.0,
+"f": 566.0,
+"t": 23.58333,
+"kind": "ambience",
+"source": "shot",
+"opts": {
+"note": "all evening sound gone, cold low air"
+}
+},
+{
+"shot": "c1",
+"lf": 0.0,
+"f": 576.0,
+"t": 24.0,
+"kind": "ambience",
+"source": "shot",
+"opts": {
+"note": "Shibuya crossing at night: crowd, signals chirping, screens, traffic"
+}
+},
+{
+"shot": "c1",
+"lf": 0.0,
+"f": 576.0,
+"t": 24.0,
+"kind": "ink",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "thick wet ink running down glass, from above, swelling until 54"
+}
+},
+{
+"shot": "c1",
+"lf": 10.0,
+"f": 586.0,
+"t": 24.41667,
+"kind": "sub",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "pressure rising 10-54"
+}
+},
+{
+"shot": "c1",
+"lf": 16.0,
+"f": 592.0,
+"t": 24.66667,
+"kind": "crowd",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "voices stop in a wave across the crossing 16-32, feet stop"
+}
+},
+{
+"shot": "c1",
+"lf": 28.0,
+"f": 604.0,
+"t": 25.16667,
+"kind": "phones",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "a few shutter clicks 28, 31, 33, 40"
+}
+},
+{
+"shot": "c1",
+"lf": 36.0,
+"f": 612.0,
+"t": 25.5,
+"kind": "power",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "block of lights dies: relay thunk + 1-frame flicker, hum drops"
+}
+},
+{
+"shot": "c1",
+"lf": 45.0,
+"f": 621.0,
+"t": 25.875,
+"kind": "power",
+"source": "shot",
+"opts": {
+"size": 0.85,
+"note": "second block dies, 1-frame flicker"
+}
+},
+{
+"shot": "c1",
+"lf": 54.0,
+"f": 630.0,
+"t": 26.25,
+"kind": "power",
+"source": "shot",
+"opts": {
+"size": 0.95,
+"note": "big screen dies, music cut dead, 1-frame flicker"
+}
+},
+{
+"shot": "c1",
+"lf": 54.0,
+"f": 630.0,
+"t": 26.25,
+"kind": "ink",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "the veil closes on the horizon: seal"
+}
+},
+{
+"shot": "c1",
+"lf": 63.0,
+"f": 639.0,
+"t": 26.625,
+"kind": "power",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "everything dies; only one signal relay ticking"
+}
+},
+{
+"shot": "c1",
+"lf": 63.0,
+"f": 639.0,
+"t": 26.625,
+"kind": "silence",
+"source": "shot",
+"opts": {
+"note": "crowd holds its breath"
+}
+},
+{
+"shot": "c1",
+"lf": 66.0,
+"f": 642.0,
+"t": 26.75,
+"kind": "tick",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "red signal relay tick, again 70"
+}
+},
+{
+"shot": "c2",
+"lf": 0.0,
+"f": 648.0,
+"t": 27.0,
+"kind": "subway_air",
+"source": "shot",
+"opts": {
+"note": "dead platform, breath mist"
+}
+},
+{
+"shot": "c2",
+"lf": 0.0,
+"f": 648.0,
+"t": 27.0,
+"kind": "curse_eye",
+"source": "shot",
+"opts": {
+"n": 1,
+"pan": -0.4
+}
+},
+{
+"shot": "c2",
+"lf": 4.0,
+"f": 652.0,
+"t": 27.16667,
+"kind": "breath_fear",
+"source": "shot",
+"opts": {
+"size": 0.6
+}
+},
+{
+"shot": "c2",
+"lf": 9.0,
+"f": 657.0,
+"t": 27.375,
+"kind": "curse_eye",
+"source": "shot",
+"opts": {
+"n": 2
+}
+},
+{
+"shot": "c2",
+"lf": 18.0,
+"f": 666.0,
+"t": 27.75,
+"kind": "curse_eye",
+"source": "shot",
+"opts": {
+"n": 3
+}
+},
+{
+"shot": "c2",
+"lf": 22.0,
+"f": 670.0,
+"t": 27.91667,
+"kind": "breath_fear",
+"source": "shot",
+"opts": {
+"size": 0.8
+}
+},
+{
+"shot": "c2",
+"lf": 27.0,
+"f": 675.0,
+"t": 28.125,
+"kind": "curse_eye",
+"source": "shot",
+"opts": {
+"n": 3
+}
+},
+{
+"shot": "c2",
+"lf": 36.0,
+"f": 684.0,
+"t": 28.5,
+"kind": "curse_eye",
+"source": "shot",
+"opts": {
+"n": 3,
+"note": "one is huge, lower left"
+}
+},
+{
+"shot": "c2",
+"lf": 40.0,
+"f": 688.0,
+"t": 28.66667,
+"kind": "breath_fear",
+"source": "shot",
+"opts": {
+"size": 1.0
+}
+},
+{
+"shot": "c2",
+"lf": 45.0,
+"f": 693.0,
+"t": 28.875,
+"kind": "curse_eye",
+"source": "shot",
+"opts": {
+"n": 4,
+"note": "one is huge, right edge"
+}
+},
+{
+"shot": "c2",
+"lf": 50.0,
+"f": 698.0,
+"t": 29.08333,
+"kind": "curse_eye",
+"source": "shot",
+"opts": {
+"n": 3,
+"size": 0.7
+}
+},
+{
+"shot": "c2",
+"lf": 54.0,
+"f": 702.0,
+"t": 29.25,
+"kind": "hand_settle",
+"source": "shot",
+"opts": {
+"note": "stitched hand presses his near shoulder; its fingers crept over the edge at 48 49 51 52",
+"pan": -0.3
+}
+},
+{
+"shot": "c2",
+"lf": 60.0,
+"f": 708.0,
+"t": 29.5,
+"kind": "pupil_shrink",
+"source": "shot",
+"opts": {
+"note": "pupils to points, one red frame"
+}
+},
+{
+"shot": "c2",
+"lf": 61.0,
+"f": 709.0,
+"t": 29.54167,
+"kind": "heartbeat",
+"source": "shot",
+"opts": {
+"note": "one beat after the red frame"
+}
+},
+{
+"shot": "c3",
+"lf": 0.0,
+"f": 720.0,
+"t": 30.0,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"note": "Megumi, underground hum"
+}
+},
+{
+"shot": "c3",
+"lf": 0.0,
+"f": 720.0,
+"t": 30.0,
+"kind": "cloth",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "two sleeves slide in"
+}
+},
+{
+"shot": "c3",
+"lf": 5.0,
+"f": 725.0,
+"t": 30.20833,
+"kind": "clasp",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "palms meet, dry slap"
+}
+},
+{
+"shot": "c3",
+"lf": 6.0,
+"f": 726.0,
+"t": 30.25,
+"kind": "shadow_rise",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"dur": 12,
+"note": "ink pool swells, low whoosh"
+}
+},
+{
+"shot": "c3",
+"lf": 9.0,
+"f": 729.0,
+"t": 30.375,
+"kind": "lock",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "thumbs snap up"
+}
+},
+{
+"shot": "c3",
+"lf": 10.0,
+"f": 730.0,
+"t": 30.41667,
+"kind": "beast_breath",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "shadow dog eye opens, low growl"
+}
+},
+{
+"shot": "c3",
+"lf": 18.0,
+"f": 738.0,
+"t": 30.75,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"note": "Nobara"
+}
+},
+{
+"shot": "c3",
+"lf": 19.0,
+"f": 739.0,
+"t": 30.79167,
+"kind": "nail_slide",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"pitch": 0,
+"note": "iron shhk"
+}
+},
+{
+"shot": "c3",
+"lf": 23.0,
+"f": 743.0,
+"t": 30.95833,
+"kind": "nail_slide",
+"source": "shot",
+"opts": {
+"size": 0.65,
+"pitch": 2
+}
+},
+{
+"shot": "c3",
+"lf": 27.0,
+"f": 747.0,
+"t": 31.125,
+"kind": "nail_slide",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"pitch": 4,
+"note": "third nail on the beat"
+}
+},
+{
+"shot": "c3",
+"lf": 28.0,
+"f": 748.0,
+"t": 31.16667,
+"kind": "hammer_up",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "hammer lifts into frame"
+}
+},
+{
+"shot": "c3",
+"lf": 29.0,
+"f": 749.0,
+"t": 31.20833,
+"kind": "leather_creak",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "fist tightens"
+}
+},
+{
+"shot": "c3",
+"lf": 33.0,
+"f": 753.0,
+"t": 31.375,
+"kind": "glint",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "light runs over the hammer face"
+}
+},
+{
+"shot": "c3",
+"lf": 36.0,
+"f": 756.0,
+"t": 31.5,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"note": "Yuji"
+}
+},
+{
+"shot": "c3",
+"lf": 36.0,
+"f": 756.0,
+"t": 31.5,
+"kind": "tremble",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"dur": 8,
+"note": "cloth and knuckle rattle"
+}
+},
+{
+"shot": "c3",
+"lf": 45.0,
+"f": 765.0,
+"t": 31.875,
+"kind": "clench",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "wraps creak tight, shaking stops dead"
+}
+},
+{
+"shot": "c3",
+"lf": 45.0,
+"f": 765.0,
+"t": 31.875,
+"kind": "breath_out",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"dur": 9
+}
+},
+{
+"shot": "c3",
+"lf": 46.0,
+"f": 766.0,
+"t": 31.91667,
+"kind": "energy_start",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"dur": 8,
+"note": "blue cursed energy catches"
+}
+},
+{
+"shot": "c3",
+"lf": 54.0,
+"f": 774.0,
+"t": 32.25,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"note": "Gojo, hard light"
+}
+},
+{
+"shot": "c3",
+"lf": 60.0,
+"f": 780.0,
+"t": 32.5,
+"kind": "cloth",
+"source": "shot",
+"opts": {
+"size": 0.2
+}
+},
+{
+"shot": "c3",
+"lf": 63.0,
+"f": 783.0,
+"t": 32.625,
+"kind": "finger_snap",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "fingers cross, crisp"
+}
+},
+{
+"shot": "c3",
+"lf": 63.0,
+"f": 783.0,
+"t": 32.625,
+"kind": "light_burst",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"dur": 9,
+"note": "bell-like shimmer"
+}
+},
+{
+"shot": "c4",
+"lf": 0.0,
+"f": 792.0,
+"t": 33.0,
+"kind": "hit",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "an open hand"
+}
+},
+{
+"shot": "c4",
+"lf": 4.0,
+"f": 796.0,
+"t": 33.16667,
+"kind": "fist_lock",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "fist locks, thumb over the fingers: knuckle crack, bandage creak"
+}
+},
+{
+"shot": "c4",
+"lf": 9.0,
+"f": 801.0,
+"t": 33.375,
+"kind": "hit",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "Yuji's eye: heartbeat, pupil snaps"
+}
+},
+{
+"shot": "c4",
+"lf": 18.0,
+"f": 810.0,
+"t": 33.75,
+"kind": "hit",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "hammer face strikes the lens: iron clang, blue sparks"
+}
+},
+{
+"shot": "c4",
+"lf": 27.0,
+"f": 819.0,
+"t": 34.125,
+"kind": "hit",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "the dog's eye opens in black: wet click, low growl"
+}
+},
+{
+"shot": "c4",
+"lf": 36.0,
+"f": 828.0,
+"t": 34.5,
+"kind": "silence",
+"source": "shot",
+"opts": {
+"note": "everything stops; cloth only"
+}
+},
+{
+"shot": "c4",
+"lf": 39.0,
+"f": 831.0,
+"t": 34.625,
+"kind": "cloth_tension",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "thumb hooks the blindfold"
+}
+},
+{
+"shot": "c4",
+"lf": 42.0,
+"f": 834.0,
+"t": 34.75,
+"kind": "cloth_drag",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"end": 49,
+"note": "blindfold dragged up"
+}
+},
+{
+"shot": "c4",
+"lf": 48.0,
+"f": 840.0,
+"t": 35.0,
+"kind": "cloth_whip",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "blindfold off, hair falls"
+}
+},
+{
+"shot": "c4",
+"lf": 52.0,
+"f": 844.0,
+"t": 35.16667,
+"kind": "breath",
+"source": "shot",
+"opts": {
+"size": 0.3
+}
+},
+{
+"shot": "c4",
+"lf": 54.0,
+"f": 846.0,
+"t": 35.25,
+"kind": "eye_open",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "lashes part, glass chime, rush of light"
+}
+},
+{
+"shot": "c4",
+"lf": 58.0,
+"f": 850.0,
+"t": 35.41667,
+"kind": "crystal",
+"source": "shot",
+"opts": {
+"end": 69,
+"note": "crystal hum, rings turning"
+}
+},
+{
+"shot": "c4",
+"lf": 61.0,
+"f": 853.0,
+"t": 35.54167,
+"kind": "iris_snap",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "pupil constricts, glass tick"
+}
+},
+{
+"shot": "c4",
+"lf": 64.0,
+"f": 856.0,
+"t": 35.66667,
+"kind": "light_rise",
+"source": "shot",
+"opts": {
+"end": 72,
+"note": "build to white"
+}
+},
+{
+"shot": "c4",
+"lf": 70.0,
+"f": 862.0,
+"t": 35.91667,
+"kind": "white",
+"source": "shot",
+"opts": {
+"size": 1.0
+}
+},
+{
+"shot": "d1",
+"lf": 0.0,
+"f": 864.0,
+"t": 36.0,
+"kind": "cloth_whoosh",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "two hands snap together, sleeves"
+}
+},
+{
+"shot": "d1",
+"lf": 3.0,
+"f": 867.0,
+"t": 36.125,
+"kind": "hand_lock",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "palms slap, dry crack, low boom under it"
+}
+},
+{
+"shot": "d1",
+"lf": 9.0,
+"f": 873.0,
+"t": 36.375,
+"kind": "shadow_boil",
+"source": "shot",
+"opts": {
+"len": 18,
+"size": 0.8,
+"note": "wet bubbling rumble rising until 27"
+}
+},
+{
+"shot": "d1",
+"lf": 18.0,
+"f": 882.0,
+"t": 36.75,
+"kind": "eyes_ignite",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "two pale eyes open in the dark behind him, sharp breath of the beast"
+}
+},
+{
+"shot": "d1",
+"lf": 21.0,
+"f": 885.0,
+"t": 36.875,
+"kind": "growl",
+"source": "shot",
+"opts": {
+"len": 6,
+"size": 0.8
+}
+},
+{
+"shot": "d1",
+"lf": 27.0,
+"f": 891.0,
+"t": 37.125,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "the dog erupts past him, air torn open"
+}
+},
+{
+"shot": "d1",
+"lf": 28.0,
+"f": 892.0,
+"t": 37.16667,
+"kind": "fur_whoosh",
+"source": "shot",
+"opts": {
+"len": 4,
+"size": 1.0,
+"pan": "L>R"
+}
+},
+{
+"shot": "d1",
+"lf": 31.0,
+"f": 895.0,
+"t": 37.29167,
+"kind": "paw_hit",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "bursts out of the dust far down the street"
+}
+},
+{
+"shot": "d1",
+"lf": 33.0,
+"f": 897.0,
+"t": 37.375,
+"kind": "paw_land",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "claws on asphalt, rubble"
+}
+},
+{
+"shot": "d1",
+"lf": 37.0,
+"f": 901.0,
+"t": 37.54167,
+"kind": "paw_land",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "nearer, road cracks"
+}
+},
+{
+"shot": "d1",
+"lf": 39.0,
+"f": 903.0,
+"t": 37.625,
+"kind": "paw_hit",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "push-off"
+}
+},
+{
+"shot": "d1",
+"lf": 41.0,
+"f": 905.0,
+"t": 37.70833,
+"kind": "leap",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "push-off, whoosh toward us"
+}
+},
+{
+"shot": "d1",
+"lf": 45.0,
+"f": 909.0,
+"t": 37.875,
+"kind": "roar",
+"source": "shot",
+"opts": {
+"len": 17,
+"size": 1.0,
+"note": "jaws at the lens, full roar"
+}
+},
+{
+"shot": "d1",
+"lf": 45.0,
+"f": 909.0,
+"t": 37.875,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 0.8
+}
+},
+{
+"shot": "d1",
+"lf": 54.0,
+"f": 918.0,
+"t": 38.25,
+"kind": "roar_accent",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "second, deeper push of the roar"
+}
+},
+{
+"shot": "d1",
+"lf": 60.0,
+"f": 924.0,
+"t": 38.5,
+"kind": "inhale",
+"source": "shot",
+"opts": {
+"len": 3,
+"note": "sound sucked out"
+}
+},
+{
+"shot": "d1",
+"lf": 63.0,
+"f": 927.0,
+"t": 38.625,
+"kind": "bite",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "jaws slam shut: hardest hit of the shot"
+}
+},
+{
+"shot": "d1",
+"lf": 65.0,
+"f": 929.0,
+"t": 38.70833,
+"kind": "silence",
+"source": "shot",
+"opts": {
+"len": 7,
+"note": "black, one low tail"
+}
+},
+{
+"shot": "d2",
+"lf": 0.0,
+"f": 936.0,
+"t": 39.0,
+"kind": "nail_throw",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "three iron nails flung up, sleeve snap"
+}
+},
+{
+"shot": "d2",
+"lf": 1.0,
+"f": 937.0,
+"t": 39.04167,
+"kind": "nail_spin",
+"source": "shot",
+"opts": {
+"len": 11,
+"size": 0.4,
+"note": "three spinning metallic rings, slowing"
+}
+},
+{
+"shot": "d2",
+"lf": 12.0,
+"f": 948.0,
+"t": 39.5,
+"kind": "breath",
+"source": "shot",
+"opts": {
+"len": 4,
+"size": 0.4,
+"note": "wind-up, cloth creak"
+}
+},
+{
+"shot": "d2",
+"lf": 16.0,
+"f": 952.0,
+"t": 39.66667,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"len": 2,
+"size": 0.8,
+"note": "hammer swing"
+}
+},
+{
+"shot": "d2",
+"lf": 18.0,
+"f": 954.0,
+"t": 39.75,
+"kind": "hammer_hit",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "iron on iron, one impact frame"
+}
+},
+{
+"shot": "d2",
+"lf": 19.0,
+"f": 955.0,
+"t": 39.79167,
+"kind": "cursed_fire",
+"source": "shot",
+"opts": {
+"len": 15,
+"size": 0.8,
+"note": "nails streak away with blue fire, doppler L>R"
+}
+},
+{
+"shot": "d2",
+"lf": 25.0,
+"f": 961.0,
+"t": 40.04167,
+"kind": "curse_drone",
+"source": "shot",
+"opts": {
+"len": 10,
+"size": 0.5,
+"note": "many mouths muttering"
+}
+},
+{
+"shot": "d2",
+"lf": 32.0,
+"f": 968.0,
+"t": 40.33333,
+"kind": "nail_thunk",
+"source": "shot",
+"opts": {
+"size": 0.6
+}
+},
+{
+"shot": "d2",
+"lf": 33.0,
+"f": 969.0,
+"t": 40.375,
+"kind": "nail_thunk",
+"source": "shot",
+"opts": {
+"size": 0.6
+}
+},
+{
+"shot": "d2",
+"lf": 34.0,
+"f": 970.0,
+"t": 40.41667,
+"kind": "nail_thunk",
+"source": "shot",
+"opts": {
+"size": 0.7
+}
+},
+{
+"shot": "d2",
+"lf": 36.0,
+"f": 972.0,
+"t": 40.5,
+"kind": "hairpin",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"stage": 1,
+"note": "spikes burst inside it"
+}
+},
+{
+"shot": "d2",
+"lf": 39.0,
+"f": 975.0,
+"t": 40.625,
+"kind": "hairpin",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"stage": 2
+}
+},
+{
+"shot": "d2",
+"lf": 42.0,
+"f": 978.0,
+"t": 40.75,
+"kind": "hairpin",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"stage": 3,
+"note": "biggest, the shape tears"
+}
+},
+{
+"shot": "d2",
+"lf": 43.0,
+"f": 979.0,
+"t": 40.79167,
+"kind": "curse_scream",
+"source": "shot",
+"opts": {
+"len": 3,
+"size": 0.8,
+"note": "many mouths at once, cut off"
+}
+},
+{
+"shot": "d2",
+"lf": 45.0,
+"f": 981.0,
+"t": 40.875,
+"kind": "shred",
+"source": "shot",
+"opts": {
+"len": 9,
+"size": 0.7,
+"note": "wet paper tearing, ink drops"
+}
+},
+{
+"shot": "d2",
+"lf": 54.0,
+"f": 990.0,
+"t": 41.25,
+"kind": "hammer_swing",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "hammer flips up"
+}
+},
+{
+"shot": "d2",
+"lf": 57.0,
+"f": 993.0,
+"t": 41.375,
+"kind": "hammer_shoulder",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "shaft lands on the shoulder"
+}
+},
+{
+"shot": "d2",
+"lf": 58.0,
+"f": 994.0,
+"t": 41.41667,
+"kind": "fire_bed",
+"source": "shot",
+"opts": {
+"len": 14,
+"size": 0.4
+}
+},
+{
+"shot": "d2",
+"lf": 63.0,
+"f": 999.0,
+"t": 41.625,
+"kind": "chin_up",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "small cloth, proud exhale"
+}
+},
+{
+"shot": "d3",
+"lf": 0.0,
+"f": 1008.0,
+"t": 42.0,
+"kind": "glory",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"until": 18,
+"note": "absurd heroic shimmer, choir-like sparkle, tears streaming"
+}
+},
+{
+"shot": "d3",
+"lf": 9.0,
+"f": 1017.0,
+"t": 42.375,
+"kind": "sob",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "one huge manly sob, 9-12; small one on 14"
+}
+},
+{
+"shot": "d3",
+"lf": 18.0,
+"f": 1026.0,
+"t": 42.75,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "arms rise, air drawn in 18-22"
+}
+},
+{
+"shot": "d3",
+"lf": 21.0,
+"f": 1029.0,
+"t": 42.875,
+"kind": "glint",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "his eye"
+}
+},
+{
+"shot": "d3",
+"lf": 23.0,
+"f": 1031.0,
+"t": 42.95833,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "the curse fist flying at him, 23-26"
+}
+},
+{
+"shot": "d3",
+"lf": 27.0,
+"f": 1035.0,
+"t": 43.125,
+"kind": "clap",
+"source": "shot",
+"opts": {
+"size": 1.1,
+"note": "THE clap: one dry enormous hand clap, black/white frames 27-28"
+}
+},
+{
+"shot": "d3",
+"lf": 28.0,
+"f": 1036.0,
+"t": 43.16667,
+"kind": "swap",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "space flips: reversed whip"
+}
+},
+{
+"shot": "d3",
+"lf": 29.0,
+"f": 1037.0,
+"t": 43.20833,
+"kind": "punch",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "curse fist meets Yuji fist, cursed energy, ring"
+}
+},
+{
+"shot": "d3",
+"lf": 36.0,
+"f": 1044.0,
+"t": 43.5,
+"kind": "clap",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "clap, 1-frame white flash"
+}
+},
+{
+"shot": "d3",
+"lf": 37.0,
+"f": 1045.0,
+"t": 43.54167,
+"kind": "swap",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "reversed whip"
+}
+},
+{
+"shot": "d3",
+"lf": 38.0,
+"f": 1046.0,
+"t": 43.58333,
+"kind": "punch",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "the curse hits its own face, teeth fly"
+}
+},
+{
+"shot": "d3",
+"lf": 41.0,
+"f": 1049.0,
+"t": 43.70833,
+"kind": "rattle",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "teeth on asphalt"
+}
+},
+{
+"shot": "d3",
+"lf": 45.0,
+"f": 1053.0,
+"t": 43.875,
+"kind": "clap",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "clap, 1-frame white flash"
+}
+},
+{
+"shot": "d3",
+"lf": 46.0,
+"f": 1054.0,
+"t": 43.91667,
+"kind": "swap",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "reversed whip"
+}
+},
+{
+"shot": "d3",
+"lf": 46.0,
+"f": 1054.0,
+"t": 43.91667,
+"kind": "boing",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "Yuji lands on its head, rubbery"
+}
+},
+{
+"shot": "d3",
+"lf": 54.0,
+"f": 1062.0,
+"t": 44.25,
+"kind": "clap",
+"source": "shot",
+"opts": {
+"size": 0.95,
+"note": "clap, 1-frame white flash"
+}
+},
+{
+"shot": "d3",
+"lf": 55.0,
+"f": 1063.0,
+"t": 44.29167,
+"kind": "punch",
+"source": "shot",
+"opts": {
+"size": 1.3,
+"note": "both fists on the jaw at once; 57-60 the head snaps back"
+}
+},
+{
+"shot": "d3",
+"lf": 63.0,
+"f": 1071.0,
+"t": 44.625,
+"kind": "pose",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "back to back slam, sunburst"
+}
+},
+{
+"shot": "d3",
+"lf": 64.0,
+"f": 1072.0,
+"t": 44.66667,
+"kind": "sparkle",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"until": 72,
+"note": "sparkle cascade"
+}
+},
+{
+"shot": "d4",
+"lf": 0.0,
+"f": 1080.0,
+"t": 45.0,
+"kind": "step",
+"source": "shot",
+"opts": {
+"side": "R",
+"note": "sprint footfall, road cracks"
+}
+},
+{
+"shot": "d4",
+"lf": 0.0,
+"f": 1080.0,
+"t": 45.0,
+"kind": "energy",
+"source": "shot",
+"opts": {
+"dur": 30,
+"note": "cursed energy roar, rising"
+}
+},
+{
+"shot": "d4",
+"lf": 5.0,
+"f": 1085.0,
+"t": 45.20833,
+"kind": "step",
+"source": "shot",
+"opts": {
+"side": "L"
+}
+},
+{
+"shot": "d4",
+"lf": 9.0,
+"f": 1089.0,
+"t": 45.375,
+"kind": "step",
+"source": "shot",
+"opts": {
+"side": "R"
+}
+},
+{
+"shot": "d4",
+"lf": 14.0,
+"f": 1094.0,
+"t": 45.58333,
+"kind": "step",
+"source": "shot",
+"opts": {
+"side": "L"
+}
+},
+{
+"shot": "d4",
+"lf": 18.0,
+"f": 1098.0,
+"t": 45.75,
+"kind": "stomp",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "foot plants, ground spiders"
+}
+},
+{
+"shot": "d4",
+"lf": 19.0,
+"f": 1099.0,
+"t": 45.79167,
+"kind": "crack",
+"source": "shot",
+"opts": {
+"note": "road web opens"
+}
+},
+{
+"shot": "d4",
+"lf": 21.0,
+"f": 1101.0,
+"t": 45.875,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"note": "cloth: shoulder turns away"
+}
+},
+{
+"shot": "d4",
+"lf": 30.0,
+"f": 1110.0,
+"t": 46.25,
+"kind": "glint",
+"source": "shot",
+"opts": {
+"note": "light crosses the eye"
+}
+},
+{
+"shot": "d4",
+"lf": 35.0,
+"f": 1115.0,
+"t": 46.45833,
+"kind": "inhale",
+"source": "shot",
+"opts": {
+"note": "air sucked in"
+}
+},
+{
+"shot": "d4",
+"lf": 36.0,
+"f": 1116.0,
+"t": 46.5,
+"kind": "silence",
+"source": "shot",
+"opts": {
+"dur": 12,
+"note": "time dies; only a low hum, dust; the fist crawls"
+}
+},
+{
+"shot": "d4",
+"lf": 48.0,
+"f": 1128.0,
+"t": 47.0,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "the arm goes, four frames"
+}
+},
+{
+"shot": "d4",
+"lf": 50.0,
+"f": 1130.0,
+"t": 47.08333,
+"kind": "spark",
+"source": "shot",
+"opts": {
+"note": "black sparks between knuckle and cheek"
+}
+},
+{
+"shot": "d4",
+"lf": 52.0,
+"f": 1132.0,
+"t": 47.16667,
+"kind": "touch",
+"source": "shot",
+"opts": {
+"note": "knuckles sink into the cheek, soft and dead"
+}
+},
+{
+"shot": "d4",
+"lf": 54.0,
+"f": 1134.0,
+"t": 47.25,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "BLACK FLASH: white frame, two black silhouettes"
+}
+},
+{
+"shot": "d4",
+"lf": 55.0,
+"f": 1135.0,
+"t": 47.29167,
+"kind": "impact2",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "black/red drawing"
+}
+},
+{
+"shot": "d4",
+"lf": 56.0,
+"f": 1136.0,
+"t": 47.33333,
+"kind": "impact3",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "second drawing, knuckles at the lens"
+}
+},
+{
+"shot": "d4",
+"lf": 57.0,
+"f": 1137.0,
+"t": 47.375,
+"kind": "bolt",
+"source": "shot",
+"opts": {
+"note": "black lightning; the face folds round the fist"
+}
+},
+{
+"shot": "d4",
+"lf": 58.0,
+"f": 1138.0,
+"t": 47.41667,
+"kind": "bolt",
+"source": "shot",
+"opts": {}
+},
+{
+"shot": "d4",
+"lf": 58.0,
+"f": 1138.0,
+"t": 47.41667,
+"kind": "shockring",
+"source": "shot",
+"opts": {
+"note": "distortion ring passes the lens"
+}
+},
+{
+"shot": "d4",
+"lf": 59.0,
+"f": 1139.0,
+"t": 47.45833,
+"kind": "crunch",
+"source": "shot",
+"opts": {
+"note": "skull gives"
+}
+},
+{
+"shot": "d4",
+"lf": 60.0,
+"f": 1140.0,
+"t": 47.5,
+"kind": "bolt",
+"source": "shot",
+"opts": {}
+},
+{
+"shot": "d4",
+"lf": 61.0,
+"f": 1141.0,
+"t": 47.54167,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "the curse is thrown out right"
+}
+},
+{
+"shot": "d4",
+"lf": 61.0,
+"f": 1141.0,
+"t": 47.54167,
+"kind": "debris",
+"source": "shot",
+"opts": {
+"note": "road plates lift"
+}
+},
+{
+"shot": "d4",
+"lf": 63.0,
+"f": 1143.0,
+"t": 47.625,
+"kind": "bolt",
+"source": "shot",
+"opts": {
+"size": 0.5
+}
+},
+{
+"shot": "d4",
+"lf": 66.0,
+"f": 1146.0,
+"t": 47.75,
+"kind": "boom",
+"source": "shot",
+"opts": {
+"note": "it is gone; blast recedes, low tail"
+}
+},
+{
+"shot": "d4",
+"lf": 68.0,
+"f": 1148.0,
+"t": 47.83333,
+"kind": "stones",
+"source": "shot",
+"opts": {
+"note": "stones falling"
+}
+},
+{
+"shot": "d4",
+"lf": 70.0,
+"f": 1150.0,
+"t": 47.91667,
+"kind": "stones",
+"source": "shot",
+"opts": {}
+},
+{
+"shot": "d5",
+"lf": 0.0,
+"f": 1152.0,
+"t": 48.0,
+"kind": "orb_blue",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "Blue ignites in his right hand: implosion, air sucked in"
+}
+},
+{
+"shot": "d5",
+"lf": 0.0,
+"f": 1152.0,
+"t": 48.0,
+"kind": "blue_loop",
+"source": "shot",
+"opts": {
+"end": 44
+}
+},
+{
+"shot": "d5",
+"lf": 9.0,
+"f": 1161.0,
+"t": 48.375,
+"kind": "orb_red",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "Red ignites: shock outward, windows rattle"
+}
+},
+{
+"shot": "d5",
+"lf": 9.0,
+"f": 1161.0,
+"t": 48.375,
+"kind": "red_loop",
+"source": "shot",
+"opts": {
+"end": 44
+}
+},
+{
+"shot": "d5",
+"lf": 18.0,
+"f": 1170.0,
+"t": 48.75,
+"kind": "surge",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"end": 26
+}
+},
+{
+"shot": "d5",
+"lf": 27.0,
+"f": 1179.0,
+"t": 49.125,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "close: both orbs roar left / right"
+}
+},
+{
+"shot": "d5",
+"lf": 27.0,
+"f": 1179.0,
+"t": 49.125,
+"kind": "merge_rise",
+"source": "shot",
+"opts": {
+"end": 45,
+"note": "two pitches bending toward each other"
+}
+},
+{
+"shot": "d5",
+"lf": 45.0,
+"f": 1197.0,
+"t": 49.875,
+"kind": "purple_ignite",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "one hard crack, then nothing"
+}
+},
+{
+"shot": "d5",
+"lf": 46.0,
+"f": 1198.0,
+"t": 49.91667,
+"kind": "silence",
+"source": "shot",
+"opts": {
+"end": 52
+}
+},
+{
+"shot": "d5",
+"lf": 52.0,
+"f": 1204.0,
+"t": 50.16667,
+"kind": "inhale",
+"source": "shot",
+"opts": {
+"size": 0.3
+}
+},
+{
+"shot": "d5",
+"lf": 54.0,
+"f": 1206.0,
+"t": 50.25,
+"kind": "release",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "Hollow Purple leaves the hand"
+}
+},
+{
+"shot": "d5",
+"lf": 56.0,
+"f": 1208.0,
+"t": 50.33333,
+"kind": "bore",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "touches tower 1"
+}
+},
+{
+"shot": "d5",
+"lf": 57.0,
+"f": 1209.0,
+"t": 50.375,
+"kind": "bite",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "clean hole, no crash: a swallowed thump, glass"
+}
+},
+{
+"shot": "d5",
+"lf": 58.0,
+"f": 1210.0,
+"t": 50.41667,
+"kind": "bore",
+"source": "shot",
+"opts": {
+"size": 0.45
+}
+},
+{
+"shot": "d5",
+"lf": 59.0,
+"f": 1211.0,
+"t": 50.45833,
+"kind": "bite",
+"source": "shot",
+"opts": {
+"size": 0.5
+}
+},
+{
+"shot": "d5",
+"lf": 60.0,
+"f": 1212.0,
+"t": 50.5,
+"kind": "bore",
+"source": "shot",
+"opts": {
+"size": 0.65
+}
+},
+{
+"shot": "d5",
+"lf": 61.0,
+"f": 1213.0,
+"t": 50.54167,
+"kind": "bite",
+"source": "shot",
+"opts": {
+"size": 0.7
+}
+},
+{
+"shot": "d5",
+"lf": 62.0,
+"f": 1214.0,
+"t": 50.58333,
+"kind": "bore",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "fills the last tower"
+}
+},
+{
+"shot": "d5",
+"lf": 63.0,
+"f": 1215.0,
+"t": 50.625,
+"kind": "pass_lens",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "it goes past the camera, Doppler, sub drop"
+}
+},
+{
+"shot": "d5",
+"lf": 64.0,
+"f": 1216.0,
+"t": 50.66667,
+"kind": "collapse",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "severed floors let go, tower 3"
+}
+},
+{
+"shot": "d5",
+"lf": 65.0,
+"f": 1217.0,
+"t": 50.70833,
+"kind": "collapse",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "severed floors let go, the near tower; masonry falling to the end"
+}
+},
+{
+"shot": "d5",
+"lf": 66.0,
+"f": 1218.0,
+"t": 50.75,
+"kind": "collapse",
+"source": "shot",
+"opts": {
+"size": 0.4
+}
+},
+{
+"shot": "d6",
+"lf": 0.0,
+"f": 1224.0,
+"t": 51.0,
+"kind": "hand_raise",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "fingers up, cloth"
+}
+},
+{
+"shot": "d6",
+"lf": 6.0,
+"f": 1230.0,
+"t": 51.25,
+"kind": "finger_slide",
+"source": "shot",
+"opts": {
+"end": 15,
+"note": "skin on skin, two fingers cross"
+}
+},
+{
+"shot": "d6",
+"lf": 15.0,
+"f": 1239.0,
+"t": 51.625,
+"kind": "lock",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "fingers lock: a single low bell"
+}
+},
+{
+"shot": "d6",
+"lf": 18.0,
+"f": 1242.0,
+"t": 51.75,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "domain: world inverts"
+}
+},
+{
+"shot": "d6",
+"lf": 19.0,
+"f": 1243.0,
+"t": 51.79167,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "second inversion"
+}
+},
+{
+"shot": "d6",
+"lf": 20.0,
+"f": 1244.0,
+"t": 51.83333,
+"kind": "void_open",
+"source": "shot",
+"opts": {
+"end": 53,
+"note": "vast low drone, wind of falling, thousands of thin glass threads"
+}
+},
+{
+"shot": "d6",
+"lf": 20.0,
+"f": 1244.0,
+"t": 51.83333,
+"kind": "fall",
+"source": "shot",
+"opts": {
+"end": 53,
+"note": "falling, rises to full"
+}
+},
+{
+"shot": "d6",
+"lf": 54.0,
+"f": 1278.0,
+"t": 53.25,
+"kind": "stop",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "everything stops dead: cut all sound"
+}
+},
+{
+"shot": "d6",
+"lf": 54.0,
+"f": 1278.0,
+"t": 53.25,
+"kind": "silence",
+"source": "shot",
+"opts": {
+"end": 71,
+"note": "only a breath of the ring: near-inaudible sine, 1 cycle"
+}
+},
+{
+"shot": "e1",
+"lf": 0.0,
+"f": 1296.0,
+"t": 54.0,
+"kind": "void_room",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "inside the living cube: wet stone, no air"
+}
+},
+{
+"shot": "e1",
+"lf": 6.0,
+"f": 1302.0,
+"t": 54.25,
+"kind": "flesh_creak",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "sinew tightening"
+}
+},
+{
+"shot": "e1",
+"lf": 11.0,
+"f": 1307.0,
+"t": 54.45833,
+"kind": "eyes_open",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "he lifts his eyes to us, almost smiling"
+}
+},
+{
+"shot": "e1",
+"lf": 21.0,
+"f": 1317.0,
+"t": 54.875,
+"kind": "slow_blink",
+"source": "shot",
+"opts": {
+"size": 0.15,
+"note": "one slow blink, shut 23-25"
+}
+},
+{
+"shot": "e1",
+"lf": 28.0,
+"f": 1324.0,
+"t": 55.16667,
+"kind": "box_close",
+"source": "shot",
+"opts": {
+"v": 0,
+"pan": -0.5,
+"size": 0.8,
+"note": "left side shuts, its eye opens"
+}
+},
+{
+"shot": "e1",
+"lf": 31.0,
+"f": 1327.0,
+"t": 55.29167,
+"kind": "box_close",
+"source": "shot",
+"opts": {
+"v": 1,
+"pan": 0.5,
+"size": 0.85,
+"note": "right side"
+}
+},
+{
+"shot": "e1",
+"lf": 34.0,
+"f": 1330.0,
+"t": 55.41667,
+"kind": "box_close",
+"source": "shot",
+"opts": {
+"v": 2,
+"pan": 0.0,
+"size": 0.9,
+"note": "top"
+}
+},
+{
+"shot": "e1",
+"lf": 37.0,
+"f": 1333.0,
+"t": 55.54167,
+"kind": "box_close",
+"source": "shot",
+"opts": {
+"v": 3,
+"pan": 0.0,
+"size": 0.95,
+"note": "bottom"
+}
+},
+{
+"shot": "e1",
+"lf": 38.0,
+"f": 1334.0,
+"t": 55.58333,
+"kind": "box_lid",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"dur": 7,
+"note": "front face rises, its eye opening"
+}
+},
+{
+"shot": "e1",
+"lf": 45.0,
+"f": 1341.0,
+"t": 55.875,
+"kind": "box_shut",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "shut; one black frame"
+}
+},
+{
+"shot": "e1",
+"lf": 46.0,
+"f": 1342.0,
+"t": 55.91667,
+"kind": "fluoro_buzz",
+"source": "shot",
+"opts": {
+"dur": 26,
+"size": 0.5,
+"dips": [
+50,
+55,
+59,
+60,
+61,
+65
+],
+"note": "one tube failing; dips on these frames"
+}
+},
+{
+"shot": "e1",
+"lf": 47.0,
+"f": 1343.0,
+"t": 55.95833,
+"kind": "box_fall",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "air round a small falling stone"
+}
+},
+{
+"shot": "e1",
+"lf": 54.0,
+"f": 1350.0,
+"t": 56.25,
+"kind": "box_clink",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"pan": -0.1,
+"note": "first hit on tile, ring of dust"
+}
+},
+{
+"shot": "e1",
+"lf": 63.0,
+"f": 1359.0,
+"t": 56.625,
+"kind": "box_clink",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"pan": 0.05,
+"note": "second hit"
+}
+},
+{
+"shot": "e1",
+"lf": 63.0,
+"f": 1359.0,
+"t": 56.625,
+"kind": "box_roll",
+"source": "shot",
+"opts": {
+"dur": 5,
+"size": 0.6,
+"pan": 0.1,
+"note": "tips over an edge, rest at 67"
+}
+},
+{
+"shot": "e1",
+"lf": 71.0,
+"f": 1367.0,
+"t": 56.95833,
+"kind": "eye_shut",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "the last eye closes, 68 to 71"
+}
+},
+{
+"shot": "e2",
+"lf": 0.0,
+"f": 1368.0,
+"t": 57.0,
+"kind": "fire_bed",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"until": 40,
+"note": "embers crackling, low burning hall, air roar; ducks under the light at 30"
+}
+},
+{
+"shot": "e2",
+"lf": 9.0,
+"f": 1377.0,
+"t": 57.375,
+"kind": "step_heavy",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "dragging leather step on rubble, cloth, one breath"
+}
+},
+{
+"shot": "e2",
+"lf": 12.0,
+"f": 1380.0,
+"t": 57.5,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "dark pillar passes behind him left to right, 12-20"
+}
+},
+{
+"shot": "e2",
+"lf": 27.0,
+"f": 1395.0,
+"t": 58.125,
+"kind": "step_heavy",
+"source": "shot",
+"opts": {
+"size": 1.15,
+"note": "second, slower, heavier step; he stops"
+}
+},
+{
+"shot": "e2",
+"lf": 30.0,
+"f": 1398.0,
+"t": 58.25,
+"kind": "light_open",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"until": 42,
+"note": "light eats outward from the burn line: fire sound thins into surf, rising airy swell, hundreds of tiny glass glints"
+}
+},
+{
+"shot": "e2",
+"lf": 42.0,
+"f": 1410.0,
+"t": 58.75,
+"kind": "sea",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"until": 72,
+"note": "white opens on the beach: one wave drawing back over sand, warm wind, shirt flapping softly, far gulls"
+}
+},
+{
+"shot": "e2",
+"lf": 54.0,
+"f": 1422.0,
+"t": 59.25,
+"kind": "cloth",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "he turns his head, collar and sleeve rustle (54-64)"
+}
+},
+{
+"shot": "e2",
+"lf": 66.0,
+"f": 1434.0,
+"t": 59.75,
+"kind": "hush",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "wave recedes, almost silence"
+}
+},
+{
+"shot": "e3",
+"lf": 0.0,
+"f": 1440.0,
+"t": 60.0,
+"kind": "sea",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"until": 36,
+"note": "wind and one slow wave, getting quieter; all ambience is gone by 34"
+}
+},
+{
+"shot": "e3",
+"lf": 6.0,
+"f": 1446.0,
+"t": 60.25,
+"kind": "silence_word",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "a-to: lips only, frames 6-12, no voice; the sea ducks under it"
+}
+},
+{
+"shot": "e3",
+"lf": 15.0,
+"f": 1455.0,
+"t": 60.625,
+"kind": "silence_word",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "ta-no-mu: frames 15-24, no voice"
+}
+},
+{
+"shot": "e3",
+"lf": 27.0,
+"f": 1467.0,
+"t": 61.125,
+"kind": "smile",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "he smiles; a single held high tone"
+}
+},
+{
+"shot": "e3",
+"lf": 30.0,
+"f": 1470.0,
+"t": 61.25,
+"kind": "light_open",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"until": 36,
+"note": "light swallowing him, airy, no hit"
+}
+},
+{
+"shot": "e3",
+"lf": 36.0,
+"f": 1476.0,
+"t": 61.5,
+"kind": "water_cut",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "HARD cut to black water: everything muffled, deep pressure, sub drone"
+}
+},
+{
+"shot": "e3",
+"lf": 37.0,
+"f": 1477.0,
+"t": 61.54167,
+"kind": "bubbles",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"until": 56,
+"note": "small bubbles rising off the goggles"
+}
+},
+{
+"shot": "e3",
+"lf": 44.0,
+"f": 1484.0,
+"t": 61.83333,
+"kind": "glint",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "cracked lens catches the light: thin glass ting under water"
+}
+},
+{
+"shot": "e3",
+"lf": 46.0,
+"f": 1486.0,
+"t": 61.91667,
+"kind": "push",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"until": 58,
+"note": "camera sinks toward the lens, slow heartbeat on 54 and 63; his eyes show in the lens 43, clear by 48"
+}
+},
+{
+"shot": "e3",
+"lf": 58.0,
+"f": 1498.0,
+"t": 62.41667,
+"kind": "tear",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "the tear lets go of the eye in the reflection, falls 58-70"
+}
+},
+{
+"shot": "e3",
+"lf": 66.0,
+"f": 1506.0,
+"t": 62.75,
+"kind": "drop",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "it crosses the rim and leaves the reflection: one clear drop note with long tail"
+}
+},
+{
+"shot": "e4",
+"lf": 0.0,
+"f": 1512.0,
+"t": 63.0,
+"kind": "step",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "three pairs of shoes on wet asphalt, coming toward us"
+}
+},
+{
+"shot": "e4",
+"lf": 0.0,
+"f": 1512.0,
+"t": 63.0,
+"kind": "hum",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"dur": 72,
+"note": "street lamp hum"
+}
+},
+{
+"shot": "e4",
+"lf": 9.0,
+"f": 1521.0,
+"t": 63.375,
+"kind": "step",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "second step"
+}
+},
+{
+"shot": "e4",
+"lf": 18.0,
+"f": 1530.0,
+"t": 63.75,
+"kind": "step",
+"source": "shot",
+"opts": {
+"size": 0.25,
+"note": "they stop; cloth settles"
+}
+},
+{
+"shot": "e4",
+"lf": 27.0,
+"f": 1539.0,
+"t": 64.125,
+"kind": "tremble",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"dur": 5,
+"note": "Nobara's shadow shivers"
+}
+},
+{
+"shot": "e4",
+"lf": 31.0,
+"f": 1543.0,
+"t": 64.29167,
+"kind": "petals",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"dur": 24,
+"note": "it comes apart in petals that blow past the lens: dry rustle, close"
+}
+},
+{
+"shot": "e4",
+"lf": 44.0,
+"f": 1556.0,
+"t": 64.83333,
+"kind": "gone",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "her shoes are not there any more: a small silence"
+}
+},
+{
+"shot": "e4",
+"lf": 45.0,
+"f": 1557.0,
+"t": 64.875,
+"kind": "raindrop",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "first drop"
+}
+},
+{
+"shot": "e4",
+"lf": 48.0,
+"f": 1560.0,
+"t": 65.0,
+"kind": "raindrop",
+"source": "shot",
+"opts": {
+"size": 0.25
+}
+},
+{
+"shot": "e4",
+"lf": 50.0,
+"f": 1562.0,
+"t": 65.08333,
+"kind": "raindrop",
+"source": "shot",
+"opts": {
+"size": 0.25
+}
+},
+{
+"shot": "e4",
+"lf": 53.0,
+"f": 1565.0,
+"t": 65.20833,
+"kind": "raindrop",
+"source": "shot",
+"opts": {
+"size": 0.3
+}
+},
+{
+"shot": "e4",
+"lf": 54.0,
+"f": 1566.0,
+"t": 65.25,
+"kind": "sink",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"dur": 10,
+"note": "a black puddle drinks Megumi's shadow: low wet gulp, sub"
+}
+},
+{
+"shot": "e4",
+"lf": 58.0,
+"f": 1570.0,
+"t": 65.41667,
+"kind": "rain",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"dur": 14,
+"note": "rain thickens"
+}
+},
+{
+"shot": "e4",
+"lf": 61.0,
+"f": 1573.0,
+"t": 65.54167,
+"kind": "gone",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "his shoes go under"
+}
+},
+{
+"shot": "e4",
+"lf": 63.0,
+"f": 1575.0,
+"t": 65.625,
+"kind": "fist",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "Yuji's shadow lowers its head, its fists close: cloth, knuckles, a breath out"
+}
+},
+{
+"shot": "e4",
+"lf": 64.0,
+"f": 1576.0,
+"t": 65.66667,
+"kind": "ripple",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "it closes; one ripple"
+}
+},
+{
+"shot": "e4",
+"lf": 69.0,
+"f": 1581.0,
+"t": 65.875,
+"kind": "bubble",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "last bubble breaks"
+}
+},
+{
+"shot": "e5",
+"lf": 0.0,
+"f": 1584.0,
+"t": 66.0,
+"kind": "rain",
+"source": "shot",
+"opts": {
+"note": "rain in three distances over the crater; 0-71 wide"
+}
+},
+{
+"shot": "e5",
+"lf": 0.0,
+"f": 1584.0,
+"t": 66.0,
+"kind": "kneel_rubble",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "far, already kneeling"
+}
+},
+{
+"shot": "e5",
+"lf": 72.0,
+"f": 1656.0,
+"t": 69.0,
+"kind": "rain",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "hard cut close: rain on skin and cloth"
+}
+},
+{
+"shot": "e5",
+"lf": 72.0,
+"f": 1656.0,
+"t": 69.0,
+"kind": "tear",
+"source": "shot",
+"opts": {
+"size": 0.6
+}
+},
+{
+"shot": "e5",
+"lf": 76.0,
+"f": 1660.0,
+"t": 69.16667,
+"kind": "breath_fear",
+"source": "shot",
+"opts": {
+"note": "he fills his lungs"
+}
+},
+{
+"shot": "e5",
+"lf": 80.0,
+"f": 1664.0,
+"t": 69.33333,
+"kind": "scream_in",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "the mouth opens fully: no voice, only the note; camera trembles 80-90"
+}
+},
+{
+"shot": "e5",
+"lf": 84.0,
+"f": 1668.0,
+"t": 69.5,
+"kind": "rain_stop",
+"source": "shot",
+"opts": {
+"note": "drops slow 84-91, hang from 91"
+}
+},
+{
+"shot": "e5",
+"lf": 90.0,
+"f": 1674.0,
+"t": 69.75,
+"kind": "silence",
+"source": "shot",
+"opts": {
+"note": "everything stops"
+}
+},
+{
+"shot": "e5",
+"lf": 104.0,
+"f": 1688.0,
+"t": 70.33333,
+"kind": "rain_reverse",
+"source": "shot",
+"opts": {
+"note": "drops and tears begin to rise; fast by 120"
+}
+},
+{
+"shot": "e5",
+"lf": 122.0,
+"f": 1706.0,
+"t": 71.08333,
+"kind": "light_rise",
+"source": "shot",
+"opts": {
+"note": "light eats the picture"
+}
+},
+{
+"shot": "e5",
+"lf": 126.0,
+"f": 1710.0,
+"t": 71.25,
+"kind": "white",
+"source": "shot",
+"opts": {
+"note": "white, nothing, to 144"
+}
+},
+{
+"shot": "e5",
+"lf": 128.0,
+"f": 1712.0,
+"t": 71.33333,
+"kind": "ears_ring",
+"source": "shot",
+"opts": {
+"size": 0.35
+}
+},
+{
+"shot": "f1",
+"lf": 0.0,
+"f": 1728.0,
+"t": 72.0,
+"kind": "ink_surface",
+"source": "shot",
+"opts": {
+"dur": 16,
+"size": 0.8,
+"note": "hands rise out of black ink"
+}
+},
+{
+"shot": "f1",
+"lf": 2.0,
+"f": 1730.0,
+"t": 72.08333,
+"kind": "drip",
+"source": "shot",
+"opts": {
+"size": 0.5
+}
+},
+{
+"shot": "f1",
+"lf": 5.0,
+"f": 1733.0,
+"t": 72.20833,
+"kind": "drip",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"pan": -0.2
+}
+},
+{
+"shot": "f1",
+"lf": 8.0,
+"f": 1736.0,
+"t": 72.33333,
+"kind": "ink_run",
+"source": "shot",
+"opts": {
+"dur": 14,
+"note": "ink runs off the hands"
+}
+},
+{
+"shot": "f1",
+"lf": 9.0,
+"f": 1737.0,
+"t": 72.375,
+"kind": "drip",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"pan": 0.2
+}
+},
+{
+"shot": "f1",
+"lf": 12.0,
+"f": 1740.0,
+"t": 72.5,
+"kind": "ink_run",
+"source": "shot",
+"opts": {
+"dur": 18,
+"size": 0.9,
+"note": "the black slides off the figure as the lens climbs"
+}
+},
+{
+"shot": "f1",
+"lf": 15.0,
+"f": 1743.0,
+"t": 72.625,
+"kind": "drip",
+"source": "shot",
+"opts": {
+"size": 0.4
+}
+},
+{
+"shot": "f1",
+"lf": 18.0,
+"f": 1746.0,
+"t": 72.75,
+"kind": "brush_slash",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"pan": -0.5
+}
+},
+{
+"shot": "f1",
+"lf": 20.0,
+"f": 1748.0,
+"t": 72.83333,
+"kind": "tear",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"pan": -0.5,
+"note": "giant eye left"
+}
+},
+{
+"shot": "f1",
+"lf": 22.0,
+"f": 1750.0,
+"t": 72.91667,
+"kind": "brush_slash",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"pan": -0.7
+}
+},
+{
+"shot": "f1",
+"lf": 24.0,
+"f": 1752.0,
+"t": 73.0,
+"kind": "tear",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"pan": -0.7
+}
+},
+{
+"shot": "f1",
+"lf": 27.0,
+"f": 1755.0,
+"t": 73.125,
+"kind": "brush_slash",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"pan": 0.6
+}
+},
+{
+"shot": "f1",
+"lf": 29.0,
+"f": 1757.0,
+"t": 73.20833,
+"kind": "tear",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"pan": 0.6,
+"note": "second big eye right"
+}
+},
+{
+"shot": "f1",
+"lf": 30.0,
+"f": 1758.0,
+"t": 73.25,
+"kind": "anticipation",
+"source": "shot",
+"opts": {
+"dur": 4,
+"note": "palms press, shoulders sink"
+}
+},
+{
+"shot": "f1",
+"lf": 31.0,
+"f": 1759.0,
+"t": 73.29167,
+"kind": "brush_slash",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"pan": 0.8
+}
+},
+{
+"shot": "f1",
+"lf": 33.0,
+"f": 1761.0,
+"t": 73.375,
+"kind": "tear",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"pan": 0.8
+}
+},
+{
+"shot": "f1",
+"lf": 34.0,
+"f": 1762.0,
+"t": 73.41667,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"dur": 2,
+"size": 1.0,
+"note": "fingers smear"
+}
+},
+{
+"shot": "f1",
+"lf": 36.0,
+"f": 1764.0,
+"t": 73.5,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "domain sign locks: bone crack, taiko"
+}
+},
+{
+"shot": "f1",
+"lf": 36.0,
+"f": 1764.0,
+"t": 73.5,
+"kind": "cloth_ripple",
+"source": "shot",
+"opts": {
+"dur": 10,
+"size": 0.8
+}
+},
+{
+"shot": "f1",
+"lf": 36.0,
+"f": 1764.0,
+"t": 73.5,
+"kind": "eye_dart",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "all irises snap"
+}
+},
+{
+"shot": "f1",
+"lf": 37.0,
+"f": 1765.0,
+"t": 73.54167,
+"kind": "ink_splatter",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"dur": 8
+}
+},
+{
+"shot": "f1",
+"lf": 45.0,
+"f": 1773.0,
+"t": 73.875,
+"kind": "flood",
+"source": "shot",
+"opts": {
+"dur": 7,
+"size": 1.0,
+"note": "red floods the ground"
+}
+},
+{
+"shot": "f1",
+"lf": 45.0,
+"f": 1773.0,
+"t": 73.875,
+"kind": "drone",
+"source": "shot",
+"opts": {
+"dur": 27,
+"note": "low choir bed opens"
+}
+},
+{
+"shot": "f1",
+"lf": 54.0,
+"f": 1782.0,
+"t": 74.25,
+"kind": "lid",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"dur": 6,
+"note": "his lids rise, four drawings"
+}
+},
+{
+"shot": "f1",
+"lf": 59.0,
+"f": 1787.0,
+"t": 74.45833,
+"kind": "impact_low",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "eyes open"
+}
+},
+{
+"shot": "f1",
+"lf": 60.0,
+"f": 1788.0,
+"t": 74.5,
+"kind": "lid",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"pan": -0.7,
+"note": "ink eye shuts"
+}
+},
+{
+"shot": "f1",
+"lf": 60.0,
+"f": 1788.0,
+"t": 74.5,
+"kind": "push_in",
+"source": "shot",
+"opts": {
+"dur": 12,
+"size": 1.0
+}
+},
+{
+"shot": "f1",
+"lf": 61.0,
+"f": 1789.0,
+"t": 74.54167,
+"kind": "lid",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": 0.8,
+"note": "ink eye shuts"
+}
+},
+{
+"shot": "f1",
+"lf": 62.0,
+"f": 1790.0,
+"t": 74.58333,
+"kind": "lid",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"pan": -0.5,
+"note": "ink eye shuts"
+}
+},
+{
+"shot": "f1",
+"lf": 63.0,
+"f": 1791.0,
+"t": 74.625,
+"kind": "lid",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"pan": 0.6,
+"note": "ink eye shuts"
+}
+},
+{
+"shot": "f1",
+"lf": 64.0,
+"f": 1792.0,
+"t": 74.66667,
+"kind": "teeth",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "lips part"
+}
+},
+{
+"shot": "f1",
+"lf": 68.0,
+"f": 1796.0,
+"t": 74.83333,
+"kind": "breath",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "a laugh held in the throat"
+}
+},
+{
+"shot": "f2",
+"lf": 0.0,
+"f": 1800.0,
+"t": 75.0,
+"kind": "sub",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "something enormous moving under water, rising 0-27"
+}
+},
+{
+"shot": "f2",
+"lf": 2.0,
+"f": 1802.0,
+"t": 75.08333,
+"kind": "water",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "water breaking, sheeting off roofs, until 34"
+}
+},
+{
+"shot": "f2",
+"lf": 6.0,
+"f": 1806.0,
+"t": 75.25,
+"kind": "bone",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "bones knock, skulls surface 6-26, scattered"
+}
+},
+{
+"shot": "f2",
+"lf": 27.0,
+"f": 1827.0,
+"t": 76.125,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "it stops dead: temple-drum THOOM, whole frame jolts"
+}
+},
+{
+"shot": "f2",
+"lf": 27.0,
+"f": 1827.0,
+"t": 76.125,
+"kind": "ripple",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "one ring of water crosses the frame 27-46"
+}
+},
+{
+"shot": "f2",
+"lf": 36.0,
+"f": 1836.0,
+"t": 76.5,
+"kind": "mouth",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "six pillar mouths tear open left to right, one per frame 36-41, wet"
+}
+},
+{
+"shot": "f2",
+"lf": 45.0,
+"f": 1845.0,
+"t": 76.875,
+"kind": "mouth",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "upper mouths open 45-52, ten of them; choir-like breath under"
+}
+},
+{
+"shot": "f2",
+"lf": 54.0,
+"f": 1854.0,
+"t": 77.25,
+"kind": "slash",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "hair-thin cuts in rings: three drawings 54, 55, 56, silence between them is total"
+}
+},
+{
+"shot": "f2",
+"lf": 57.0,
+"f": 1857.0,
+"t": 77.375,
+"kind": "glass",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "the sky slides apart in slabs, no debris"
+}
+},
+{
+"shot": "f2",
+"lf": 58.0,
+"f": 1858.0,
+"t": 77.41667,
+"kind": "stone",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "two roof tiers slide along their cuts, low grind accelerating, stop dead at 67"
+}
+},
+{
+"shot": "f2",
+"lf": 59.0,
+"f": 1859.0,
+"t": 77.45833,
+"kind": "crack",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "a horn comes free"
+}
+},
+{
+"shot": "f2",
+"lf": 68.0,
+"f": 1868.0,
+"t": 77.83333,
+"kind": "splash",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "the horn hits the water, one heavy splash, rings"
+}
+},
+{
+"shot": "f2",
+"lf": 70.0,
+"f": 1870.0,
+"t": 77.91667,
+"kind": "silence",
+"source": "shot",
+"opts": {
+"note": "terrible stillness to the cut"
+}
+},
+{
+"shot": "f3",
+"lf": 0.0,
+"f": 1872.0,
+"t": 78.0,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "hair-thin white cut, whole frame, then 2 frames of silence"
+}
+},
+{
+"shot": "f3",
+"lf": 3.0,
+"f": 1875.0,
+"t": 78.125,
+"kind": "stone_slide",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"dur": 14
+}
+},
+{
+"shot": "f3",
+"lf": 12.0,
+"f": 1884.0,
+"t": 78.5,
+"kind": "rubble",
+"source": "shot",
+"opts": {
+"size": 0.6
+}
+},
+{
+"shot": "f3",
+"lf": 18.0,
+"f": 1890.0,
+"t": 78.75,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"size": 1.0
+}
+},
+{
+"shot": "f3",
+"lf": 21.0,
+"f": 1893.0,
+"t": 78.875,
+"kind": "stone_slide",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"dur": 18
+}
+},
+{
+"shot": "f3",
+"lf": 27.0,
+"f": 1899.0,
+"t": 79.125,
+"kind": "step",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "Mahoraga, 3 m, bare feet"
+}
+},
+{
+"shot": "f3",
+"lf": 34.0,
+"f": 1906.0,
+"t": 79.41667,
+"kind": "rubble",
+"source": "shot",
+"opts": {
+"size": 0.9
+}
+},
+{
+"shot": "f3",
+"lf": 36.0,
+"f": 1908.0,
+"t": 79.5,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"size": 1.0
+}
+},
+{
+"shot": "f3",
+"lf": 36.0,
+"f": 1908.0,
+"t": 79.5,
+"kind": "step",
+"source": "shot",
+"opts": {
+"size": 0.7
+}
+},
+{
+"shot": "f3",
+"lf": 39.0,
+"f": 1911.0,
+"t": 79.625,
+"kind": "stone_slide",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"dur": 8
+}
+},
+{
+"shot": "f3",
+"lf": 45.0,
+"f": 1917.0,
+"t": 79.875,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"size": 1.2,
+"note": "the sword arm"
+}
+},
+{
+"shot": "f3",
+"lf": 45.0,
+"f": 1917.0,
+"t": 79.875,
+"kind": "step",
+"source": "shot",
+"opts": {
+"size": 0.8
+}
+},
+{
+"shot": "f3",
+"lf": 48.0,
+"f": 1920.0,
+"t": 80.0,
+"kind": "arm_off",
+"source": "shot",
+"opts": {
+"note": "ink, wet tear, no gore"
+}
+},
+{
+"shot": "f3",
+"lf": 50.0,
+"f": 1922.0,
+"t": 80.08333,
+"kind": "creak",
+"source": "shot",
+"opts": {
+"note": "wheel leans back"
+}
+},
+{
+"shot": "f3",
+"lf": 54.0,
+"f": 1926.0,
+"t": 80.25,
+"kind": "gakon",
+"source": "shot",
+"opts": {
+"size": 1.0
+}
+},
+{
+"shot": "f3",
+"lf": 55.0,
+"f": 1927.0,
+"t": 80.29167,
+"kind": "knit",
+"source": "shot",
+"opts": {
+"dur": 11,
+"note": "ink threads pull the arm together"
+}
+},
+{
+"shot": "f3",
+"lf": 66.0,
+"f": 1938.0,
+"t": 80.75,
+"kind": "snap",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "arm whole"
+}
+},
+{
+"shot": "f3",
+"lf": 66.0,
+"f": 1938.0,
+"t": 80.75,
+"kind": "grin",
+"source": "shot",
+"opts": {}
+},
+{
+"shot": "f4",
+"lf": 2.0,
+"f": 1946.0,
+"t": 81.08333,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "sword raised, body coils"
+}
+},
+{
+"shot": "f4",
+"lf": 4.0,
+"f": 1948.0,
+"t": 81.16667,
+"kind": "sweep",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "3 m blade comes over and down 4-7, stops on his hair"
+}
+},
+{
+"shot": "f4",
+"lf": 7.0,
+"f": 1951.0,
+"t": 81.29167,
+"kind": "cloth_cut",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "sleeve and hair sliced; pose held 7-10"
+}
+},
+{
+"shot": "f4",
+"lf": 7.0,
+"f": 1951.0,
+"t": 81.29167,
+"kind": "step",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "front foot lands"
+}
+},
+{
+"shot": "f4",
+"lf": 18.0,
+"f": 1962.0,
+"t": 81.75,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.5
+}
+},
+{
+"shot": "f4",
+"lf": 22.0,
+"f": 1966.0,
+"t": 81.91667,
+"kind": "spin",
+"source": "shot",
+"opts": {
+"size": 0.7
+}
+},
+{
+"shot": "f4",
+"lf": 27.0,
+"f": 1971.0,
+"t": 82.125,
+"kind": "kick",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "contact, 2-frame hit-stop"
+}
+},
+{
+"shot": "f4",
+"lf": 29.0,
+"f": 1973.0,
+"t": 82.20833,
+"kind": "launch",
+"source": "shot",
+"opts": {
+"size": 0.8
+}
+},
+{
+"shot": "f4",
+"lf": 30.0,
+"f": 1974.0,
+"t": 82.25,
+"kind": "wall_crack",
+"source": "shot",
+"opts": {
+"size": 0.8
+}
+},
+{
+"shot": "f4",
+"lf": 31.0,
+"f": 1975.0,
+"t": 82.29167,
+"kind": "building",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "concrete explosion"
+}
+},
+{
+"shot": "f4",
+"lf": 33.0,
+"f": 1977.0,
+"t": 82.375,
+"kind": "rubble",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "floors above come down"
+}
+},
+{
+"shot": "f4",
+"lf": 36.0,
+"f": 1980.0,
+"t": 82.5,
+"kind": "slash",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "one white cut"
+}
+},
+{
+"shot": "f4",
+"lf": 39.0,
+"f": 1983.0,
+"t": 82.625,
+"kind": "catch",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "caught in the palm: the cut rings like glass under load"
+}
+},
+{
+"shot": "f4",
+"lf": 41.0,
+"f": 1985.0,
+"t": 82.70833,
+"kind": "strain",
+"source": "shot",
+"opts": {
+"note": "light bending 41-44"
+}
+},
+{
+"shot": "f4",
+"lf": 46.0,
+"f": 1990.0,
+"t": 82.91667,
+"kind": "eye",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "his eye widens"
+}
+},
+{
+"shot": "f4",
+"lf": 50.0,
+"f": 1994.0,
+"t": 83.08333,
+"kind": "smile",
+"source": "shot",
+"opts": {}
+},
+{
+"shot": "f4",
+"lf": 54.0,
+"f": 1998.0,
+"t": 83.25,
+"kind": "gakon",
+"source": "shot",
+"opts": {
+"size": 1.0
+}
+},
+{
+"shot": "f4",
+"lf": 59.0,
+"f": 2003.0,
+"t": 83.45833,
+"kind": "lunge",
+"source": "shot",
+"opts": {
+"size": 0.9
+}
+},
+{
+"shot": "f4",
+"lf": 66.0,
+"f": 2010.0,
+"t": 83.75,
+"kind": "silence",
+"source": "shot",
+"opts": {
+"note": "freeze 66-69"
+}
+},
+{
+"shot": "f4",
+"lf": 70.0,
+"f": 2014.0,
+"t": 83.91667,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.2
+}
+},
+{
+"shot": "f4",
+"lf": 71.0,
+"f": 2015.0,
+"t": 83.95833,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.0
+}
+},
+{
+"shot": "f5",
+"lf": 0.0,
+"f": 2016.0,
+"t": 84.0,
+"kind": "silence",
+"source": "shot",
+"opts": {
+"note": "black, one spark"
+}
+},
+{
+"shot": "f5",
+"lf": 2.0,
+"f": 2018.0,
+"t": 84.08333,
+"kind": "spark",
+"source": "shot",
+"opts": {
+"size": 0.2
+}
+},
+{
+"shot": "f5",
+"lf": 7.0,
+"f": 2023.0,
+"t": 84.29167,
+"kind": "spark",
+"source": "shot",
+"opts": {
+"size": 0.2
+}
+},
+{
+"shot": "f5",
+"lf": 13.0,
+"f": 2029.0,
+"t": 84.54167,
+"kind": "spark",
+"source": "shot",
+"opts": {
+"size": 0.3
+}
+},
+{
+"shot": "f5",
+"lf": 18.0,
+"f": 2034.0,
+"t": 84.75,
+"kind": "ember_pulse",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "whisper hi"
+}
+},
+{
+"shot": "f5",
+"lf": 22.0,
+"f": 2038.0,
+"t": 84.91667,
+"kind": "ember_pulse",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "whisper ra"
+}
+},
+{
+"shot": "f5",
+"lf": 27.0,
+"f": 2043.0,
+"t": 85.125,
+"kind": "ember_pulse",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "whisper ke"
+}
+},
+{
+"shot": "f5",
+"lf": 31.0,
+"f": 2047.0,
+"t": 85.29167,
+"kind": "ignite",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"dur": 5,
+"note": "fire finds the fingers"
+}
+},
+{
+"shot": "f5",
+"lf": 34.0,
+"f": 2050.0,
+"t": 85.41667,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"dur": 2
+}
+},
+{
+"shot": "f5",
+"lf": 36.0,
+"f": 2052.0,
+"t": 85.5,
+"kind": "cloth_snap",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "key 2: left hand punched at the lens"
+}
+},
+{
+"shot": "f5",
+"lf": 38.0,
+"f": 2054.0,
+"t": 85.58333,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"dur": 2
+}
+},
+{
+"shot": "f5",
+"lf": 40.0,
+"f": 2056.0,
+"t": 85.66667,
+"kind": "sinew_strain",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "key 3"
+}
+},
+{
+"shot": "f5",
+"lf": 43.0,
+"f": 2059.0,
+"t": 85.79167,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"dur": 2
+}
+},
+{
+"shot": "f5",
+"lf": 45.0,
+"f": 2061.0,
+"t": 85.875,
+"kind": "bow_lock",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "key 4: full draw, everything locks"
+}
+},
+{
+"shot": "f5",
+"lf": 45.0,
+"f": 2061.0,
+"t": 85.875,
+"kind": "fire_roar",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"dur": 9,
+"rise": 1
+}
+},
+{
+"shot": "f5",
+"lf": 46.0,
+"f": 2062.0,
+"t": 85.91667,
+"kind": "tremble",
+"source": "shot",
+"opts": {
+"dur": 8,
+"size": 0.6
+}
+},
+{
+"shot": "f5",
+"lf": 53.0,
+"f": 2069.0,
+"t": 86.20833,
+"kind": "cut_to_silence",
+"source": "shot",
+"opts": {
+"dur": 1,
+"note": "breath held"
+}
+},
+{
+"shot": "f5",
+"lf": 54.0,
+"f": 2070.0,
+"t": 86.25,
+"kind": "release",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "loose: impact drawing"
+}
+},
+{
+"shot": "f5",
+"lf": 54.0,
+"f": 2070.0,
+"t": 86.25,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.0
+}
+},
+{
+"shot": "f5",
+"lf": 56.0,
+"f": 2072.0,
+"t": 86.33333,
+"kind": "arrow_pass",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "arrow tears past the lens, right to left"
+}
+},
+{
+"shot": "f5",
+"lf": 57.0,
+"f": 2073.0,
+"t": 86.375,
+"kind": "explosion",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "column of fire"
+}
+},
+{
+"shot": "f5",
+"lf": 57.0,
+"f": 2073.0,
+"t": 86.375,
+"kind": "fire_roar",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"dur": 15
+}
+},
+{
+"shot": "f5",
+"lf": 59.0,
+"f": 2075.0,
+"t": 86.45833,
+"kind": "shockwave",
+"source": "shot",
+"opts": {
+"size": 1.0
+}
+},
+{
+"shot": "f5",
+"lf": 60.0,
+"f": 2076.0,
+"t": 86.5,
+"kind": "debris",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"dur": 8
+}
+},
+{
+"shot": "f5",
+"lf": 66.0,
+"f": 2082.0,
+"t": 86.75,
+"kind": "overexpose",
+"source": "shot",
+"opts": {
+"dur": 6,
+"size": 1.0,
+"note": "to white"
+}
+},
+{
+"shot": "h1",
+"lf": 0.0,
+"f": 2088.0,
+"t": 87.0,
+"kind": "ash_air",
+"source": "shot",
+"opts": {
+"note": "white becomes falling ash, 0-14"
+}
+},
+{
+"shot": "h1",
+"lf": 18.0,
+"f": 2106.0,
+"t": 87.75,
+"kind": "cloth_knee",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "his hand takes the knee"
+}
+},
+{
+"shot": "h1",
+"lf": 36.0,
+"f": 2124.0,
+"t": 88.5,
+"kind": "eyes_open",
+"source": "shot",
+"opts": {
+"note": "close: eyes open, iris burning in the sockets"
+}
+},
+{
+"shot": "h1",
+"lf": 38.0,
+"f": 2126.0,
+"t": 88.58333,
+"kind": "cursed_energy",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "blue licks, black edges, begin"
+}
+},
+{
+"shot": "h1",
+"lf": 46.0,
+"f": 2134.0,
+"t": 88.91667,
+"kind": "stand_up",
+"source": "shot",
+"opts": {
+"note": "hand pushes the knee 44-46, back 48, shoulders 50, head 51"
+}
+},
+{
+"shot": "h1",
+"lf": 51.0,
+"f": 2139.0,
+"t": 89.125,
+"kind": "foot_lift",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "cut to the low lens: knee high, red shoe over us"
+}
+},
+{
+"shot": "h1",
+"lf": 54.0,
+"f": 2142.0,
+"t": 89.25,
+"kind": "step_break",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "the shoe lands at the lens; impact frame 54; slabs tilt up 55-59"
+}
+},
+{
+"shot": "h1",
+"lf": 54.0,
+"f": 2142.0,
+"t": 89.25,
+"kind": "cursed_energy",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "black-blue energy explodes backward, holds to 71"
+}
+},
+{
+"shot": "h1",
+"lf": 56.0,
+"f": 2144.0,
+"t": 89.33333,
+"kind": "shock_ring",
+"source": "shot",
+"opts": {
+"size": 0.8
+}
+},
+{
+"shot": "h2",
+"lf": 0.0,
+"f": 2160.0,
+"t": 90.0,
+"kind": "run",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"dur": 9,
+"note": "sprint on broken asphalt: steps at 0, 5"
+}
+},
+{
+"shot": "h2",
+"lf": 0.0,
+"f": 2160.0,
+"t": 90.0,
+"kind": "fire",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"dur": 33,
+"note": "street on fire, passing left to right"
+}
+},
+{
+"shot": "h2",
+"lf": 2.0,
+"f": 2162.0,
+"t": 90.08333,
+"kind": "slash",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "hair-thin cut, behind him"
+}
+},
+{
+"shot": "h2",
+"lf": 5.0,
+"f": 2165.0,
+"t": 90.20833,
+"kind": "slash",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "cut strikes the road"
+}
+},
+{
+"shot": "h2",
+"lf": 9.0,
+"f": 2169.0,
+"t": 90.375,
+"kind": "slide",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"dur": 8,
+"note": "drops and slides, grit and sparks"
+}
+},
+{
+"shot": "h2",
+"lf": 11.0,
+"f": 2171.0,
+"t": 90.45833,
+"kind": "slash",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "THE cut: whole street behind is halved, high thin ring"
+}
+},
+{
+"shot": "h2",
+"lf": 13.0,
+"f": 2173.0,
+"t": 90.54167,
+"kind": "rumble",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"dur": 18,
+"note": "upper storeys slide off along the cut"
+}
+},
+{
+"shot": "h2",
+"lf": 15.0,
+"f": 2175.0,
+"t": 90.625,
+"kind": "slash",
+"source": "shot",
+"opts": {
+"size": 0.5
+}
+},
+{
+"shot": "h2",
+"lf": 18.0,
+"f": 2178.0,
+"t": 90.75,
+"kind": "step",
+"source": "shot",
+"opts": {
+"size": 0.5
+}
+},
+{
+"shot": "h2",
+"lf": 20.0,
+"f": 2180.0,
+"t": 90.83333,
+"kind": "slash",
+"source": "shot",
+"opts": {
+"size": 0.5
+}
+},
+{
+"shot": "h2",
+"lf": 21.0,
+"f": 2181.0,
+"t": 90.875,
+"kind": "plant",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "hand on the slab"
+}
+},
+{
+"shot": "h2",
+"lf": 23.0,
+"f": 2183.0,
+"t": 90.95833,
+"kind": "leap",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "kicks off"
+}
+},
+{
+"shot": "h2",
+"lf": 24.0,
+"f": 2184.0,
+"t": 91.0,
+"kind": "slash",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "cuts the slab he left"
+}
+},
+{
+"shot": "h2",
+"lf": 26.0,
+"f": 2186.0,
+"t": 91.08333,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"dur": 7,
+"note": "airborne twist, cloth"
+}
+},
+{
+"shot": "h2",
+"lf": 30.0,
+"f": 2190.0,
+"t": 91.25,
+"kind": "crash",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "cut storeys hit the street"
+}
+},
+{
+"shot": "h2",
+"lf": 33.0,
+"f": 2193.0,
+"t": 91.375,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"note": "layout 1, over Sukuna's shoulder"
+}
+},
+{
+"shot": "h2",
+"lf": 34.0,
+"f": 2194.0,
+"t": 91.41667,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "fist"
+}
+},
+{
+"shot": "h2",
+"lf": 36.0,
+"f": 2196.0,
+"t": 91.5,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "blow 1 on his forearm; 2 f hit-stop, shock ring, black sparks"
+}
+},
+{
+"shot": "h2",
+"lf": 39.0,
+"f": 2199.0,
+"t": 91.625,
+"kind": "cloth",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "kimono sleeve whips"
+}
+},
+{
+"shot": "h2",
+"lf": 42.0,
+"f": 2202.0,
+"t": 91.75,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"note": "layout 2, ground level"
+}
+},
+{
+"shot": "h2",
+"lf": 43.0,
+"f": 2203.0,
+"t": 91.79167,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "roundhouse"
+}
+},
+{
+"shot": "h2",
+"lf": 45.0,
+"f": 2205.0,
+"t": 91.875,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "blow 2: kick on crossed arms; ground bursts"
+}
+},
+{
+"shot": "h2",
+"lf": 47.0,
+"f": 2207.0,
+"t": 91.95833,
+"kind": "skid",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"dur": 4
+}
+},
+{
+"shot": "h2",
+"lf": 51.0,
+"f": 2211.0,
+"t": 92.125,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"note": "layout 3, from above"
+}
+},
+{
+"shot": "h2",
+"lf": 52.0,
+"f": 2212.0,
+"t": 92.16667,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.8
+}
+},
+{
+"shot": "h2",
+"lf": 54.0,
+"f": 2214.0,
+"t": 92.25,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.1,
+"note": "blow 3: backfist against palm, road cracks in a ring"
+}
+},
+{
+"shot": "h2",
+"lf": 60.0,
+"f": 2220.0,
+"t": 92.5,
+"kind": "cut",
+"source": "shot",
+"opts": {
+"note": "layout 4, tight side"
+}
+},
+{
+"shot": "h2",
+"lf": 61.0,
+"f": 2221.0,
+"t": 92.54167,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.9
+}
+},
+{
+"shot": "h2",
+"lf": 63.0,
+"f": 2223.0,
+"t": 92.625,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.2,
+"note": "blow 4: both land; hit-stop, black sparks crawl"
+}
+},
+{
+"shot": "h2",
+"lf": 66.0,
+"f": 2226.0,
+"t": 92.75,
+"kind": "sparks",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"dur": 6,
+"note": "black lightning begins to crackle, into h3"
+}
+},
+{
+"shot": "h3",
+"lf": 0.0,
+"f": 2232.0,
+"t": 93.0,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 0.85,
+"note": "black flash 1, left straight on the guard"
+}
+},
+{
+"shot": "h3",
+"lf": 1.0,
+"f": 2233.0,
+"t": 93.04167,
+"kind": "bolt",
+"source": "shot",
+"opts": {}
+},
+{
+"shot": "h3",
+"lf": 3.0,
+"f": 2235.0,
+"t": 93.125,
+"kind": "bolt",
+"source": "shot",
+"opts": {
+"size": 0.6
+}
+},
+{
+"shot": "h3",
+"lf": 7.0,
+"f": 2239.0,
+"t": 93.29167,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"note": "whip to the second"
+}
+},
+{
+"shot": "h3",
+"lf": 9.0,
+"f": 2241.0,
+"t": 93.375,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "black flash 2, right hook in the ribs; picture goes red/black/white"
+}
+},
+{
+"shot": "h3",
+"lf": 10.0,
+"f": 2242.0,
+"t": 93.41667,
+"kind": "bolt",
+"source": "shot",
+"opts": {}
+},
+{
+"shot": "h3",
+"lf": 12.0,
+"f": 2244.0,
+"t": 93.5,
+"kind": "bolt",
+"source": "shot",
+"opts": {
+"size": 0.6
+}
+},
+{
+"shot": "h3",
+"lf": 16.0,
+"f": 2248.0,
+"t": 93.66667,
+"kind": "whoosh",
+"source": "shot",
+"opts": {}
+},
+{
+"shot": "h3",
+"lf": 18.0,
+"f": 2250.0,
+"t": 93.75,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 0.95,
+"note": "black flash 3, uppercut; black on white; his head snaps back"
+}
+},
+{
+"shot": "h3",
+"lf": 19.0,
+"f": 2251.0,
+"t": 93.79167,
+"kind": "bolt",
+"source": "shot",
+"opts": {}
+},
+{
+"shot": "h3",
+"lf": 20.0,
+"f": 2252.0,
+"t": 93.83333,
+"kind": "crack",
+"source": "shot",
+"opts": {
+"note": "the smile breaks"
+}
+},
+{
+"shot": "h3",
+"lf": 25.0,
+"f": 2257.0,
+"t": 94.04167,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"note": "one fist drawn back"
+}
+},
+{
+"shot": "h3",
+"lf": 27.0,
+"f": 2259.0,
+"t": 94.125,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "black flash 4, one fist into the lens from the right, he folds at the waist round it; black, red, white"
+}
+},
+{
+"shot": "h3",
+"lf": 28.0,
+"f": 2260.0,
+"t": 94.16667,
+"kind": "bolt",
+"source": "shot",
+"opts": {}
+},
+{
+"shot": "h3",
+"lf": 30.0,
+"f": 2262.0,
+"t": 94.25,
+"kind": "bolt",
+"source": "shot",
+"opts": {}
+},
+{
+"shot": "h3",
+"lf": 33.0,
+"f": 2265.0,
+"t": 94.375,
+"kind": "bolt",
+"source": "shot",
+"opts": {
+"size": 0.6
+}
+},
+{
+"shot": "h3",
+"lf": 36.0,
+"f": 2268.0,
+"t": 94.5,
+"kind": "silence",
+"source": "shot",
+"opts": {
+"dur": 36,
+"note": "slow: lightning relaxes into flowers"
+}
+},
+{
+"shot": "h3",
+"lf": 38.0,
+"f": 2270.0,
+"t": 94.58333,
+"kind": "bloom",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "first wave of flowers opens"
+}
+},
+{
+"shot": "h3",
+"lf": 42.0,
+"f": 2274.0,
+"t": 94.75,
+"kind": "bloom",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"note": "hero lily rises from the heart toward the lens"
+}
+},
+{
+"shot": "h3",
+"lf": 52.0,
+"f": 2284.0,
+"t": 95.16667,
+"kind": "bloom",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"note": "second wave runs out through the field"
+}
+},
+{
+"shot": "h3",
+"lf": 60.0,
+"f": 2292.0,
+"t": 95.5,
+"kind": "bloom",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "third wave; the hero lily is wide open"
+}
+},
+{
+"shot": "h3",
+"lf": 64.0,
+"f": 2296.0,
+"t": 95.66667,
+"kind": "petals",
+"source": "shot",
+"opts": {
+"note": "petals sweep past the lens"
+}
+},
+{
+"shot": "h3",
+"lf": 71.0,
+"f": 2303.0,
+"t": 95.95833,
+"kind": "cut_black",
+"source": "shot",
+"opts": {
+"note": "petals shut the lens: black"
+}
+},
+{
+"shot": "h4",
+"lf": 0.0,
+"f": 2304.0,
+"t": 96.0,
+"kind": "wind",
+"source": "shot",
+"opts": {
+"dur": 36,
+"note": "ash wind, city holding its breath"
+}
+},
+{
+"shot": "h4",
+"lf": 7.0,
+"f": 2311.0,
+"t": 96.29167,
+"kind": "jaw",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "Yuji sets his jaw, brow drops"
+}
+},
+{
+"shot": "h4",
+"lf": 9.0,
+"f": 2313.0,
+"t": 96.375,
+"kind": "flare",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "eyes flare"
+}
+},
+{
+"shot": "h4",
+"lf": 11.0,
+"f": 2315.0,
+"t": 96.45833,
+"kind": "tear",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "one tear torn backward"
+}
+},
+{
+"shot": "h4",
+"lf": 18.0,
+"f": 2322.0,
+"t": 96.75,
+"kind": "laugh",
+"source": "shot",
+"opts": {
+"dur": 9,
+"note": "Sukuna laughs, cut short at 27"
+}
+},
+{
+"shot": "h4",
+"lf": 27.0,
+"f": 2331.0,
+"t": 97.125,
+"kind": "stop",
+"source": "shot",
+"opts": {
+"note": "the laugh fails"
+}
+},
+{
+"shot": "h4",
+"lf": 32.0,
+"f": 2336.0,
+"t": 97.33333,
+"kind": "eye",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "near eye wide, silence"
+}
+},
+{
+"shot": "h4",
+"lf": 36.0,
+"f": 2340.0,
+"t": 97.5,
+"kind": "fire",
+"source": "shot",
+"opts": {
+"dur": 9,
+"note": "fire roar, both wind away"
+}
+},
+{
+"shot": "h4",
+"lf": 38.0,
+"f": 2342.0,
+"t": 97.58333,
+"kind": "cloth",
+"source": "shot",
+"opts": {
+"note": "bodies coil, cloth cracks"
+}
+},
+{
+"shot": "h4",
+"lf": 42.0,
+"f": 2346.0,
+"t": 97.75,
+"kind": "creak",
+"source": "shot",
+"opts": {
+"note": "held at full stretch; stones lift"
+}
+},
+{
+"shot": "h4",
+"lf": 45.0,
+"f": 2349.0,
+"t": 97.875,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "thrust begins"
+}
+},
+{
+"shot": "h4",
+"lf": 45.0,
+"f": 2349.0,
+"t": 97.875,
+"kind": "riser",
+"source": "shot",
+"opts": {
+"dur": 9
+}
+},
+{
+"shot": "h4",
+"lf": 47.0,
+"f": 2351.0,
+"t": 97.95833,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.7
+}
+},
+{
+"shot": "h4",
+"lf": 49.0,
+"f": 2353.0,
+"t": 98.04167,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.8
+}
+},
+{
+"shot": "h4",
+"lf": 51.0,
+"f": 2355.0,
+"t": 98.125,
+"kind": "whoosh",
+"source": "shot",
+"opts": {
+"size": 0.9
+}
+},
+{
+"shot": "h4",
+"lf": 51.0,
+"f": 2355.0,
+"t": 98.125,
+"kind": "spark",
+"source": "shot",
+"opts": {
+"note": "black hairline between the knuckles"
+}
+},
+{
+"shot": "h4",
+"lf": 53.0,
+"f": 2357.0,
+"t": 98.20833,
+"kind": "touch",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "knuckles touch; silence"
+}
+},
+{
+"shot": "h4",
+"lf": 54.0,
+"f": 2358.0,
+"t": 98.25,
+"kind": "impact",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "contact drawing on pure white, black star"
+}
+},
+{
+"shot": "h4",
+"lf": 55.0,
+"f": 2359.0,
+"t": 98.29167,
+"kind": "boom",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "jolt, ripple runs up both arms"
+}
+},
+{
+"shot": "h4",
+"lf": 56.0,
+"f": 2360.0,
+"t": 98.33333,
+"kind": "boom",
+"source": "shot",
+"opts": {
+"size": 0.7
+}
+},
+{
+"shot": "h4",
+"lf": 57.0,
+"f": 2361.0,
+"t": 98.375,
+"kind": "glasscrack",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "cracks race out from the touch"
+}
+},
+{
+"shot": "h4",
+"lf": 58.0,
+"f": 2362.0,
+"t": 98.41667,
+"kind": "glasscrack",
+"source": "shot",
+"opts": {
+"size": 0.8
+}
+},
+{
+"shot": "h4",
+"lf": 59.0,
+"f": 2363.0,
+"t": 98.45833,
+"kind": "shatter",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"note": "centre panes fly at the lens"
+}
+},
+{
+"shot": "h4",
+"lf": 61.0,
+"f": 2365.0,
+"t": 98.54167,
+"kind": "shatter",
+"source": "shot",
+"opts": {
+"size": 0.8
+}
+},
+{
+"shot": "h4",
+"lf": 62.0,
+"f": 2366.0,
+"t": 98.58333,
+"kind": "face",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "pale face seen through the hole"
+}
+},
+{
+"shot": "h4",
+"lf": 63.0,
+"f": 2367.0,
+"t": 98.625,
+"kind": "shatter",
+"source": "shot",
+"opts": {
+"size": 0.7
+}
+},
+{
+"shot": "h4",
+"lf": 63.0,
+"f": 2367.0,
+"t": 98.625,
+"kind": "petals",
+"source": "shot",
+"opts": {
+"dur": 8,
+"note": "marks peel off like petals, wind to the left"
+}
+},
+{
+"shot": "h4",
+"lf": 65.0,
+"f": 2369.0,
+"t": 98.70833,
+"kind": "shatter",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "outer panes tip over"
+}
+},
+{
+"shot": "h4",
+"lf": 68.0,
+"f": 2372.0,
+"t": 98.83333,
+"kind": "shards",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"note": "last pieces, glass tinkle"
+}
+},
+{
+"shot": "h4",
+"lf": 71.0,
+"f": 2375.0,
+"t": 98.95833,
+"kind": "white",
+"source": "shot",
+"opts": {
+"note": "pure white, ring out"
+}
+},
+{
+"shot": "g1",
+"lf": 0.0,
+"f": 2376.0,
+"t": 99.0,
+"kind": "ambience",
+"source": "shot",
+"opts": {
+"note": "winter dawn after everything: almost nothing. Snow hush, one far metal creak"
+}
+},
+{
+"shot": "g1",
+"lf": 6.0,
+"f": 2382.0,
+"t": 99.25,
+"kind": "wind",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "one slow breath of wind through broken floors, until 40"
+}
+},
+{
+"shot": "g1",
+"lf": 6.0,
+"f": 2382.0,
+"t": 99.25,
+"kind": "breath",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "his breath, shaky, visible cloud, also 27, 52"
+}
+},
+{
+"shot": "g1",
+"lf": 14.0,
+"f": 2390.0,
+"t": 99.58333,
+"kind": "cloth",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "torn red strip flutters, light, through 72"
+}
+},
+{
+"shot": "g1",
+"lf": 21.0,
+"f": 2397.0,
+"t": 99.875,
+"kind": "step",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "foot into deep snow, dry crunch"
+}
+},
+{
+"shot": "g1",
+"lf": 26.0,
+"f": 2402.0,
+"t": 100.08333,
+"kind": "creak",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "hanging signal sways, rusty"
+}
+},
+{
+"shot": "g1",
+"lf": 35.0,
+"f": 2411.0,
+"t": 100.45833,
+"kind": "step",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"note": "second step, then stillness"
+}
+},
+{
+"shot": "g1",
+"lf": 36.0,
+"f": 2412.0,
+"t": 100.5,
+"kind": "wind",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "gust crosses the frame 34-50, snow hisses, cloth snaps"
+}
+},
+{
+"shot": "g1",
+"lf": 45.0,
+"f": 2421.0,
+"t": 100.875,
+"kind": "cloth",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "head lifts; snow slides off a shoulder"
+}
+},
+{
+"shot": "g1",
+"lf": 45.0,
+"f": 2421.0,
+"t": 100.875,
+"kind": "light",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"note": "first sun slides down one broken facade: one high glassy tone swelling to 72"
+}
+},
+{
+"shot": "g2",
+"lf": 0.0,
+"f": 2448.0,
+"t": 102.0,
+"kind": "ambience",
+"source": "shot",
+"opts": {
+"note": "snow hush, very quiet, far wind"
+}
+},
+{
+"shot": "g2",
+"lf": 8.0,
+"f": 2456.0,
+"t": 102.33333,
+"kind": "breath_out",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"dur": 14
+}
+},
+{
+"shot": "g2",
+"lf": 22.0,
+"f": 2470.0,
+"t": 102.91667,
+"kind": "snow_touch",
+"source": "shot",
+"opts": {
+"size": 0.25,
+"note": "flake lands on skin, tiny tick"
+}
+},
+{
+"shot": "g2",
+"lf": 27.0,
+"f": 2475.0,
+"t": 103.125,
+"kind": "melt",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "flake becomes a drop"
+}
+},
+{
+"shot": "g2",
+"lf": 27.0,
+"f": 2475.0,
+"t": 103.125,
+"kind": "step_snow",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "Megumi walks in"
+}
+},
+{
+"shot": "g2",
+"lf": 31.0,
+"f": 2479.0,
+"t": 103.29167,
+"kind": "step_snow",
+"source": "shot",
+"opts": {
+"size": 0.45,
+"note": "second step, foot into snow"
+}
+},
+{
+"shot": "g2",
+"lf": 33.0,
+"f": 2481.0,
+"t": 103.375,
+"kind": "cloth",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "arm comes in from the left"
+}
+},
+{
+"shot": "g2",
+"lf": 36.0,
+"f": 2484.0,
+"t": 103.5,
+"kind": "hand_grab",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"note": "Megumi takes the wrist, skin and cloth"
+}
+},
+{
+"shot": "g2",
+"lf": 36.0,
+"f": 2484.0,
+"t": 103.5,
+"kind": "step_snow",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "Nobara walks in"
+}
+},
+{
+"shot": "g2",
+"lf": 37.0,
+"f": 2485.0,
+"t": 103.54167,
+"kind": "snow_fall_off",
+"source": "shot",
+"opts": {
+"size": 0.3
+}
+},
+{
+"shot": "g2",
+"lf": 40.0,
+"f": 2488.0,
+"t": 103.66667,
+"kind": "step_snow",
+"source": "shot",
+"opts": {
+"size": 0.4
+}
+},
+{
+"shot": "g2",
+"lf": 42.0,
+"f": 2490.0,
+"t": 103.75,
+"kind": "cloth",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "arm from the right"
+}
+},
+{
+"shot": "g2",
+"lf": 45.0,
+"f": 2493.0,
+"t": 103.875,
+"kind": "hand_grab",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"note": "Nobara"
+}
+},
+{
+"shot": "g2",
+"lf": 46.0,
+"f": 2494.0,
+"t": 103.91667,
+"kind": "snow_fall_off",
+"source": "shot",
+"opts": {
+"size": 0.3
+}
+},
+{
+"shot": "g2",
+"lf": 56.0,
+"f": 2504.0,
+"t": 104.33333,
+"kind": "camera_tilt",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"dur": 6,
+"note": "fast, up along the three arms, cloth and air"
+}
+},
+{
+"shot": "g2",
+"lf": 62.0,
+"f": 2510.0,
+"t": 104.58333,
+"kind": "camera_settle",
+"source": "shot",
+"opts": {
+"size": 0.2
+}
+},
+{
+"shot": "g2",
+"lf": 72.0,
+"f": 2520.0,
+"t": 105.0,
+"kind": "sun",
+"source": "shot",
+"opts": {
+"size": 0.8,
+"dur": 24,
+"note": "light comes in from behind, right"
+}
+},
+{
+"shot": "g2",
+"lf": 78.0,
+"f": 2526.0,
+"t": 105.25,
+"kind": "beat",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "Nobara looks at Yuji"
+}
+},
+{
+"shot": "g2",
+"lf": 80.0,
+"f": 2528.0,
+"t": 105.33333,
+"kind": "breath_out",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"dur": 10,
+"note": "Nobara"
+}
+},
+{
+"shot": "g2",
+"lf": 87.0,
+"f": 2535.0,
+"t": 105.625,
+"kind": "beat",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "Megumi looks down and smiles"
+}
+},
+{
+"shot": "g2",
+"lf": 89.0,
+"f": 2537.0,
+"t": 105.70833,
+"kind": "breath_out",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"dur": 10,
+"note": "Megumi, through the nose"
+}
+},
+{
+"shot": "g2",
+"lf": 96.0,
+"f": 2544.0,
+"t": 106.0,
+"kind": "beat",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"note": "Yuji closes his eyes on the sun"
+}
+},
+{
+"shot": "g2",
+"lf": 98.0,
+"f": 2546.0,
+"t": 106.08333,
+"kind": "breath_out",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"dur": 10,
+"note": "Yuji, long"
+}
+},
+{
+"shot": "g3",
+"lf": 0.0,
+"f": 2556.0,
+"t": 106.5,
+"kind": "wind_bed",
+"source": "shot",
+"opts": {
+"dur": 72,
+"size": 0.35,
+"note": "evening hill air, warm; a distant bell at the gate would fit on 0"
+}
+},
+{
+"shot": "g3",
+"lf": 0.0,
+"f": 2556.0,
+"t": 106.5,
+"kind": "gust",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"dur": 30,
+"pan": [
+-1,
+1
+],
+"note": "grass wave on the downbeat, as in b1"
+}
+},
+{
+"shot": "g3",
+"lf": 0.0,
+"f": 2556.0,
+"t": 106.5,
+"kind": "snore",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"dur": 18,
+"pan": 0.2,
+"note": "Gojo"
+}
+},
+{
+"shot": "g3",
+"lf": 0.0,
+"f": 2556.0,
+"t": 106.5,
+"kind": "butterfly_flutter",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"dur": 62,
+"pan": [
+0.1,
+0.1
+]
+}
+},
+{
+"shot": "g3",
+"lf": 8.0,
+"f": 2564.0,
+"t": 106.83333,
+"kind": "breaths",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"dur": 64,
+"pan": [
+0,
+0.2
+],
+"note": "seven sleepers, deep, all out of phase, fade in as the frame widens"
+}
+},
+{
+"shot": "g3",
+"lf": 17.0,
+"f": 2573.0,
+"t": 107.20833,
+"kind": "ear_flick",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"pan": 0.5,
+"note": "Panda, two quick flicks 17 and 19"
+}
+},
+{
+"shot": "g3",
+"lf": 18.0,
+"f": 2574.0,
+"t": 107.25,
+"kind": "gust",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"dur": 30,
+"pan": [
+-1,
+1
+]
+}
+},
+{
+"shot": "g3",
+"lf": 22.0,
+"f": 2578.0,
+"t": 107.41667,
+"kind": "foot_kick",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": 0.35,
+"note": "Yuji, dreaming; cloth and grass, 22 and 24"
+}
+},
+{
+"shot": "g3",
+"lf": 24.0,
+"f": 2580.0,
+"t": 107.5,
+"kind": "arm_swing",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": 0.5,
+"note": "Nobara's arm comes up"
+}
+},
+{
+"shot": "g3",
+"lf": 27.0,
+"f": 2583.0,
+"t": 107.625,
+"kind": "slap",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"pan": 0.45,
+"note": "her hand flops onto Megumi's face: soft comic smack"
+}
+},
+{
+"shot": "g3",
+"lf": 27.0,
+"f": 2583.0,
+"t": 107.625,
+"kind": "petal_land",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"pan": -0.2,
+"note": "a petal on the nose"
+}
+},
+{
+"shot": "g3",
+"lf": 29.0,
+"f": 2585.0,
+"t": 107.70833,
+"kind": "grumble",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"dur": 8,
+"pan": 0.45,
+"note": "Megumi's brow, through his nose"
+}
+},
+{
+"shot": "g3",
+"lf": 30.0,
+"f": 2586.0,
+"t": 107.75,
+"kind": "sukuna_droop",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"pan": 0.2,
+"note": "eyelids"
+}
+},
+{
+"shot": "g3",
+"lf": 31.0,
+"f": 2587.0,
+"t": 107.79167,
+"kind": "scratch",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"pan": 0.45,
+"note": "Todo, belly"
+}
+},
+{
+"shot": "g3",
+"lf": 33.0,
+"f": 2589.0,
+"t": 107.875,
+"kind": "lip_smack",
+"source": "shot",
+"opts": {
+"size": 0.25,
+"pan": 0.4,
+"note": "Nobara"
+}
+},
+{
+"shot": "g3",
+"lf": 33.0,
+"f": 2589.0,
+"t": 107.875,
+"kind": "scratch",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"pan": 0.45,
+"note": "Todo, belly"
+}
+},
+{
+"shot": "g3",
+"lf": 34.0,
+"f": 2590.0,
+"t": 107.91667,
+"kind": "paper",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": 0.55,
+"note": "Nanami lifts the page"
+}
+},
+{
+"shot": "g3",
+"lf": 35.0,
+"f": 2591.0,
+"t": 107.95833,
+"kind": "scratch",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"pan": 0.45,
+"note": "Todo, belly"
+}
+},
+{
+"shot": "g3",
+"lf": 36.0,
+"f": 2592.0,
+"t": 108.0,
+"kind": "gust",
+"source": "shot",
+"opts": {
+"size": 1.0,
+"dur": 30,
+"pan": [
+-1,
+1
+]
+}
+},
+{
+"shot": "g3",
+"lf": 36.0,
+"f": 2592.0,
+"t": 108.0,
+"kind": "page_turn",
+"source": "shot",
+"opts": {
+"size": 0.6,
+"dur": 8,
+"pan": 0.55,
+"note": "page comes over, lands 44"
+}
+},
+{
+"shot": "g3",
+"lf": 37.0,
+"f": 2593.0,
+"t": 108.04167,
+"kind": "scratch",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"pan": 0.45,
+"note": "Todo, belly"
+}
+},
+{
+"shot": "g3",
+"lf": 39.0,
+"f": 2595.0,
+"t": 108.125,
+"kind": "sukuna_jerk",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": 0.2,
+"note": "head dips and snaps back"
+}
+},
+{
+"shot": "g3",
+"lf": 40.0,
+"f": 2596.0,
+"t": 108.16667,
+"kind": "ear_flick",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"pan": 0.15,
+"note": "40 and 42"
+}
+},
+{
+"shot": "g3",
+"lf": 45.0,
+"f": 2601.0,
+"t": 108.375,
+"kind": "snort",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": -0.35,
+"note": "Gojo: puff lifts the petal, it settles again at 51"
+}
+},
+{
+"shot": "g3",
+"lf": 45.0,
+"f": 2601.0,
+"t": 108.375,
+"kind": "paper_lower",
+"source": "shot",
+"opts": {
+"size": 0.4,
+"dur": 6,
+"pan": 0.5,
+"note": "he lowers the paper and looks at them"
+}
+},
+{
+"shot": "g3",
+"lf": 50.0,
+"f": 2606.0,
+"t": 108.58333,
+"kind": "foot_kick",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": 0.15,
+"note": "Yuji again, 50 and 52"
+}
+},
+{
+"shot": "g3",
+"lf": 54.0,
+"f": 2610.0,
+"t": 108.75,
+"kind": "gust",
+"source": "shot",
+"opts": {
+"size": 0.7,
+"dur": 18,
+"pan": [
+-1,
+0.4
+]
+}
+},
+{
+"shot": "g3",
+"lf": 54.0,
+"f": 2610.0,
+"t": 108.75,
+"kind": "breath_out",
+"source": "shot",
+"opts": {
+"size": 0.25,
+"pan": 0.5,
+"note": "Nanami, almost a laugh"
+}
+},
+{
+"shot": "g3",
+"lf": 54.0,
+"f": 2610.0,
+"t": 108.75,
+"kind": "sukuna_nod",
+"source": "shot",
+"opts": {
+"size": 0.5,
+"pan": 0.2,
+"note": "nods off, tiny thump"
+}
+},
+{
+"shot": "g3",
+"lf": 58.0,
+"f": 2614.0,
+"t": 108.91667,
+"kind": "grumble",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"pan": 0.4,
+"note": "Megumi"
+}
+},
+{
+"shot": "g3",
+"lf": 60.0,
+"f": 2616.0,
+"t": 109.0,
+"kind": "scratch",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"pan": 0.45,
+"note": "Todo, belly"
+}
+},
+{
+"shot": "g3",
+"lf": 62.0,
+"f": 2618.0,
+"t": 109.08333,
+"kind": "scratch",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"pan": 0.45,
+"note": "Todo, belly"
+}
+},
+{
+"shot": "g3",
+"lf": 63.0,
+"f": 2619.0,
+"t": 109.125,
+"kind": "butterfly_land",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": 0.2,
+"note": "settles on his hair, almost a chime"
+}
+},
+{
+"shot": "g3",
+"lf": 64.0,
+"f": 2620.0,
+"t": 109.16667,
+"kind": "scratch",
+"source": "shot",
+"opts": {
+"size": 0.35,
+"pan": 0.45,
+"note": "Todo, belly"
+}
+},
+{
+"shot": "g3",
+"lf": 65.0,
+"f": 2621.0,
+"t": 109.20833,
+"kind": "ear_flick",
+"source": "shot",
+"opts": {
+"size": 0.15,
+"pan": 0.2
+}
+},
+{
+"shot": "g4",
+"lf": 0.0,
+"f": 2628.0,
+"t": 109.5,
+"kind": "washi_room",
+"source": "shot",
+"opts": {
+"note": "quiet morning: paper, far birds, the held chord"
+}
+},
+{
+"shot": "g4",
+"lf": 4.0,
+"f": 2632.0,
+"t": 109.66667,
+"kind": "birds",
+"source": "shot",
+"opts": {
+"size": 0.2,
+"note": "very far"
+}
+},
+{
+"shot": "g4",
+"lf": 21.0,
+"f": 2649.0,
+"t": 110.375,
+"kind": "ink_run",
+"source": "shot",
+"opts": {
+"dur": 26,
+"size": 0.5,
+"note": "the left half loosens and runs down"
+}
+},
+{
+"shot": "g4",
+"lf": 27.0,
+"f": 2655.0,
+"t": 110.625,
+"kind": "ink_drip",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": -0.4
+}
+},
+{
+"shot": "g4",
+"lf": 34.0,
+"f": 2662.0,
+"t": 110.91667,
+"kind": "ink_drip",
+"source": "shot",
+"opts": {
+"size": 0.22,
+"pan": -0.3
+}
+},
+{
+"shot": "g4",
+"lf": 39.0,
+"f": 2667.0,
+"t": 111.125,
+"kind": "brush_write",
+"source": "shot",
+"opts": {
+"stroke": 1,
+"dur": 4,
+"pan": -0.35,
+"note": "dot"
+}
+},
+{
+"shot": "g4",
+"lf": 44.0,
+"f": 2672.0,
+"t": 111.33333,
+"kind": "brush_write",
+"source": "shot",
+"opts": {
+"stroke": 2,
+"dur": 6,
+"pan": -0.3,
+"note": "across, then the long fall to the left"
+}
+},
+{
+"shot": "g4",
+"lf": 52.0,
+"f": 2680.0,
+"t": 111.66667,
+"kind": "brush_write",
+"source": "shot",
+"opts": {
+"stroke": 3,
+"dur": 5,
+"pan": -0.3,
+"note": "down"
+}
+},
+{
+"shot": "g4",
+"lf": 58.0,
+"f": 2686.0,
+"t": 111.91667,
+"kind": "brush_write",
+"source": "shot",
+"opts": {
+"stroke": 4,
+"dur": 3,
+"pan": -0.2,
+"note": "last dot"
+}
+},
+{
+"shot": "g4",
+"lf": 60.0,
+"f": 2688.0,
+"t": 112.0,
+"kind": "pencil_letters",
+"source": "shot",
+"opts": {
+"dur": 16,
+"pan": 0.0,
+"note": "two small lines, pen, done at 76"
+}
+},
+{
+"shot": "g4",
+"lf": 72.0,
+"f": 2700.0,
+"t": 112.5,
+"kind": "seal_stamp",
+"source": "shot",
+"opts": {
+"size": 0.9,
+"pan": 0.4,
+"note": "pressed with a squash, paper dips; lifted at 76"
+}
+},
+{
+"shot": "g4",
+"lf": 90.0,
+"f": 2718.0,
+"t": 113.25,
+"kind": "petal_land",
+"source": "shot",
+"opts": {
+"size": 0.3,
+"pan": 0.5,
+"note": "one petal settles by the seal"
+}
+},
+{
+"shot": "g4",
+"lf": 100.0,
+"f": 2728.0,
+"t": 113.66667,
+"kind": "fade_white",
+"source": "shot",
+"opts": {
+"dur": 8,
+"note": "finished picture held 76-100, then slow fade to warm white, full at 107"
+}
+}
+]
+}

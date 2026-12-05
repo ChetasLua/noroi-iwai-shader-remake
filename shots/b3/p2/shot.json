@@ -1,0 +1,8 @@
+{"image": "ref/gen/b3b.png", "frames": 9,
+ "layers": [
+  {"name": "bg", "k": 8, "eps": 0.5, "min_area": 2, "merge": 6, "inpaint": true},
+  {"name": "mbody", "mask": "masks/mbody.png", "k": 16, "eps": 0.5, "min_area": 2, "merge": 6, "under": {"mhead": 30}},
+  {"name": "mhead", "mask": "masks/mhead.png", "k": 16, "eps": 0.4, "min_area": 1.5, "merge": 6, "dist": true},
+  {"name": "nbody", "mask": "masks/nbody.png", "k": 16, "eps": 0.5, "min_area": 2, "merge": 6, "under": {"nhead": 30}},
+  {"name": "nhead", "mask": "masks/nhead.png", "k": 16, "eps": 0.4, "min_area": 1.5, "merge": 6, "dist": true}
+ ]}

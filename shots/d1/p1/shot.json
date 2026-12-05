@@ -1,0 +1,10 @@
+{"image": "shots/d1/p1/src2x.png", "frames": 27,
+ "layers": [
+  {"name": "bg", "k": 16, "eps": 0.8, "min_area": 6, "merge": 6, "inpaint": true},
+  {"name": "pool", "mask": "masks/pool2.png", "k": 2, "eps": 0.6, "min_area": 8, "merge": 6, "dist": true},
+  {"name": "legs", "mask": "masks/m_legs.png", "k": 30, "eps": 0.5, "min_area": 3, "merge": 4, "palette": "meg", "under": {"body": 44, "tail": 44}},
+  {"name": "head", "mask": "masks/m_head.png", "k": 22, "eps": 0.4, "min_area": 1.5, "merge": 3, "under": {"body": 30}},
+  {"name": "body", "mask": "masks/m_body.png", "k": 30, "eps": 0.5, "min_area": 3, "merge": 4, "palette": "meg", "under": {"tail": 50, "arms": 30}, "dist": true},
+  {"name": "tail", "mask": "masks/m_tail.png", "k": 30, "eps": 0.5, "min_area": 3, "merge": 4, "palette": "meg"},
+  {"name": "arms", "mask": "masks/m_arms.png", "k": 30, "eps": 0.4, "min_area": 1.5, "merge": 4, "palette": "meg"}
+ ]}

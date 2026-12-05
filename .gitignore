@@ -1,0 +1,14 @@
+frames/
+frames_*/
+qa/
+dist/
+*.mp4
+__pycache__/
+.DS_Store
+**/build/shot.html
+**/build/*.bundled.glsl
+**/build/data.f32
+**/build/preview.jpg
+song/out/
+song/song.wav
+song/cache/

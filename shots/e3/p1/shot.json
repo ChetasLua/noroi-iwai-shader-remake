@@ -1,0 +1,1 @@
+{"image": "shots/e3/p1/key.png", "frames": 36, "layers": [{"name": "bg", "k": 22, "eps": 0.6, "min_area": 3, "merge": 6, "inpaint": true}, {"name": "man", "mask": "masks/man.png", "k": 14, "eps": 0.35, "min_area": 1.5, "merge": 9, "outline": 0}, {"name": "face", "mask": "masks/face.png", "k": 16, "eps": 0.25, "min_area": 1.0, "merge": 7.5, "outline": 0}]}

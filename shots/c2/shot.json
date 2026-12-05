@@ -1,0 +1,54 @@
+{
+ "image": "ref/gen/c2.png",
+ "frames": 72,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 72,
+   "eps": 0.5,
+   "min_area": 2,
+   "merge": 3.5,
+   "inpaint": true
+  },
+  {
+   "name": "body",
+   "mask": "masks/body.png",
+   "k": 24,
+   "eps": 0.5,
+   "min_area": 2,
+   "merge": 6,
+   "under": {
+    "head": 40
+   },
+   "palette": "cloth"
+  },
+  {
+   "name": "head",
+   "mask": "masks/head.png",
+   "k": 24,
+   "eps": 0.3,
+   "min_area": 1,
+   "merge": 6,
+   "under": {
+    "rim": 40
+   }
+  },
+  {
+   "name": "rim",
+   "mask": "masks/rim.png",
+   "k": 24,
+   "eps": 0.5,
+   "min_area": 2,
+   "merge": 6,
+   "palette": "cloth"
+  },
+  {
+   "name": "hand",
+   "mask": "masks/hand.png",
+   "k": 14,
+   "eps": 0.5,
+   "min_area": 2,
+   "merge": 5
+  }
+ ]
+}

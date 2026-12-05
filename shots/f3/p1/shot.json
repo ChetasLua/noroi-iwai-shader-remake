@@ -1,0 +1,5 @@
+{"image": "ref/gen/f3a.png", "frames": 45,
+ "layers": [
+  {"name": "bg", "k": 20, "eps": 0.5, "min_area": 2, "merge": 6, "inpaint": true},
+  {"name": "dust", "mask": "masks/dust.png", "k": 8, "eps": 0.5, "min_area": 2, "merge": 5}
+ ]}

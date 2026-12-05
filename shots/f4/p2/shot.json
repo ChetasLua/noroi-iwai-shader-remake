@@ -1,0 +1,92 @@
+{
+ "image": "ref/gen/f4c.png",
+ "frames": 18,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 14,
+   "eps": 0.5,
+   "min_area": 2,
+   "merge": 5,
+   "inpaint": true
+  },
+  {
+   "name": "s_hand",
+   "mask": "masks/s_hand.png",
+   "k": 24,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 5,
+   "palette": "su",
+   "under": {
+    "s_body": 80
+   },
+   "dist": true
+  },
+  {
+   "name": "s_head",
+   "mask": "masks/s_head.png",
+   "k": 24,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 5,
+   "palette": "su",
+   "under": {
+    "s_body": 50
+   }
+  },
+  {
+   "name": "s_body",
+   "mask": "masks/s_body.png",
+   "k": 24,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 5,
+   "palette": "su",
+   "dist": true
+  },
+  {
+   "name": "m_arm",
+   "mask": "masks/m_arm.png",
+   "k": 24,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 5,
+   "palette": "ma",
+   "under": {
+    "m_body": 60,
+    "m_head": 40
+   }
+  },
+  {
+   "name": "m_body",
+   "mask": "masks/m_body.png",
+   "k": 24,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 5,
+   "palette": "ma",
+   "under": {
+    "m_head": 50
+   }
+  },
+  {
+   "name": "m_head",
+   "mask": "masks/m_head.png",
+   "k": 24,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 5,
+   "palette": "ma"
+  },
+  {
+   "name": "wheel",
+   "mask": "masks/wheel.png",
+   "k": 8,
+   "eps": 0.4,
+   "min_area": 1.5,
+   "merge": 4,
+   "dist": true
+  }
+ ]
+}

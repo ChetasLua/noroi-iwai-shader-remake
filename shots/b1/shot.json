@@ -1,0 +1,99 @@
+{
+ "image": "ref/4.jpg",
+ "frames": 72,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 40,
+   "eps": 0.8,
+   "min_area": 5,
+   "merge": 5,
+   "soft": 1.0,
+   "inpaint": true
+  },
+  {
+   "name": "text",
+   "mask": "masks/text.png",
+   "k": 2,
+   "eps": 0.9,
+   "min_area": 6,
+   "merge": 8,
+   "dist": false
+  },
+  {
+   "name": "arml",
+   "mask": "masks/arml.png",
+   "outline": 2.4,
+   "dist": true,
+   "k": 26,
+   "eps": 0.35,
+   "min_area": 2.5,
+   "merge": 8,
+   "palette": "gojo"
+  },
+  {
+   "name": "head",
+   "mask": "masks/head.png",
+   "under": {
+    "body": 26
+   },
+   "dist": true,
+   "k": 26,
+   "eps": 0.35,
+   "min_area": 2.5,
+   "merge": 8,
+   "palette": "gojo"
+  },
+  {
+   "name": "armr",
+   "mask": "masks/armr.png",
+   "under": {
+    "body": 22
+   },
+   "k": 26,
+   "eps": 0.35,
+   "min_area": 2.5,
+   "merge": 8,
+   "palette": "gojo",
+   "hidden": "masks/armr_hid.png"
+  },
+  {
+   "name": "legb",
+   "mask": "masks/legb.png",
+   "under": {
+    "body": 22
+   },
+   "k": 26,
+   "eps": 0.35,
+   "min_area": 2.5,
+   "merge": 8,
+   "palette": "gojo",
+   "hidden": "masks/legb_hid.png"
+  },
+  {
+   "name": "lega",
+   "mask": "masks/lega.png",
+   "under": {
+    "body": 22
+   },
+   "dist": true,
+   "k": 26,
+   "eps": 0.35,
+   "min_area": 2.5,
+   "merge": 8,
+   "palette": "gojo",
+   "hidden": "masks/lega_hid.png"
+  },
+  {
+   "name": "body",
+   "mask": "masks/body.png",
+   "dist": true,
+   "k": 26,
+   "eps": 0.35,
+   "min_area": 2.5,
+   "merge": 8,
+   "palette": "gojo",
+   "hidden": "masks/body_hid.png"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "image": "ref/gen/h3b.png",
+ "frames": 36,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 8,
+   "eps": 0.5,
+   "min_area": 3,
+   "merge": 6,
+   "inpaint": true
+  },
+  {
+   "name": "heart",
+   "mask": "masks/heart.png",
+   "k": 6,
+   "eps": 0.4,
+   "min_area": 2,
+   "merge": 6
+  },
+  {
+   "name": "petals",
+   "mask": "masks/petals.png",
+   "k": 6,
+   "eps": 0.4,
+   "min_area": 2,
+   "merge": 6
+  }
+ ]
+}

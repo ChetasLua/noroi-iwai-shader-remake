@@ -1,0 +1,5 @@
+{"image": "ref/2.webp", "frames": 72,
+ "layers": [
+  {"name": "bg", "k": 22, "merge": 6, "eps": 0.5, "min_area": 0.8, "soft": 1.0, "inpaint": true},
+  {"name": "wheel", "mask": "masks/wheel.png", "k": 10, "merge": 9, "eps": 0.4, "min_area": 0.6, "soft": 1.6}
+ ]}

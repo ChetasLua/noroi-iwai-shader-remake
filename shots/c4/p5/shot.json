@@ -1,0 +1,34 @@
+{
+ "image": "shots/c4/p5/src.png",
+ "frames": 36,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 36,
+   "eps": 0.3,
+   "min_area": 0.8,
+   "merge": 3.5,
+   "light_split": 190,
+   "inpaint": false
+  },
+  {
+   "name": "halo",
+   "mask": "masks/halo.png",
+   "k": 20,
+   "eps": 0.5,
+   "min_area": 2,
+   "merge": 1.5,
+   "soft": 3,
+   "dist": true
+  },
+  {
+   "name": "iris",
+   "mask": "masks/iris.png",
+   "k": 44,
+   "eps": 0.4,
+   "min_area": 1.2,
+   "merge": 2.5,
+   "dist": true
+  }
+ ]
+}

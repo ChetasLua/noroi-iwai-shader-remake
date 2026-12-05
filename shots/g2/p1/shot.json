@@ -1,0 +1,47 @@
+{
+ "image": "shots/g2/p1/atlas.png",
+ "frames": 54,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 20,
+   "eps": 0.6,
+   "min_area": 3,
+   "merge": 5,
+   "soft": 1.2,
+   "inpaint": false
+  },
+  {
+   "name": "open",
+   "mask": "masks/open.png",
+   "k": 20,
+   "eps": 0.45,
+   "min_area": 1.5,
+   "merge": 7.5
+  },
+  {
+   "name": "lhand",
+   "mask": "masks/lhand.png",
+   "k": 14,
+   "eps": 0.45,
+   "min_area": 2,
+   "merge": 7
+  },
+  {
+   "name": "rhand",
+   "mask": "masks/rhand.png",
+   "k": 14,
+   "eps": 0.45,
+   "min_area": 2,
+   "merge": 7
+  },
+  {
+   "name": "flake",
+   "mask": "masks/flake.png",
+   "k": 5,
+   "eps": 0.35,
+   "min_area": 1,
+   "merge": 4
+  }
+ ]
+}

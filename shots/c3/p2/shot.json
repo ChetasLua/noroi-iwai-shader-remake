@@ -1,0 +1,9 @@
+{"image": "ref/gen/c3b.png", "frames": 18,
+ "layers": [
+  {"name": "bg", "k": 16, "eps": 0.5, "min_area": 2, "merge": 6, "soft": 2, "inpaint": true},
+  {"name": "core", "mask": "masks/core.png", "k": 2, "eps": 0.5, "min_area": 8, "dist": true},
+  {"name": "body", "mask": "masks/body.png", "k": 28, "eps": 0.4, "min_area": 2.5, "merge": 10, "palette": "nob", "under": {"fist": 36, "hammer": 50}},
+  {"name": "hammer", "mask": "masks/hammer.png", "k": 28, "eps": 0.4, "min_area": 1.5, "merge": 10, "palette": "nob"},
+  {"name": "fist", "mask": "masks/fist.png", "k": 28, "eps": 0.4, "min_area": 1.5, "merge": 10, "palette": "nob", "under": {"nails": 45}},
+  {"name": "nails", "mask": "masks/nails.png", "k": 10, "eps": 0.4, "min_area": 1.5, "merge": 5}
+ ]}

@@ -1,0 +1,13 @@
+{
+ "image": "ref/gen/b6.png",
+ "frames": 72,
+ "layers": [
+  {"name": "bg", "k": 36, "eps": 0.5, "min_area": 2, "merge": 5, "inpaint": true},
+  {"name": "legs", "mask": "masks/legs.png", "k": 18, "eps": 0.4, "min_area": 1.5, "merge": 6},
+  {"name": "meg", "mask": "masks/meg2.png", "k": 16, "eps": 0.45, "min_area": 1.5, "merge": 6, "dist": true},
+  {"name": "yuji", "mask": "masks/yuji2.png", "k": 18, "eps": 0.45, "min_area": 1.5, "merge": 6, "dist": true},
+  {"name": "nob", "mask": "masks/nob2.png", "k": 18, "eps": 0.45, "min_area": 1.5, "merge": 6, "dist": true},
+  {"name": "gojo", "mask": "masks/gojo2.png", "k": 20, "eps": 0.45, "min_area": 1.5, "merge": 6, "light_split": 185},
+  {"name": "nanami", "mask": "masks/nanami3.png", "k": 10, "eps": 0.45, "min_area": 1.5, "merge": 11, "outline": 1.9}
+ ]
+}

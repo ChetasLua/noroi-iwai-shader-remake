@@ -1,0 +1,45 @@
+{
+ "image": "shots/h3/p1/src/h3a_clean.png",
+ "frames": 36,
+ "layers": [
+  {
+   "name": "bg",
+   "k": 8,
+   "eps": 0.8,
+   "min_area": 6,
+   "merge": 8,
+   "inpaint": true
+  },
+  {
+   "name": "body",
+   "mask": "masks/body.png",
+   "k": 18,
+   "eps": 0.4,
+   "min_area": 2,
+   "merge": 6,
+   "dist": true,
+   "under": {
+    "fist": 70
+   },
+   "hidden": "masks/body_hidden.png"
+  },
+  {
+   "name": "head",
+   "mask": "masks/head.png",
+   "k": 24,
+   "eps": 0.35,
+   "min_area": 1.2,
+   "merge": 5,
+   "dist": true
+  },
+  {
+   "name": "fist",
+   "mask": "masks/fist.png",
+   "k": 14,
+   "eps": 0.4,
+   "min_area": 2,
+   "merge": 5,
+   "dist": true
+  }
+ ]
+}
