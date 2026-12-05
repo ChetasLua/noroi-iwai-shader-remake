@@ -7,7 +7,6 @@
 #define SHOT_VIGNETTE 0.22
 
 #define TWOPI 6.2831853
-#define PI 3.14159265
 
 const vec2 SUN = vec2(-0.80, 0.225);     // where a shadow falls, per pixel of height
 const vec2 VP0 = vec2(962.0, 640.0);     // far end of the street: the still background shrinks toward it

@@ -17,6 +17,9 @@ def bundle(name, text):
     src.unlink()
     return out.read_text()
 shot_src = (shot / 'shot.glsl').read_text()
+import re
+clash = re.findall(r'^\s*#define\s+(PI|TAU)\b', shot_src, re.M)
+if clash: print(f"ERROR shot.glsl must not #define {', '.join(sorted(set(clash)))}: they are library constants (the bundle then fails with 'undeclared identifier')"); sys.exit(1)
 defaults = ''.join(f'#ifndef {k}\n#define {k} {v}\n#endif\n' for k, v in (('SHOT_GRAIN', '0.022'), ('SHOT_VIGNETTE', '0.30')))
 main = bundle('shot', consts + '\n' + (eng / 'engine.glsl').read_text() + '\n' + shot_src + '\n' + defaults + (eng / 'main.glsl').read_text())
 dist = bundle('dist', consts + '\n' + (eng / 'dist.glsl').read_text())

@@ -7,7 +7,6 @@
 
 #define SHOT_GRAIN 0.014
 #define SHOT_VIGNETTE 0.22
-#define PI 3.14159265
 
 const vec2 HEADC = vec2(957.0, 651.0);
 const vec2 NECK  = vec2(958.0, 671.0);

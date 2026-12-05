@@ -6,7 +6,6 @@
 
 #define SHOT_GRAIN 0.018
 #define TWOPI 6.2831853
-#define PI 3.14159265
 
 const vec2 FISTC = vec2(1285.0, 585.0);     // centre of the fist as drawn (fully thrown)
 const vec2 CHAMBER = vec2(985.0, 612.0);    // where the fist sits when it is drawn right back beside the jaw

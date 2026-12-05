@@ -198,7 +198,7 @@ vec3 eyelid(vec3 lin, vec2 p, vec2 c, vec2 r, float tilt, float open, vec3 skin,
 
 // A blink that cannot show a rim: the lid is the layer's OWN skin, cloned from the band between brow and eye, and
 // the lash is one line. Use the pair together on the head layer:
-//     vec2 ps = lidSrc(p, c, r, tilt, open);  vec4 head = paintLayer(L_HEAD, ps, e);
+//     vec2 ps = lidSrc(p, c, r, tilt, open, 2.0);  vec4 head = paintLayer(L_HEAD, ps, e);
 //     head.rgb = mix(head.rgb, srgbToLinear(LASH), lashLine(p, c, r, tilt, open, e));
 // c = eye centre, r = half width / half height of the open eye, tilt = its slope in radians, open = 1 .. 0.
 // `up` (in r.y units, about 1.6 .. 2.4) says how far above the centre the clean skin band is: it must lie between
